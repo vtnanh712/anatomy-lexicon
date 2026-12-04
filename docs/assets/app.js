@@ -10,7 +10,7 @@ if(!Array.isArray(dataset)||dataset.some(t=>!Array.isArray(t.groups)))throw Erro
 const totalRows=dataset.flatMap(t=>t.groups).reduce((n,g)=>n+g.rows.length,0);
 const termRows=dataset.flatMap(t=>t.groups).filter(g=>g.multilingual).reduce((n,g)=>n+g.rows.length,0);
 const phraseRows=dataset.reduce((n,t)=>n+(t.phrases?.length??0),0);
-document.getElementById('dataset-count').textContent=termRows+' dòng thuật ngữ · '+(totalRows-termRows)+' dòng chuyên đề · '+phraseRows+' mẫu câu';
+
 
 'use strict';
 const data=dataset, main=document.getElementById('main'), tabs=document.getElementById('tabs'), q=document.getElementById('query'), all=document.getElementById('all'), mode=document.getElementById('mode');
