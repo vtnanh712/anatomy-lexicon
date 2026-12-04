@@ -6005,6 +6005,174 @@
             "xiào yìng qì",
             "hiệu ứng khí",
             "prabhavak"
+          ],
+          [
+            "Tonsils",
+            "扁桃",
+            "へんとう",
+            "Hentō",
+            "편도",
+            "pyeondo",
+            "扁桃体",
+            "biǎn táo tǐ",
+            "biển đào thể",
+            "tonsil"
+          ],
+          [
+            "Thoracic duct",
+            "胸管",
+            "きょうかん",
+            "Kyōkan",
+            "가슴림프관",
+            "gaseumrimpeugwan",
+            "胸导管",
+            "xiōng dǎo guǎn",
+            "hung đạo quản",
+            "vakshiya lasika nalika"
+          ],
+          [
+            "Thymus gland",
+            "胸腺",
+            "きょうせん",
+            "Kyōsen",
+            "가슴샘",
+            "gaseumsaem",
+            "胸腺",
+            "xiōng xiàn",
+            "hung tuyến",
+            "thaimas granthi"
+          ],
+          [
+            "Spleen",
+            "脾臓",
+            "ひぞう",
+            "Hizō",
+            "지라",
+            "jira",
+            "脾",
+            "pí",
+            "tỳ",
+            "pliha"
+          ],
+          [
+            "Bone marrow",
+            "骨髄",
+            "こつずい",
+            "Kotsuzui",
+            "골수",
+            "golsu",
+            "骨髓",
+            "gǔ suǐ",
+            "cốt tủy",
+            "asthi majja"
+          ],
+          [
+            "Sebaceous gland",
+            "皮脂腺",
+            "ひしせん",
+            "Hishisen",
+            "기름샘",
+            "gireumsaem",
+            "皮脂腺",
+            "pí zhī xiàn",
+            "bì chi tuyến",
+            "tail granthi"
+          ],
+          [
+            "Epidermis",
+            "表皮",
+            "ひょうひ",
+            "Hyōhi",
+            "표피",
+            "pyopi",
+            "表皮",
+            "biǎo pí",
+            "biểu bì",
+            "adhicharma"
+          ],
+          [
+            "Hair follicle",
+            "毛包",
+            "もうほう",
+            "Mōhō",
+            "털집",
+            "teoljip",
+            "毛囊",
+            "máo náng",
+            "mao nang",
+            "rom koop"
+          ],
+          [
+            "Dermis",
+            "真皮",
+            "しんぴ",
+            "Shinpi",
+            "진피",
+            "jinpi",
+            "真皮",
+            "zhēn pí",
+            "chân bì",
+            "charma"
+          ],
+          [
+            "Sweat gland",
+            "汗腺",
+            "かんせん",
+            "Kansen",
+            "땀샘",
+            "ttamsaem",
+            "汗腺",
+            "hàn xiàn",
+            "hãn tuyến",
+            "sved granthi"
+          ],
+          [
+            "Sensory nerves",
+            "感覚神経",
+            "かんかくしんけい",
+            "Kankaku shinkei",
+            "감각신경",
+            "gamgaksingyeong",
+            "感觉神经",
+            "gǎn jué shén jīng",
+            "cảm giác thần kinh",
+            "sanvedi tantrikayen"
+          ],
+          [
+            "Elastic fibers",
+            "弾性線維",
+            "だんせいせんい",
+            "Dansei sen'i",
+            "탄력섬유",
+            "tallyeokseomyu",
+            "弹性纤维",
+            "tán xìng xiān wéi",
+            "đàn tính tiêm duy",
+            "lachile tantu"
+          ],
+          [
+            "Lymph vessel",
+            "リンパ管",
+            "りんぱかん",
+            "Rinpakan",
+            "림프관",
+            "rimpeugwan",
+            "淋巴管",
+            "lín bā guǎn",
+            "lâm ba quản",
+            "lasika vahika"
+          ],
+          [
+            "Lymph node",
+            "リンパ節",
+            "りんぱせつ",
+            "Rinpasetsu",
+            "림프절",
+            "rimpeujeol",
+            "淋巴结",
+            "lín bā jié",
+            "lâm ba kết",
+            "lasika granthi"
           ]
         ],
         "id": "vocab-0",
@@ -6212,6 +6380,101 @@
           {
             "systems": [
               "nervous"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "thorax",
+              "abdomen"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "thorax"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "abdomen"
+            ]
+          },
+          {
+            "systems": [
+              "skeletal",
+              "circulatory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "sensory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "sensory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "sensory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "sensory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "sensory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "nervous",
+              "sensory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "sensory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "circulatory"
             ],
             "regions": []
           }
@@ -8433,6 +8696,74 @@
       "果": {
         "hv": "quả",
         "meaning": "kết quả"
+      },
+      "管": {
+        "hv": "quản",
+        "meaning": "ống"
+      },
+      "扁": {
+        "hv": "biển",
+        "meaning": "dẹt"
+      },
+      "桃": {
+        "hv": "đào",
+        "meaning": "quả đào"
+      },
+      "脾": {
+        "hv": "tỳ",
+        "meaning": "lách"
+      },
+      "臓": {
+        "hv": "tạng",
+        "meaning": "tạng"
+      },
+      "表": {
+        "hv": "biểu",
+        "meaning": "bề mặt"
+      },
+      "真": {
+        "hv": "chân",
+        "meaning": "thật"
+      },
+      "毛": {
+        "hv": "mao",
+        "meaning": "lông"
+      },
+      "包": {
+        "hv": "bao",
+        "meaning": "bao, bọc"
+      },
+      "脂": {
+        "hv": "chi",
+        "meaning": "mỡ"
+      },
+      "汗": {
+        "hv": "hãn",
+        "meaning": "mồ hôi"
+      },
+      "感": {
+        "hv": "cảm",
+        "meaning": "cảm nhận"
+      },
+      "覚": {
+        "hv": "giác",
+        "meaning": "cảm giác, nhận biết"
+      },
+      "弾": {
+        "hv": "đàn",
+        "meaning": "đàn hồi"
+      },
+      "性": {
+        "hv": "tính",
+        "meaning": "tính chất"
+      },
+      "線": {
+        "hv": "tuyến",
+        "meaning": "sợi, đường"
+      },
+      "維": {
+        "hv": "duy",
+        "meaning": "sợi, giữ"
       }
     },
     "rootGlossaryStatus": "learning_components_draft",
@@ -8704,6 +9035,60 @@
         "Jiritsu shinkeikei wa heikatsukin, shinkin, sen o chōsetsu suru.",
         "Hệ thần kinh tự chủ điều hòa cơ trơn, cơ tim và tuyến.",
         "Svayatt tantrika tantra chikni peshi, hriday peshi aur granthiyon ko niyantrit karta hai."
+      ],
+      [
+        "Hệ bạch huyết",
+        "The thoracic duct drains most of the body.",
+        "胸管は身体の大部分からリンパを集める。",
+        "きょうかんはしんたいのだいぶぶんからりんぱをあつめる。",
+        "Kyōkan wa shintai no daibubun kara rinpa o atsumeru.",
+        "Ống ngực thu nhận bạch huyết từ phần lớn cơ thể.",
+        "Vakshiya lasika nalika sharir ke adhikansh bhag se lasika ekatrit karti hai."
+      ],
+      [
+        "Hệ bạch huyết",
+        "The axillary lymph nodes are located in the axilla.",
+        "腋窩リンパ節は腋窩にある。",
+        "えきかりんぱせつはえきかにある。",
+        "Ekika rinpasetsu wa ekika ni aru.",
+        "Các hạch bạch huyết nách nằm ở vùng nách.",
+        "Bagal ki lasika granthiyan bagal mein hoti hain."
+      ],
+      [
+        "Hệ bạch huyết",
+        "The inguinal lymph nodes are located in the inguinal region.",
+        "鼠径リンパ節は鼠径部にある。",
+        "そけいりんぱせつはそけいぶにある。",
+        "Sokei rinpasetsu wa sokeibu ni aru.",
+        "Các hạch bạch huyết bẹn nằm ở vùng bẹn.",
+        "Vangkshan ki lasika granthiyan vangkshan kshetra mein hoti hain."
+      ],
+      [
+        "Da",
+        "The epidermis lies superficial to the dermis.",
+        "表皮は真皮の表層にある。",
+        "ひょうひはしんぴのひょうそうにある。",
+        "Hyōhi wa shinpi no hyōsō ni aru.",
+        "Biểu bì nằm nông hơn chân bì.",
+        "Adhicharma charma ke upar hoti hai."
+      ],
+      [
+        "Da",
+        "The sweat gland opens onto the skin surface through a duct.",
+        "汗腺は導管を通じて皮膚表面に開口する。",
+        "かんせんはどうかんをつうじてひふひょうめんにかいこうする。",
+        "Kansen wa dōkan o tsūjite hifu hyōmen ni kaikō suru.",
+        "Tuyến mồ hôi mở ra bề mặt da qua ống tuyến (như hình minh họa).",
+        "Sved granthi nalika ke madhyam se tvacha ki satah par khulti hai."
+      ],
+      [
+        "Da",
+        "The arrector pili muscle is attached to the hair follicle.",
+        "立毛筋は毛包に付着する。",
+        "りつもうきんはもうほうにふちゃくする。",
+        "Ritsumōkin wa mōhō ni fuchaku suru.",
+        "Cơ dựng lông bám vào nang lông.",
+        "Baal khada karne wali peshi rom koop se judi hoti hai."
       ]
     ],
     "notes": [],
@@ -8947,6 +9332,54 @@
         ],
         "regions": [],
         "plate": "6"
+      },
+      {
+        "systems": [
+          "circulatory"
+        ],
+        "regions": [],
+        "plate": "7"
+      },
+      {
+        "systems": [
+          "circulatory"
+        ],
+        "regions": [
+          "upper"
+        ],
+        "plate": "7"
+      },
+      {
+        "systems": [
+          "circulatory"
+        ],
+        "regions": [
+          "abdomen",
+          "lower"
+        ],
+        "plate": "7"
+      },
+      {
+        "systems": [
+          "sensory"
+        ],
+        "regions": [],
+        "plate": "BP 1"
+      },
+      {
+        "systems": [
+          "sensory"
+        ],
+        "regions": [],
+        "plate": "BP 1"
+      },
+      {
+        "systems": [
+          "sensory",
+          "muscular"
+        ],
+        "regions": [],
+        "plate": "BP 1"
       }
     ]
   },
@@ -14257,6 +14690,1446 @@
         }
       ],
       "note": "Các nhãn quá trình được giữ nguyên tiếng Anh theo sơ đồ; diễn giải thụ thể được lưu riêng."
+    },
+    "notePolicy": "anatomy-only-v1"
+  },
+  {
+    "id": "netter7",
+    "label": "7 · Tổng quan hệ bạch huyết",
+    "title": "Tổng quan hệ bạch huyết",
+    "desc": "Plate 7 · PDF 39",
+    "groups": [
+      {
+        "id": "netter7-lymph",
+        "title": "Hệ bạch huyết",
+        "headers": [
+          "English",
+          "Kanji / Kana",
+          "Hiragana",
+          "Romaji",
+          "Korean (Hangul)",
+          "Korean Romanization",
+          "Chinese (Hanzi)",
+          "Pinyin",
+          "Hán Việt",
+          "Hindi (Latin)"
+        ],
+        "rows": [
+          [
+            "Lymphatics of upper limb",
+            "上肢のリンパ管",
+            "じょうしのりんぱかん",
+            "Jōshi no rinpakan",
+            "상지 림프관",
+            "sangji rimpeugwan",
+            "上肢淋巴管",
+            "shàng zhī lín bā guǎn",
+            "thượng chi lâm ba quản",
+            "oopri ang ki lasika vahikayen"
+          ],
+          [
+            "Tonsils",
+            "扁桃",
+            "へんとう",
+            "Hentō",
+            "편도",
+            "pyeondo",
+            "扁桃体",
+            "biǎn táo tǐ",
+            "biển đào thể",
+            "tonsil"
+          ],
+          [
+            "Thoracic duct",
+            "胸管",
+            "きょうかん",
+            "Kyōkan",
+            "가슴림프관",
+            "gaseumrimpeugwan",
+            "胸导管",
+            "xiōng dǎo guǎn",
+            "hung đạo quản",
+            "vakshiya lasika nalika"
+          ],
+          [
+            "Cervical lymph nodes",
+            "頸リンパ節",
+            "けいりんぱせつ",
+            "Kei rinpasetsu",
+            "목림프절",
+            "moknimpeujeol",
+            "颈淋巴结",
+            "jǐng lín bā jié",
+            "cảnh lâm ba kết",
+            "griva ki lasika granthiyan"
+          ],
+          [
+            "Right lymphatic duct",
+            "右リンパ本幹",
+            "みぎりんぱほんかん",
+            "Migi rinpahonkan",
+            "오른림프관",
+            "oreunnimpeugwan",
+            "右淋巴导管",
+            "yòu lín bā dǎo guǎn",
+            "hữu lâm ba đạo quản",
+            "daahini lasika nalika"
+          ],
+          [
+            "Thymus gland",
+            "胸腺",
+            "きょうせん",
+            "Kyōsen",
+            "가슴샘",
+            "gaseumsaem",
+            "胸腺",
+            "xiōng xiàn",
+            "hung tuyến",
+            "thaimas granthi"
+          ],
+          [
+            "Mediastinal lymph nodes",
+            "縦隔リンパ節",
+            "じゅうかくりんぱせつ",
+            "Jūkaku rinpasetsu",
+            "세로칸림프절",
+            "serokanrimpeujeol",
+            "纵隔淋巴结",
+            "zòng gé lín bā jié",
+            "tung cách lâm ba kết",
+            "madhyavaksh ki lasika granthiyan"
+          ],
+          [
+            "Axillary lymph nodes",
+            "腋窩リンパ節",
+            "えきかりんぱせつ",
+            "Ekika rinpasetsu",
+            "겨드랑림프절",
+            "gyeodeurangnimpeujeol",
+            "腋淋巴结",
+            "yè lín bā jié",
+            "dịch lâm ba kết",
+            "bagal ki lasika granthiyan"
+          ],
+          [
+            "Lymph vessels of mammary gland",
+            "乳腺のリンパ管",
+            "にゅうせんのりんぱかん",
+            "Nyūsen no rinpakan",
+            "젖샘 림프관",
+            "jeotsaem rimpeugwan",
+            "乳腺淋巴管",
+            "rǔ xiàn lín bā guǎn",
+            "nhũ tuyến lâm ba quản",
+            "stan granthi ki lasika vahikayen"
+          ],
+          [
+            "Cisterna chyli",
+            "乳び槽",
+            "にゅうびそう",
+            "Nyūbisō",
+            "유미수조",
+            "yumisujo",
+            "乳糜池",
+            "rǔ mí chí",
+            "nhũ mi trì",
+            "sisterna kaili"
+          ],
+          [
+            "Spleen",
+            "脾臓",
+            "ひぞう",
+            "Hizō",
+            "지라",
+            "jira",
+            "脾",
+            "pí",
+            "tỳ",
+            "pliha"
+          ],
+          [
+            "Lumbar lymph nodes",
+            "腰リンパ節",
+            "ようりんぱせつ",
+            "Yō rinpasetsu",
+            "허리림프절",
+            "heoririmpeujeol",
+            "腰淋巴结",
+            "yāo lín bā jié",
+            "yêu lâm ba kết",
+            "kati ki lasika granthiyan"
+          ],
+          [
+            "Lymphoid nodules of intestine",
+            "腸のリンパ小節",
+            "ちょうのりんぱしょうせつ",
+            "Chō no rinpashōsetsu",
+            "창자의 림프소절",
+            "changjaui rimpeusojeol",
+            "肠淋巴小结",
+            "cháng lín bā xiǎo jié",
+            "trường lâm ba tiểu kết",
+            "aantr ki lasika ganthikayen"
+          ],
+          [
+            "Iliac lymph nodes",
+            "腸骨リンパ節",
+            "ちょうこつりんぱせつ",
+            "Chōkotsu rinpasetsu",
+            "엉덩림프절",
+            "eongdeongnimpeujeol",
+            "髂淋巴结",
+            "qià lín bā jié",
+            "[髂?] lâm ba kết",
+            "iliyak lasika granthiyan"
+          ],
+          [
+            "Inguinal lymph nodes",
+            "鼠径リンパ節",
+            "そけいりんぱせつ",
+            "Sokei rinpasetsu",
+            "샅굴림프절",
+            "satgulrimpeujeol",
+            "腹股沟淋巴结",
+            "fù gǔ gōu lín bā jié",
+            "phúc cổ câu lâm ba kết",
+            "vangkshan ki lasika granthiyan"
+          ],
+          [
+            "Bone marrow",
+            "骨髄",
+            "こつずい",
+            "Kotsuzui",
+            "골수",
+            "golsu",
+            "骨髓",
+            "gǔ suǐ",
+            "cốt tủy",
+            "asthi majja"
+          ],
+          [
+            "Drainage of right lymphatic duct",
+            "右リンパ本幹の還流域",
+            "みぎりんぱほんかんのかんりゅういき",
+            "Migi rinpahonkan no kanryūiki",
+            "오른림프관 배액 영역",
+            "oreunnimpeugwan baeaek yeongyeok",
+            "右淋巴导管引流区",
+            "yòu lín bā dǎo guǎn yǐn liú qū",
+            "hữu lâm ba đạo quản dẫn lưu khu",
+            "daahini lasika nalika ka apavahan kshetra"
+          ],
+          [
+            "Drainage of thoracic duct",
+            "胸管の還流域",
+            "きょうかんのかんりゅういき",
+            "Kyōkan no kanryūiki",
+            "가슴림프관 배액 영역",
+            "gaseumrimpeugwan baeaek yeongyeok",
+            "胸导管引流区",
+            "xiōng dǎo guǎn yǐn liú qū",
+            "hung đạo quản dẫn lưu khu",
+            "vakshiya lasika nalika ka apavahan kshetra"
+          ],
+          [
+            "Lymphatics of lower limb",
+            "下肢のリンパ管",
+            "かしのりんぱかん",
+            "Kashi no rinpakan",
+            "하지 림프관",
+            "haji rimpeugwan",
+            "下肢淋巴管",
+            "xià zhī lín bā guǎn",
+            "hạ chi lâm ba quản",
+            "nichle ang ki lasika vahikayen"
+          ]
+        ],
+        "classification": [
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "upper"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "thorax",
+              "abdomen"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "head",
+              "thorax"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "thorax"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "thorax"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "upper"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "thorax"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "abdomen"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "abdomen"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "abdomen"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory",
+              "digestive"
+            ],
+            "regions": [
+              "abdomen"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "abdomen"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "abdomen",
+              "lower"
+            ]
+          },
+          {
+            "systems": [
+              "skeletal",
+              "circulatory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "head",
+              "thorax",
+              "upper"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "head",
+              "thorax",
+              "abdomen",
+              "back",
+              "upper",
+              "lower"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "lower"
+            ]
+          }
+        ],
+        "multilingual": true,
+        "koStatus": "draft",
+        "hiStatus": "draft_mixed_loanwords",
+        "hvStatus": "draft_reading_from_hanzi"
+      }
+    ],
+    "linkedRows": [],
+    "notes": [
+      "Ống ngực và ống bạch huyết phải dẫn lưu các vùng khác nhau như sơ đồ phụ minh họa.",
+      "Hình thể hiện các nhóm hạch cổ, trung thất, nách, thắt lưng, chậu và bẹn.",
+      "Lách, tuyến ức, amiđan, tủy xương và các nang lympho ruột được biểu diễn cùng hệ bạch huyết."
+    ],
+    "source": {
+      "edition": "Netter 7e (2019)",
+      "pdfPage": 39,
+      "plate": "7",
+      "sourceLabels": 19,
+      "labelOccurrences": 20,
+      "importedRows": 19,
+      "linkedRows": 0,
+      "labelMap": [
+        {
+          "label": "Lymphatics of upper limb",
+          "key": "netter7-lymph-0",
+          "kind": "new"
+        },
+        {
+          "label": "Tonsils",
+          "key": "netter7-lymph-1",
+          "kind": "new"
+        },
+        {
+          "label": "Thoracic duct",
+          "key": "netter7-lymph-2",
+          "kind": "new"
+        },
+        {
+          "label": "Cervical lymph nodes",
+          "key": "netter7-lymph-3",
+          "kind": "new"
+        },
+        {
+          "label": "Right lymphatic duct",
+          "key": "netter7-lymph-4",
+          "kind": "new"
+        },
+        {
+          "label": "Thymus gland",
+          "key": "netter7-lymph-5",
+          "kind": "new"
+        },
+        {
+          "label": "Mediastinal lymph nodes",
+          "key": "netter7-lymph-6",
+          "kind": "new"
+        },
+        {
+          "label": "Axillary lymph nodes",
+          "key": "netter7-lymph-7",
+          "kind": "new"
+        },
+        {
+          "label": "Lymph vessels of mammary gland",
+          "key": "netter7-lymph-8",
+          "kind": "new"
+        },
+        {
+          "label": "Cisterna chyli",
+          "key": "netter7-lymph-9",
+          "kind": "new"
+        },
+        {
+          "label": "Spleen",
+          "key": "netter7-lymph-10",
+          "kind": "new"
+        },
+        {
+          "label": "Lumbar lymph nodes",
+          "key": "netter7-lymph-11",
+          "kind": "new"
+        },
+        {
+          "label": "Lymphoid nodules of intestine",
+          "key": "netter7-lymph-12",
+          "kind": "new"
+        },
+        {
+          "label": "Iliac lymph nodes",
+          "key": "netter7-lymph-13",
+          "kind": "new"
+        },
+        {
+          "label": "Inguinal lymph nodes",
+          "key": "netter7-lymph-14",
+          "kind": "new"
+        },
+        {
+          "label": "Bone marrow",
+          "key": "netter7-lymph-15",
+          "kind": "new"
+        },
+        {
+          "label": "Drainage of right lymphatic duct",
+          "key": "netter7-lymph-16",
+          "kind": "new"
+        },
+        {
+          "label": "Drainage of thoracic duct",
+          "key": "netter7-lymph-17",
+          "kind": "new"
+        },
+        {
+          "label": "Lymphatics of lower limb",
+          "key": "netter7-lymph-18",
+          "kind": "new"
+        },
+        {
+          "label": "Thoracic duct",
+          "key": "netter7-lymph-2",
+          "kind": "repeated_label"
+        }
+      ],
+      "translationStatus": "draft",
+      "classificationNote": "Theo taxonomy hiện tại, hệ bạch huyết được gắn nhóm Hệ Tuần hoàn; hạch chậu xếp tạm Bụng."
+    },
+    "notePolicy": "anatomy-only-v1"
+  },
+  {
+    "id": "netterbp1",
+    "label": "BP 1 · Thiết đồ da",
+    "title": "Thiết đồ da",
+    "desc": "Bonus Plate BP 1 · PDF 40",
+    "groups": [
+      {
+        "id": "netterbp1-layers",
+        "title": "Các lớp da và mô liên kết",
+        "headers": [
+          "English",
+          "Kanji / Kana",
+          "Hiragana",
+          "Romaji",
+          "Korean (Hangul)",
+          "Korean Romanization",
+          "Chinese (Hanzi)",
+          "Pinyin",
+          "Hán Việt",
+          "Hindi (Latin)"
+        ],
+        "rows": [
+          [
+            "Stratum corneum",
+            "角質層",
+            "かくしつそう",
+            "Kakushitsusō",
+            "각질층",
+            "gakjilcheung",
+            "角质层",
+            "jiǎo zhì céng",
+            "giác chất tằng",
+            "shringi parat"
+          ],
+          [
+            "Melanocyte",
+            "メラノサイト",
+            "めらのさいと",
+            "Meranosaito",
+            "멜라닌세포",
+            "mellaninsepo",
+            "黑色素细胞",
+            "hēi sè sù xì bāo",
+            "hắc sắc tố tế bào",
+            "melanosait"
+          ],
+          [
+            "Stratum lucidum",
+            "透明層",
+            "とうめいそう",
+            "Tōmeisō",
+            "투명층",
+            "tumyeongcheung",
+            "透明层",
+            "tòu míng céng",
+            "thấu minh tằng",
+            "pardarsi parat"
+          ],
+          [
+            "Stratum granulosum",
+            "顆粒層",
+            "かりゅうそう",
+            "Karyūsō",
+            "과립층",
+            "gwaripcheung",
+            "颗粒层",
+            "kē lì céng",
+            "khỏa lạp tằng",
+            "kanikamay parat"
+          ],
+          [
+            "Epidermis",
+            "表皮",
+            "ひょうひ",
+            "Hyōhi",
+            "표피",
+            "pyopi",
+            "表皮",
+            "biǎo pí",
+            "biểu bì",
+            "adhicharma"
+          ],
+          [
+            "Stratum spinosum",
+            "有棘層",
+            "ゆうきょくそう",
+            "Yūkyokusō",
+            "가시층",
+            "gasicheung",
+            "棘层",
+            "jí céng",
+            "cức tằng",
+            "kantakmay parat"
+          ],
+          [
+            "Stratum basale",
+            "基底層",
+            "きていそう",
+            "Kiteisō",
+            "기저층",
+            "gijeocheung",
+            "基底层",
+            "jī dǐ céng",
+            "cơ để tằng",
+            "aadhaar parat"
+          ],
+          [
+            "Dermal papilla (of papillary layer)",
+            "真皮乳頭",
+            "しんぴにゅうとう",
+            "Shinpi nyūtō",
+            "진피유두",
+            "jinpiyudu",
+            "真皮乳头",
+            "zhēn pí rǔ tóu",
+            "chân bì nhũ đầu",
+            "charm ki papilla"
+          ],
+          [
+            "Dermis",
+            "真皮",
+            "しんぴ",
+            "Shinpi",
+            "진피",
+            "jinpi",
+            "真皮",
+            "zhēn pí",
+            "chân bì",
+            "charma"
+          ],
+          [
+            "Reticular layer",
+            "網状層",
+            "もうじょうそう",
+            "Mōjōsō",
+            "그물층",
+            "geumulcheung",
+            "网状层",
+            "wǎng zhuàng céng",
+            "võng trạng tằng",
+            "jaalidar parat"
+          ],
+          [
+            "Superficial fascia (hypodermis)",
+            "浅筋膜（皮下組織）",
+            "せんきんまく（ひかそしき）",
+            "Senkinmaku (hika soshiki)",
+            "얕은근막 (피하조직)",
+            "yateungeunmak (pihajojik)",
+            "浅筋膜（皮下组织）",
+            "qiǎn jīn mó (pí xià zǔ zhī)",
+            "thiển cân mạc (bì hạ tổ chức)",
+            "satahi fashiya (tvacha ke neeche ka ootak)"
+          ],
+          [
+            "Elastic fibers",
+            "弾性線維",
+            "だんせいせんい",
+            "Dansei sen'i",
+            "탄력섬유",
+            "tallyeokseomyu",
+            "弹性纤维",
+            "tán xìng xiān wéi",
+            "đàn tính tiêm duy",
+            "lachile tantu"
+          ],
+          [
+            "Skin ligaments (retinacula cutis)",
+            "皮膚支帯",
+            "ひふしたい",
+            "Hifu shitai",
+            "피부지지띠",
+            "pibujijitti",
+            "皮肤支持带",
+            "pí fū zhī chí dài",
+            "bì phu chi trì đới",
+            "tvacha ke sahayak snayubandh"
+          ]
+        ],
+        "classification": [
+          {
+            "systems": [
+              "sensory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "sensory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "sensory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "sensory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "sensory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "sensory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "sensory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "sensory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "sensory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "sensory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "sensory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "sensory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "sensory"
+            ],
+            "regions": []
+          }
+        ],
+        "multilingual": true,
+        "koStatus": "draft",
+        "hiStatus": "draft_mixed_loanwords",
+        "hvStatus": "draft_reading_from_hanzi"
+      },
+      {
+        "id": "netterbp1-appendages",
+        "title": "Phần phụ của da",
+        "headers": [
+          "English",
+          "Kanji / Kana",
+          "Hiragana",
+          "Romaji",
+          "Korean (Hangul)",
+          "Korean Romanization",
+          "Chinese (Hanzi)",
+          "Pinyin",
+          "Hán Việt",
+          "Hindi (Latin)"
+        ],
+        "rows": [
+          [
+            "Pore of sweat gland",
+            "汗孔",
+            "かんこう",
+            "Kankō",
+            "땀구멍",
+            "ttamgumeong",
+            "汗孔",
+            "hàn kǒng",
+            "hãn khổng",
+            "pasine ka chhidra"
+          ],
+          [
+            "Hair shaft",
+            "毛幹",
+            "もうかん",
+            "Mōkan",
+            "털줄기",
+            "teoljulgi",
+            "毛干",
+            "máo gàn",
+            "mao can",
+            "baal ka tana"
+          ],
+          [
+            "Arrector pili muscle",
+            "立毛筋",
+            "りつもうきん",
+            "Ritsumōkin",
+            "털세움근",
+            "teolseumgeun",
+            "立毛肌",
+            "lì máo jī",
+            "lập mao cơ",
+            "baal khada karne wali peshi"
+          ],
+          [
+            "Sebaceous gland",
+            "皮脂腺",
+            "ひしせん",
+            "Hishisen",
+            "기름샘",
+            "gireumsaem",
+            "皮脂腺",
+            "pí zhī xiàn",
+            "bì chi tuyến",
+            "tail granthi"
+          ],
+          [
+            "Cuticle",
+            "クチクラ",
+            "くちくら",
+            "Kuchikura",
+            "큐티클",
+            "kyutikeul",
+            "角质小皮",
+            "jiǎo zhì xiǎo pí",
+            "giác chất tiểu bì",
+            "kyutikal"
+          ],
+          [
+            "Internal sheath",
+            "内根鞘",
+            "ないこんしょう",
+            "Naikonshō",
+            "속뿌리집",
+            "sokppurijip",
+            "内根鞘",
+            "nèi gēn qiào",
+            "nội căn sao",
+            "antarik mool avaran"
+          ],
+          [
+            "Hair follicle",
+            "毛包",
+            "もうほう",
+            "Mōhō",
+            "털집",
+            "teoljip",
+            "毛囊",
+            "máo náng",
+            "mao nang",
+            "rom koop"
+          ],
+          [
+            "External sheath",
+            "外根鞘",
+            "がいこんしょう",
+            "Gaikonshō",
+            "바깥뿌리집",
+            "bakkatppurijip",
+            "外根鞘",
+            "wài gēn qiào",
+            "ngoại căn sao",
+            "bahari mool avaran"
+          ],
+          [
+            "Glassy membrane",
+            "硝子膜",
+            "しょうしまく",
+            "Shōshimaku",
+            "유리막",
+            "yurimak",
+            "玻璃膜",
+            "bō li mó",
+            "pha lê mạc",
+            "kaanch jaisi jhilli"
+          ],
+          [
+            "Connective tissue layer",
+            "結合組織層",
+            "けつごうそしきそう",
+            "Ketsugō soshikisō",
+            "결합조직층",
+            "gyeolhapjojikcheung",
+            "结缔组织层",
+            "jié dì zǔ zhī céng",
+            "kết đế tổ chức tằng",
+            "sanyoji ootak ki parat"
+          ],
+          [
+            "Hair cuticle",
+            "毛小皮",
+            "もうしょうひ",
+            "Mōshōhi",
+            "털표피",
+            "teolpyopi",
+            "毛小皮",
+            "máo xiǎo pí",
+            "mao tiểu bì",
+            "baal ki kyutikal"
+          ],
+          [
+            "Sweat gland",
+            "汗腺",
+            "かんせん",
+            "Kansen",
+            "땀샘",
+            "ttamsaem",
+            "汗腺",
+            "hàn xiàn",
+            "hãn tuyến",
+            "sved granthi"
+          ],
+          [
+            "Hair matrix",
+            "毛母",
+            "もうぼ",
+            "Mōbo",
+            "털바탕질",
+            "teolbatangjil",
+            "毛母质",
+            "máo mǔ zhì",
+            "mao mẫu chất",
+            "baal matriks"
+          ],
+          [
+            "Papilla of hair follicle",
+            "毛乳頭",
+            "もうにゅうとう",
+            "Mōnyūtō",
+            "털유두",
+            "teolyudu",
+            "毛乳头",
+            "máo rǔ tóu",
+            "mao nhũ đầu",
+            "rom koop ki papilla"
+          ]
+        ],
+        "classification": [
+          {
+            "systems": [
+              "sensory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "sensory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "muscular",
+              "sensory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "sensory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "sensory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "sensory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "sensory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "sensory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "sensory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "sensory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "sensory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "sensory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "sensory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "sensory"
+            ],
+            "regions": []
+          }
+        ],
+        "multilingual": true,
+        "koStatus": "draft",
+        "hiStatus": "draft_mixed_loanwords",
+        "hvStatus": "draft_reading_from_hanzi"
+      },
+      {
+        "id": "netterbp1-neurovascular",
+        "title": "Mạch máu và thần kinh",
+        "headers": [
+          "English",
+          "Kanji / Kana",
+          "Hiragana",
+          "Romaji",
+          "Korean (Hangul)",
+          "Korean Romanization",
+          "Chinese (Hanzi)",
+          "Pinyin",
+          "Hán Việt",
+          "Hindi (Latin)"
+        ],
+        "rows": [
+          [
+            "Meissner’s corpuscle",
+            "マイスナー小体",
+            "まいすなーしょうたい",
+            "Maisunā shōtai",
+            "마이스너소체",
+            "maiseuneosoche",
+            "迈斯纳小体",
+            "mài sī nà xiǎo tǐ",
+            "mại tư nạp tiểu thể",
+            "maisnar kanika"
+          ],
+          [
+            "Free nerve endings",
+            "自由神経終末",
+            "じゆうしんけいしゅうまつ",
+            "Jiyū shinkei shūmatsu",
+            "자유신경종말",
+            "jayusingyeongjongmal",
+            "游离神经末梢",
+            "yóu lí shén jīng mò shāo",
+            "du ly thần kinh mạt sao",
+            "mukt tantrika sire"
+          ],
+          [
+            "Pacinian corpuscle",
+            "パチニ小体",
+            "ぱちにしょうたい",
+            "Pachini shōtai",
+            "파치니소체",
+            "pachinisoche",
+            "帕西尼小体",
+            "pà xī ní xiǎo tǐ",
+            "phạ tây ni tiểu thể",
+            "pasini kanika"
+          ],
+          [
+            "Sensory nerves",
+            "感覚神経",
+            "かんかくしんけい",
+            "Kankaku shinkei",
+            "감각신경",
+            "gamgaksingyeong",
+            "感觉神经",
+            "gǎn jué shén jīng",
+            "cảm giác thần kinh",
+            "sanvedi tantrikayen"
+          ],
+          [
+            "Subcutaneous artery and vein",
+            "皮下の動脈と静脈",
+            "ひかのどうみゃくとじょうみゃく",
+            "Hika no dōmyaku to jōmyaku",
+            "피하 동맥과 정맥",
+            "piha dongmaekgwa jeongmaek",
+            "皮下动脉和静脉",
+            "pí xià dòng mài hé jìng mài",
+            "bì hạ động mạch hòa tĩnh mạch",
+            "tvacha ke neeche ki dhamani aur shira"
+          ],
+          [
+            "Somatic nerve",
+            "体性神経",
+            "たいせいしんけい",
+            "Taisei shinkei",
+            "몸신경",
+            "momsingyeong",
+            "躯体神经",
+            "qū tǐ shén jīng",
+            "khu thể thần kinh",
+            "kayik tantrika"
+          ]
+        ],
+        "classification": [
+          {
+            "systems": [
+              "nervous",
+              "sensory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "nervous",
+              "sensory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "nervous",
+              "sensory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "nervous",
+              "sensory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "circulatory",
+              "sensory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": []
+          }
+        ],
+        "multilingual": true,
+        "koStatus": "draft",
+        "hiStatus": "draft_mixed_loanwords",
+        "hvStatus": "draft_reading_from_hanzi"
+      }
+    ],
+    "linkedRows": [
+      {
+        "group": "vocab-0",
+        "key": "vocab-0-1",
+        "classification": {
+          "systems": [
+            "circulatory"
+          ],
+          "regions": []
+        },
+        "sourceLabel": "Artery"
+      },
+      {
+        "group": "vocab-0",
+        "key": "vocab-0-2",
+        "classification": {
+          "systems": [
+            "circulatory"
+          ],
+          "regions": []
+        },
+        "sourceLabel": "Vein"
+      }
+    ],
+    "notes": [
+      "Biểu bì và chân bì là hai lớp chính của da; hình còn minh họa mô dưới da.",
+      "Nang lông, tuyến bã, tuyến mồ hôi và cơ dựng lông là những cấu trúc phụ của da.",
+      "Hình minh họa tận cùng thần kinh tự do, tiểu thể Meissner và tiểu thể Pacini.",
+      "Lớp trong suốt được mô tả trên hình; không nên hiểu là lớp hiện diện ở mọi vùng da."
+    ],
+    "source": {
+      "edition": "Netter 7e (2019)",
+      "pdfPage": 40,
+      "plate": "BP 1",
+      "sourceLabels": 35,
+      "importedRows": 33,
+      "linkedRows": 2,
+      "labelMap": [
+        {
+          "label": "Stratum corneum",
+          "key": "netterbp1-layers-0",
+          "kind": "new"
+        },
+        {
+          "label": "Melanocyte",
+          "key": "netterbp1-layers-1",
+          "kind": "new"
+        },
+        {
+          "label": "Stratum lucidum",
+          "key": "netterbp1-layers-2",
+          "kind": "new"
+        },
+        {
+          "label": "Stratum granulosum",
+          "key": "netterbp1-layers-3",
+          "kind": "new"
+        },
+        {
+          "label": "Epidermis",
+          "key": "netterbp1-layers-4",
+          "kind": "new"
+        },
+        {
+          "label": "Stratum spinosum",
+          "key": "netterbp1-layers-5",
+          "kind": "new"
+        },
+        {
+          "label": "Stratum basale",
+          "key": "netterbp1-layers-6",
+          "kind": "new"
+        },
+        {
+          "label": "Dermal papilla (of papillary layer)",
+          "key": "netterbp1-layers-7",
+          "kind": "new"
+        },
+        {
+          "label": "Dermis",
+          "key": "netterbp1-layers-8",
+          "kind": "new"
+        },
+        {
+          "label": "Reticular layer",
+          "key": "netterbp1-layers-9",
+          "kind": "new"
+        },
+        {
+          "label": "Superficial fascia (hypodermis)",
+          "key": "netterbp1-layers-10",
+          "kind": "new"
+        },
+        {
+          "label": "Elastic fibers",
+          "key": "netterbp1-layers-11",
+          "kind": "new"
+        },
+        {
+          "label": "Skin ligaments (retinacula cutis)",
+          "key": "netterbp1-layers-12",
+          "kind": "new"
+        },
+        {
+          "label": "Pore of sweat gland",
+          "key": "netterbp1-appendages-0",
+          "kind": "new"
+        },
+        {
+          "label": "Hair shaft",
+          "key": "netterbp1-appendages-1",
+          "kind": "new"
+        },
+        {
+          "label": "Arrector pili muscle",
+          "key": "netterbp1-appendages-2",
+          "kind": "new"
+        },
+        {
+          "label": "Sebaceous gland",
+          "key": "netterbp1-appendages-3",
+          "kind": "new"
+        },
+        {
+          "label": "Cuticle",
+          "key": "netterbp1-appendages-4",
+          "kind": "new"
+        },
+        {
+          "label": "Internal sheath",
+          "key": "netterbp1-appendages-5",
+          "kind": "new"
+        },
+        {
+          "label": "Hair follicle",
+          "key": "netterbp1-appendages-6",
+          "kind": "new"
+        },
+        {
+          "label": "External sheath",
+          "key": "netterbp1-appendages-7",
+          "kind": "new"
+        },
+        {
+          "label": "Glassy membrane",
+          "key": "netterbp1-appendages-8",
+          "kind": "new"
+        },
+        {
+          "label": "Connective tissue layer",
+          "key": "netterbp1-appendages-9",
+          "kind": "new"
+        },
+        {
+          "label": "Hair cuticle",
+          "key": "netterbp1-appendages-10",
+          "kind": "new"
+        },
+        {
+          "label": "Sweat gland",
+          "key": "netterbp1-appendages-11",
+          "kind": "new"
+        },
+        {
+          "label": "Hair matrix",
+          "key": "netterbp1-appendages-12",
+          "kind": "new"
+        },
+        {
+          "label": "Papilla of hair follicle",
+          "key": "netterbp1-appendages-13",
+          "kind": "new"
+        },
+        {
+          "label": "Meissner’s corpuscle",
+          "key": "netterbp1-neurovascular-0",
+          "kind": "new"
+        },
+        {
+          "label": "Free nerve endings",
+          "key": "netterbp1-neurovascular-1",
+          "kind": "new"
+        },
+        {
+          "label": "Pacinian corpuscle",
+          "key": "netterbp1-neurovascular-2",
+          "kind": "new"
+        },
+        {
+          "label": "Sensory nerves",
+          "key": "netterbp1-neurovascular-3",
+          "kind": "new"
+        },
+        {
+          "label": "Subcutaneous artery and vein",
+          "key": "netterbp1-neurovascular-4",
+          "kind": "new"
+        },
+        {
+          "label": "Somatic nerve",
+          "key": "netterbp1-neurovascular-5",
+          "kind": "new"
+        },
+        {
+          "label": "Artery",
+          "key": "vocab-0-1",
+          "kind": "linked"
+        },
+        {
+          "label": "Vein",
+          "key": "vocab-0-2",
+          "kind": "linked"
+        }
+      ],
+      "translationStatus": "draft",
+      "classificationNote": "Thiết đồ không xác định vùng cơ thể, giữ Phân vùng chưa chọn. Nhãn Cuticle giữ nguyên, phân biệt với Hair cuticle; thuật ngữ chuyên biệt cần thẩm định."
     },
     "notePolicy": "anatomy-only-v1"
   }

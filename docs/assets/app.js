@@ -52,8 +52,10 @@ function phrase(p,i,onlySaved,preMatched=false){let key='phrase-'+i;if((onlySave
 
 const taxonomy={systems:[["skeletal","Hệ Xương khớp"],["muscular","Hệ Cơ"],["nervous","Hệ Thần kinh"],["circulatory","Hệ Tuần hoàn"],["respiratory","Hệ Hô hấp"],["digestive","Hệ Tiêu hóa"],["urinary","Hệ Tiết niệu"],["reproductive","Hệ Sinh dục"],["endocrine","Hệ Nội tiết"],["sensory","Giác quan - Da"]],regions:[["head","Đầu - Mặt - Cổ"],["thorax","Ngực"],["abdomen","Bụng"],["back","Lưng"],["upper","Chi trên"],["lower","Chi dưới"],["perineum","Đáy chậu"]]};
 let classSelection={systems:{category:'all',other:'all',plate:'all',full:false},regions:{category:'all',other:'all',plate:'all',full:false}};
-function numberedPlate(t){return Number.isFinite(Number((String(t.label||'').match(/^\s*(\d+)\s*·/)||[])[1]));}
-function plateNumber(t){return Number((String(t.label||'').match(/^\s*(\d+)\s*·/)||[])[1])||0;}
+function plateCode(t){return (String(t.label||'').match(/^\s*((?:BP\s*)?\d+)\s*·/i)||[])[1]?.replace(/^BP\s*/i,'BP ')||'';}
+function numberedPlate(t){return !!plateCode(t);}
+function plateRank(code){const s=String(code);return /^BP/i.test(s)?10000+Number(s.replace(/^BP\s*/i,'')):Number(s)||0;}
+function plateNumber(t){return plateRank(plateCode(t));}
 function renderClassification(){
  const axis=active==='systems'?'systems':'regions',other=axis==='systems'?'regions':'systems',state=classSelection[axis];
  const plates=data.filter(numberedPlate).sort((a,b)=>plateNumber(a)-plateNumber(b));
@@ -92,7 +94,7 @@ function renderClassification(){
    if(single&&t.id!==state.plate)continue;
    const rows=filtered.filter(x=>x.t.id===t.id);
    if(!rows.length&&!(single&&state.full))continue;
-   if(!single){const heading=el('h2','resultgroup',t.title+' · Plate '+plateNumber(t));main.append(heading);const open=el('button','tab','Mở Plate '+plateNumber(t));open.type='button';open.onclick=()=>{state.plate=t.id;state.full=false;render();};main.append(open);}
+   if(!single){const heading=el('h2','resultgroup',t.title+' · Plate '+plateCode(t));main.append(heading);const open=el('button','tab','Mở Plate '+plateCode(t));open.type='button';open.onclick=()=>{state.plate=t.id;state.full=false;render();};main.append(open);}
    const groups=[...new Map(rows.map(x=>[x.g.id,x.g])).values()];
    for(const g of groups){const list=rows.filter(x=>x.g.id===g.id);if(list.length)table(t,g,list);}
    if(single&&state.full){for(const g of t.groups.filter(g=>!g.multilingual)){const list=entries(t,g,false);if(list.length)table(t,g,list);}}
@@ -155,7 +157,7 @@ function renderPhrases(){
  select('Hệ cơ quan',systems.map(([id,name])=>[id,name,records.filter(x=>check(x.c.systems,id)).length]),phraseFilter.system,value=>{phraseFilter.system=value;phraseFilter.plate='all';render();});
  select('Phân vùng',regions.map(([id,name])=>[id,name,records.filter(x=>check(x.c.regions,id)).length]),phraseFilter.region,value=>{phraseFilter.region=value;phraseFilter.plate='all';render();});
  const matching=records.filter(x=>check(x.c.systems,phraseFilter.system)&&check(x.c.regions,phraseFilter.region));
- const plateIds=[...new Set(matching.map(x=>String(x.c.plate||'')).filter(Boolean))].sort((a,b)=>Number(a)-Number(b));
+ const plateIds=[...new Set(matching.map(x=>String(x.c.plate||'')).filter(Boolean))].sort((a,b)=>plateRank(a)-plateRank(b));
  if(phraseFilter.plate!=='all'&&!plateIds.includes(phraseFilter.plate))phraseFilter.plate='all';
  select('Trang Atlas (Plate)',[['all','Tất cả Plate',matching.length],...plateIds.map(id=>[id,'Plate '+id,matching.filter(x=>String(x.c.plate)===id).length])],phraseFilter.plate,value=>{phraseFilter.plate=value;render();});
  const reset=el('button','phrase-reset','Đặt lại');reset.type='button';reset.onclick=()=>{phraseFilter={system:'all',region:'all',plate:'all'};q.value='';render()};panel.append(reset);
