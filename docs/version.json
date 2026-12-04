@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "revision": "2026-12-04-flashcard-taxonomy",
+  "revision": "2026-12-04-netter7e-batch-001",
   "status": "learning_draft_unreviewed",
-  "term_rows": 360,
+  "term_rows": 382,
   "specialized_rows": 27,
-  "phrase_rows": 10,
+  "phrase_rows": 13,
   "note_policy": "anatomy-only-v1",
   "taxonomy_version": 1,
   "navigation": "system-region-nested-plates",
@@ -22,5 +22,21 @@
     "topic",
     "from",
     "to"
-  ]
+  ],
+  "import_progress": {
+    "total_pdf_pages": 787,
+    "next_pdf_page": 34,
+    "imported_pdf_pages": [
+      33
+    ],
+    "existing_needs_pdf_audit": [
+      119,
+      200,
+      590,
+      591,
+      593,
+      673
+    ],
+    "ledger": "audit/netter7e-progress.json"
+  }
 }

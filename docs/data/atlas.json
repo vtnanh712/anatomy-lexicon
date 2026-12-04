@@ -6486,6 +6486,114 @@
             "jié jié",
             "kết tiết",
             "asthi ubhar"
+          ],
+          [
+            "Coronal plane",
+            "冠状面",
+            "かんじょうめん",
+            "Kanjōmen",
+            "관상면",
+            "gwansangmyeon",
+            "冠状面",
+            "guān zhuàng miàn",
+            "quan trạng diện",
+            "koronal tal"
+          ],
+          [
+            "Transverse plane",
+            "横断面",
+            "おうだんめん",
+            "Ōdanmen",
+            "가로면",
+            "garomyeon",
+            "横断面",
+            "héng duàn miàn",
+            "hoành đoạn diện",
+            "anuprasth tal"
+          ],
+          [
+            "Sagittal plane",
+            "矢状面",
+            "しじょうめん",
+            "Shijōmen",
+            "시상면",
+            "sisangmyeon",
+            "矢状面",
+            "shǐ zhuàng miàn",
+            "thỉ trạng diện",
+            "sagital tal"
+          ],
+          [
+            "Right",
+            "右",
+            "みぎ",
+            "Migi",
+            "오른쪽",
+            "oreunjjok",
+            "右",
+            "yòu",
+            "hữu",
+            "daaya"
+          ],
+          [
+            "Left",
+            "左",
+            "ひだり",
+            "Hidari",
+            "왼쪽",
+            "oenjjok",
+            "左",
+            "zuǒ",
+            "tả",
+            "baaya"
+          ],
+          [
+            "Cranial",
+            "頭側",
+            "とうそく",
+            "Tōsoku",
+            "머리쪽",
+            "meorijjok",
+            "头侧",
+            "tóu cè",
+            "đầu trắc",
+            "shirshiya"
+          ],
+          [
+            "Caudal",
+            "尾側",
+            "びそく",
+            "Bisoku",
+            "꼬리쪽",
+            "kkorijjok",
+            "尾侧",
+            "wěi cè",
+            "vĩ trắc",
+            "puchchhiya"
+          ],
+          [
+            "Proximal",
+            "近位",
+            "きんい",
+            "Kin'i",
+            "몸쪽",
+            "momjjok",
+            "近端",
+            "jìn duān",
+            "cận đoan",
+            "samipasth"
+          ],
+          [
+            "Distal",
+            "遠位",
+            "えんい",
+            "En'i",
+            "먼쪽",
+            "meonjjok",
+            "远端",
+            "yuǎn duān",
+            "viễn đoan",
+            "doorasth"
           ]
         ],
         "id": "vocab-2",
@@ -6582,6 +6690,42 @@
             "systems": [
               "skeletal"
             ],
+            "regions": []
+          },
+          {
+            "systems": [],
+            "regions": []
+          },
+          {
+            "systems": [],
+            "regions": []
+          },
+          {
+            "systems": [],
+            "regions": []
+          },
+          {
+            "systems": [],
+            "regions": []
+          },
+          {
+            "systems": [],
+            "regions": []
+          },
+          {
+            "systems": [],
+            "regions": []
+          },
+          {
+            "systems": [],
+            "regions": []
+          },
+          {
+            "systems": [],
+            "regions": []
+          },
+          {
+            "systems": [],
             "regions": []
           }
         ],
@@ -7689,6 +7833,46 @@
       "行": {
         "hv": "hành",
         "meaning": "đi, vận hành"
+      },
+      "冠": {
+        "hv": "quan",
+        "meaning": "mũ, đỉnh"
+      },
+      "状": {
+        "hv": "trạng",
+        "meaning": "hình dạng"
+      },
+      "横": {
+        "hv": "hoành",
+        "meaning": "ngang"
+      },
+      "矢": {
+        "hv": "thỉ",
+        "meaning": "mũi tên"
+      },
+      "右": {
+        "hv": "hữu",
+        "meaning": "phải"
+      },
+      "左": {
+        "hv": "tả",
+        "meaning": "trái"
+      },
+      "尾": {
+        "hv": "vĩ",
+        "meaning": "đuôi"
+      },
+      "近": {
+        "hv": "cận",
+        "meaning": "gần"
+      },
+      "位": {
+        "hv": "vị",
+        "meaning": "vị trí"
+      },
+      "遠": {
+        "hv": "viễn",
+        "meaning": "xa"
       }
     },
     "rootGlossaryStatus": "learning_components_draft",
@@ -7798,6 +7982,33 @@
         "Chōkyō shinkei wa zenkyokin o shihai suru.",
         "Thần kinh ngực dài chi phối cơ răng trước.",
         "Lambi vakshiya tantrika agra seretas peshi ko tantrika aapurti deti hai."
+      ],
+      [
+        "Mặt phẳng cơ thể",
+        "The coronal plane separates anterior and posterior parts.",
+        "冠状面は身体を前部と後部に分ける。",
+        "かんじょうめんはしんたいをぜんぶとこうぶにわける。",
+        "Kanjōmen wa shintai o zenbu to kōbu ni wakeru.",
+        "Mặt phẳng trán chia cơ thể thành phần trước và phần sau.",
+        "Koronal tal sharir ko agra aur pashch bhagon mein baantta hai."
+      ],
+      [
+        "Mặt phẳng cơ thể",
+        "The sagittal plane separates right and left parts.",
+        "矢状面は身体を右側と左側に分ける。",
+        "しじょうめんはしんたいをみぎがわとひだりがわにわける。",
+        "Shijōmen wa shintai o migigawa to hidarigawa ni wakeru.",
+        "Mặt phẳng dọc chia cơ thể thành phần phải và phần trái.",
+        "Sagital tal sharir ko daaye aur baaye bhagon mein baantta hai."
+      ],
+      [
+        "Mặt phẳng cơ thể",
+        "The transverse plane separates superior and inferior parts.",
+        "横断面は身体を上部と下部に分ける。",
+        "おうだんめんはしんたいをじょうぶとかぶにわける。",
+        "Ōdanmen wa shintai o jōbu to kabu ni wakeru.",
+        "Mặt phẳng ngang chia cơ thể thành phần trên và phần dưới.",
+        "Anuprasth tal sharir ko upar aur neeche ke bhagon mein baantta hai."
       ]
     ],
     "notes": [],
@@ -7902,6 +8113,21 @@
           "thorax"
         ],
         "plate": "419"
+      },
+      {
+        "systems": [],
+        "regions": [],
+        "plate": "1"
+      },
+      {
+        "systems": [],
+        "regions": [],
+        "plate": "1"
+      },
+      {
+        "systems": [],
+        "regions": [],
+        "plate": "1"
       }
     ]
   },
@@ -8944,6 +9170,271 @@
       "Gốc từ: 動脈 = động mạch; 大脳 = đại não; 小脳 = tiểu não; 頸 = cổ; 交通 = giao thông/nối thông; 椎骨 = đốt sống; 脊髄 = tủy sống. Đọc tiếng Nhật theo Hiragana, không dùng âm Hán Việt thay cho cách đọc tiếng Nhật.",
       "Nguồn đối chiếu động mạch mũi ngoài: https://www.ncbi.nlm.nih.gov/books/NBK546681/; danh pháp đa ngôn ngữ còn ở mức mô tả."
     ],
+    "notePolicy": "anatomy-only-v1"
+  },
+  {
+    "id": "netter1",
+    "label": "1 · Mặt phẳng và định hướng",
+    "title": "Mặt phẳng cơ thể và thuật ngữ liên quan",
+    "jp": "身体の断面と方向",
+    "reading": "しんたいのだんめんとほうこう",
+    "desc": "Plate 1 · PDF 33",
+    "groups": [
+      {
+        "id": "netter1-0",
+        "title": "Mặt phẳng và thuật ngữ định hướng",
+        "headers": [
+          "English",
+          "Kanji / Kana",
+          "Hiragana",
+          "Romaji",
+          "Korean (Hangul)",
+          "Korean Romanization",
+          "Chinese (Hanzi)",
+          "Pinyin",
+          "Hán Việt",
+          "Hindi (Latin)"
+        ],
+        "rows": [
+          [
+            "Coronal plane",
+            "冠状面",
+            "かんじょうめん",
+            "Kanjōmen",
+            "관상면",
+            "gwansangmyeon",
+            "冠状面",
+            "guān zhuàng miàn",
+            "quan trạng diện",
+            "koronal tal"
+          ],
+          [
+            "Transverse plane",
+            "横断面",
+            "おうだんめん",
+            "Ōdanmen",
+            "가로면",
+            "garomyeon",
+            "横断面",
+            "héng duàn miàn",
+            "hoành đoạn diện",
+            "anuprasth tal"
+          ],
+          [
+            "Posterior or dorsal",
+            "後方・背側",
+            "こうほう・はいそく",
+            "Kōhō · Haisoku",
+            "뒤쪽 또는 등쪽",
+            "dwijjok ttoneun deungjjok",
+            "后方或背侧",
+            "hòu fāng huò bèi cè",
+            "hậu phương hoặc bối trắc",
+            "pashch ya prishthiya"
+          ],
+          [
+            "Anterior or ventral",
+            "前方・腹側",
+            "ぜんぽう・ふくそく",
+            "Zenpō · Fukusoku",
+            "앞쪽 또는 배쪽",
+            "apjjok ttoneun baejjok",
+            "前方或腹侧",
+            "qián fāng huò fù cè",
+            "tiền phương hoặc phúc trắc",
+            "agra ya udariya"
+          ],
+          [
+            "Sagittal plane",
+            "矢状面",
+            "しじょうめん",
+            "Shijōmen",
+            "시상면",
+            "sisangmyeon",
+            "矢状面",
+            "shǐ zhuàng miàn",
+            "thỉ trạng diện",
+            "sagital tal"
+          ],
+          [
+            "Right",
+            "右",
+            "みぎ",
+            "Migi",
+            "오른쪽",
+            "oreunjjok",
+            "右",
+            "yòu",
+            "hữu",
+            "daaya"
+          ],
+          [
+            "Left",
+            "左",
+            "ひだり",
+            "Hidari",
+            "왼쪽",
+            "oenjjok",
+            "左",
+            "zuǒ",
+            "tả",
+            "baaya"
+          ],
+          [
+            "Superior",
+            "上方",
+            "じょうほう",
+            "Jōhō",
+            "위쪽",
+            "wijjok",
+            "上方",
+            "shàng fāng",
+            "thượng phương",
+            "urdhva"
+          ],
+          [
+            "Cranial",
+            "頭側",
+            "とうそく",
+            "Tōsoku",
+            "머리쪽",
+            "meorijjok",
+            "头侧",
+            "tóu cè",
+            "đầu trắc",
+            "shirshiya"
+          ],
+          [
+            "Caudal",
+            "尾側",
+            "びそく",
+            "Bisoku",
+            "꼬리쪽",
+            "kkorijjok",
+            "尾侧",
+            "wěi cè",
+            "vĩ trắc",
+            "puchchhiya"
+          ],
+          [
+            "Proximal",
+            "近位",
+            "きんい",
+            "Kin'i",
+            "몸쪽",
+            "momjjok",
+            "近端",
+            "jìn duān",
+            "cận đoan",
+            "samipasth"
+          ],
+          [
+            "Distal",
+            "遠位",
+            "えんい",
+            "En'i",
+            "먼쪽",
+            "meonjjok",
+            "远端",
+            "yuǎn duān",
+            "viễn đoan",
+            "doorasth"
+          ],
+          [
+            "Inferior",
+            "下方",
+            "かほう",
+            "Kahō",
+            "아래쪽",
+            "araejjok",
+            "下方",
+            "xià fāng",
+            "hạ phương",
+            "nimna"
+          ]
+        ],
+        "classification": [
+          {
+            "systems": [],
+            "regions": []
+          },
+          {
+            "systems": [],
+            "regions": []
+          },
+          {
+            "systems": [],
+            "regions": []
+          },
+          {
+            "systems": [],
+            "regions": []
+          },
+          {
+            "systems": [],
+            "regions": []
+          },
+          {
+            "systems": [],
+            "regions": []
+          },
+          {
+            "systems": [],
+            "regions": []
+          },
+          {
+            "systems": [],
+            "regions": []
+          },
+          {
+            "systems": [],
+            "regions": []
+          },
+          {
+            "systems": [],
+            "regions": []
+          },
+          {
+            "systems": [],
+            "regions": []
+          },
+          {
+            "systems": [],
+            "regions": []
+          },
+          {
+            "systems": [],
+            "regions": []
+          }
+        ],
+        "multilingual": true,
+        "koStatus": "draft",
+        "hiStatus": "draft_mixed_loanwords",
+        "hvStatus": "draft_reading_from_hanzi"
+      }
+    ],
+    "linkedRows": [
+      {
+        "group": "vocab-2",
+        "key": "vocab-2-2"
+      },
+      {
+        "group": "vocab-2",
+        "key": "vocab-2-3"
+      }
+    ],
+    "notes": [
+      "Mặt phẳng trán, ngang và dọc là ba mặt phẳng quy chiếu cơ bản.",
+      "Các hướng trước–sau, trên–dưới, trong–ngoài và gần–xa được xác định theo tư thế giải phẫu và mốc quy chiếu."
+    ],
+    "source": {
+      "edition": "Netter 7e (2019)",
+      "pdfPage": 33,
+      "plate": "1",
+      "sourceLabels": 15,
+      "importedRows": 13,
+      "linkedRows": 2
+    },
     "notePolicy": "anatomy-only-v1"
   }
 ]
