@@ -170,11 +170,54 @@ list.forEach(t=>{let groups=t.groups.filter(g=>active!=='dictionary'||g.multilin
 
 
 
-let flashState={from:0,to:1,position:0,revealed:false,topic:'all',known:0,seen:0};
-function renderFlash(){const s=flashState;const wrap=el('section','contrib');main.append(wrap);wrap.append(el('h2','','Ôn tập Flashcard'),el('p','sub','Chọn ngôn ngữ hai mặt, chủ đề và tự đánh giá. Kết quả phiên hiện tại, không đồng bộ giữa thiết bị.'));const ctrl=el('div','contrib-panel'),grid=el('div','contrib-grid');ctrl.append(grid);wrap.append(ctrl);const labels=['English','Japanese','Hiragana','Romaji','Korean','Korean Romanization','Chinese','Pinyin','Hán Việt','Hindi (Latin)'];function select(label,options,value,handler){let l=el('label','',label),x=el('select');options.forEach(([v,n])=>{const o=el('option','',n);o.value=v;x.append(o);});x.value=value;x.onchange=()=>{handler(x.value);s.position=0;s.revealed=false;s.known=0;s.seen=0;renderFlashReplace();};l.append(x);grid.append(l);return x;}
-select('Mặt trước',labels.map((v,i)=>[i,v]),s.from,v=>{s.from=Number(v);if(s.from===s.to)s.to=(s.from+1)%10;});select('Mặt sau',labels.map((v,i)=>[i,v]),s.to,v=>{s.to=Number(v);if(s.to===s.from)s.from=(s.to+1)%10;});select('Chủ đề',[['all','Tất cả'],...data.filter(t=>t.groups.some(g=>g.multilingual)).map(t=>[t.id,t.title])],s.topic,v=>s.topic=v);
-const pool=[],seen=new Set();data.filter(t=>s.topic==='all'||t.id===s.topic).forEach(t=>t.groups.filter(g=>g.multilingual).forEach(g=>g.rows.forEach(r=>{const k=r[0].toLowerCase()+'|'+r[1];const cardRow=primaryColumns.map(h=>r[g.headers.indexOf(h)]||'');if(cardRow[s.from]&&cardRow[s.to]&&!seen.has(k)){seen.add(k);pool.push(cardRow);}})));if(!pool.length){wrap.append(el('p','','Chưa có thuật ngữ cho lựa chọn này.'));return;}s.position=Math.max(0,Math.min(s.position,pool.length-1));const row=pool[s.position];const card=el('div','contrib-panel flashcard');wrap.append(card);card.append(el('p','sub','Thẻ '+(s.position+1)+' / '+pool.length+' · '+labels[s.from]),el('div','flash-front',row[s.from]));if(s.revealed){card.append(el('p','sub',labels[s.to]),el('div','flash-back',row[s.to]));}
-const buttons=el('div','contrib-actions');card.append(buttons);function button(label,handler,cls=''){const b=el('button',cls,label);b.type='button';b.onclick=handler;buttons.append(b);}button('← Trước',()=>{s.position=(s.position+pool.length-1)%pool.length;s.revealed=false;renderFlashReplace();});button(s.revealed?'Ẩn đáp án':'Hiện đáp án',()=>{s.revealed=!s.revealed;renderFlashReplace();},'contrib-primary');button('Tiếp →',()=>{s.position=(s.position+1)%pool.length;s.revealed=false;renderFlashReplace();});if(s.revealed){button('Chưa nhớ',()=>{s.seen++;s.position=(s.position+1)%pool.length;s.revealed=false;renderFlashReplace();});button('Đã nhớ',()=>{s.known++;s.seen++;s.position=(s.position+1)%pool.length;s.revealed=false;renderFlashReplace();});}card.append(el('p','sub','Đánh giá trong phiên: '+s.known+' / '+s.seen+' đã nhớ.'));}
+let flashState={from:0,to:1,position:0,revealed:false,system:'all',region:'all',topic:'all',known:0,seen:0};
+function flashRecords(){
+ const groupMap=new Map(data.flatMap(t=>t.groups.map(g=>[g.id,g])));
+ const record=(t,g,r,i)=>({topic:t.id,key:g.id+'-'+i,row:primaryColumns.map(h=>r[g.headers.indexOf(h)]||''),c:g.classification?.[i]||{systems:[],regions:[]}});
+ return data.flatMap(t=>{
+ const own=t.groups.filter(g=>g.multilingual).flatMap(g=>g.rows.map((r,i)=>record(t,g,r,i)));
+ const linked=(t.linkedRows||[]).flatMap(ref=>{const g=groupMap.get(ref.group);if(!g?.multilingual)return [];const i=Number(ref.key.slice(g.id.length+1));return g.rows[i]?[record(t,g,g.rows[i],i)]:[];});
+ return [...own,...linked];
+ });
+}
+function flashMatches(values,id){return id==='all'||(id==='unclassified'?!(values||[]).length:(values||[]).includes(id));}
+function flashPool(records,s){
+ const seen=new Set(),pool=[];
+ for(const x of records){if(!flashMatches(x.c.systems,s.system)||!flashMatches(x.c.regions,s.region)||(s.topic!=='all'&&x.topic!==s.topic))continue;const row=x.row;if(!row[s.from]||!row[s.to])continue;const k=row[0].toLowerCase()+'|'+row[1];if(seen.has(k))continue;seen.add(k);pool.push(x);}
+ return pool;
+}
+function renderFlash(){
+ const s=flashState,records=flashRecords(),labels=['English','Kanji / Kana','Hiragana','Romaji','Korean (Hangul)','Korean Romanization','Chinese (Hanzi)','Pinyin','Hán Việt','Hindi (Latin)'];
+ const wrap=el('section','contrib');main.append(wrap);wrap.append(el('h2','','Ôn tập Flashcard'),el('p','sub','Chọn hệ cơ quan, phân vùng và hai mặt thẻ.'));
+ const ctrl=el('div','contrib-panel'),grid=el('div','flash-filter-grid');ctrl.append(grid);wrap.append(ctrl);
+ function resetSession(){s.position=0;s.revealed=false;s.known=0;s.seen=0;}
+ function select(label,options,value,handler){const l=el('label','flash-filter-field'),x=el('select');l.append(el('span','',label));x.setAttribute('aria-label',label);for(const [v,n] of options){const o=el('option','',n);o.value=String(v);x.append(o);}x.value=String(value);x.onchange=()=>{handler(x.value);resetSession();renderFlashReplace();};l.append(x);grid.append(l);return x;}
+ const systems=[['all','Tất cả hệ cơ quan'],...taxonomy.systems,['unclassified','<chưa chọn hệ cơ quan>']];
+ const regions=[['all','Tất cả phân vùng'],...taxonomy.regions];
+ function count(overrides){return flashPool(records,{...s,...overrides}).length;}
+ select('Hệ cơ quan',systems.map(([id,name])=>[id,name+' ('+count({system:id,topic:'all'})+')']),s.system,v=>{s.system=v;s.topic='all';});
+ select('Phân vùng',regions.map(([id,name])=>[id,name+' ('+count({region:id,topic:'all'})+')']),s.region,v=>{s.region=v;s.topic='all';});
+ const available=data.filter(t=>t.groups.some(g=>g.multilingual)&&count({topic:t.id})>0).sort((a,b)=>Number(numberedPlate(b))-Number(numberedPlate(a))||(numberedPlate(a)&&numberedPlate(b)?plateNumber(a)-plateNumber(b):0));
+ if(s.topic!=='all'&&!available.some(t=>t.id===s.topic)){s.topic='all';resetSession();}
+ select('Trang Atlas / Chủ đề',[['all','Tất cả ('+count({topic:'all'})+')'],...available.map(t=>[t.id,t.label+' ('+count({topic:t.id})+')'])],s.topic,v=>{s.topic=v;});
+ select('Mặt trước',labels.map((v,i)=>[i,v]),s.from,v=>{s.from=Number(v);if(s.from===s.to)s.to=(s.from+1)%labels.length;});
+ select('Mặt sau',labels.map((v,i)=>[i,v]),s.to,v=>{s.to=Number(v);if(s.to===s.from)s.from=(s.to+1)%labels.length;});
+ const reset=el('button','flash-reset','Đặt lại bộ lọc');reset.type='button';reset.onclick=()=>{s.system='all';s.region='all';s.topic='all';resetSession();renderFlashReplace()};grid.append(reset);
+ const pool=flashPool(records,s);
+ wrap.append(el('p','resultline',pool.length+' thẻ phù hợp'));
+ if(!pool.length){wrap.append(el('div','empty','Chưa có thuật ngữ phù hợp với lựa chọn này.'));return;}
+ s.position=Math.max(0,Math.min(s.position,pool.length-1));const current=pool[s.position],row=current.row;
+ const card=el('div','contrib-panel flashcard');wrap.append(card);
+ card.append(el('p','sub','Thẻ '+(s.position+1)+' / '+pool.length+' · '+labels[s.from]),el('div','flash-front',row[s.from]));
+ const flip=()=>{s.revealed=!s.revealed;renderFlashReplace();};
+ if(s.revealed)card.append(el('p','sub',labels[s.to]),el('div','flash-back',row[s.to]));
+ const buttons=el('div','contrib-actions');card.append(buttons);
+ function button(label,handler,cls=''){const b=el('button',cls,label);b.type='button';b.onclick=handler;buttons.append(b);}
+ function step(dir){s.position=(s.position+dir+pool.length)%pool.length;s.revealed=false;renderFlashReplace();}
+ button('← Trước',()=>step(-1));button(s.revealed?'Ẩn đáp án':'Hiện đáp án',flip,'contrib-primary');button('Tiếp →',()=>step(1));
+ if(s.revealed){button('Chưa nhớ',()=>{s.seen++;step(1);});button('Đã nhớ',()=>{s.known++;s.seen++;step(1);});}
+ card.append(el('p','sub','Đánh giá trong phiên: '+s.known+' / '+s.seen+' đã nhớ.'));
+}
 function renderFlashReplace(){main.replaceChildren();renderFlash();}
 
 let contributionDraft={file:null,objectURL:'',book:'Netter – Atlas of Human Anatomy',plate:'',region:'',note:''};
