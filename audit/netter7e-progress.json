@@ -5,7 +5,7 @@
   "plate_bonus": 117,
   "read_text_extraction_errors": 0,
   "scope": "Page-by-page inventory and incremental vocabulary import; no source PDF or illustrations published. Front matter checked for page type only, not full scholarly content review. Translation drafts require verification.",
-  "next_pdf_page": 37,
+  "next_pdf_page": 39,
   "pages": [
     {
       "pdf_page": 1,
@@ -213,12 +213,28 @@
     {
       "pdf_page": 37,
       "type": "plate",
-      "status": "pending"
+      "status": "imported_draft",
+      "plate": "5",
+      "labels": 29,
+      "rows_added": 22,
+      "linked_existing": 7,
+      "issues": [
+        "3 mục âm Hán Việt 髂 chưa xác minh."
+      ],
+      "reviewed_text_and_image": true
     },
     {
       "pdf_page": 38,
       "type": "plate",
-      "status": "pending"
+      "status": "imported_draft",
+      "plate": "6",
+      "labels": 21,
+      "rows_added": 21,
+      "linked_existing": 0,
+      "issues": [
+        "Các cụm diễn đạt quá trình dẫn truyền và bản dịch chuyên ngành là bản nháp."
+      ],
+      "reviewed_text_and_image": true
     },
     {
       "pdf_page": 39,

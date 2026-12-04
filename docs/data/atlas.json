@@ -5861,6 +5861,150 @@
             "dòng mài gōng",
             "động mạch cung",
             "dhamani chaap"
+          ],
+          [
+            "Superficial veins",
+            "浅静脈",
+            "せんじょうみゃく",
+            "Sen jōmyaku",
+            "얕은정맥",
+            "yateunjeongmaek",
+            "浅静脉",
+            "qiǎn jìng mài",
+            "thiển tĩnh mạch",
+            "satahi shirayen"
+          ],
+          [
+            "Deep veins",
+            "深静脈",
+            "しんじょうみゃく",
+            "Shin jōmyaku",
+            "깊은정맥",
+            "gipeunjeongmaek",
+            "深静脉",
+            "shēn jìng mài",
+            "thâm tĩnh mạch",
+            "gahari shirayen"
+          ],
+          [
+            "Central nervous system",
+            "中枢神経系",
+            "ちゅうすうしんけいけい",
+            "Chūsū shinkeikei",
+            "중추신경계",
+            "jungchusingyeonggye",
+            "中枢神经系统",
+            "zhōng shū shén jīng xì tǒng",
+            "trung xu thần kinh hệ thống",
+            "kendriya tantrika tantra"
+          ],
+          [
+            "Brain",
+            "脳",
+            "のう",
+            "Nō",
+            "뇌",
+            "noe",
+            "脑",
+            "nǎo",
+            "não",
+            "mastishk"
+          ],
+          [
+            "Spinal cord",
+            "脊髄",
+            "せきずい",
+            "Sekizui",
+            "척수",
+            "cheoksu",
+            "脊髓",
+            "jǐ suǐ",
+            "tích tủy",
+            "merurajju"
+          ],
+          [
+            "Peripheral nervous system",
+            "末梢神経系",
+            "まっしょうしんけいけい",
+            "Masshō shinkeikei",
+            "말초신경계",
+            "malchosingyeonggye",
+            "周围神经系统",
+            "zhōu wéi shén jīng xì tǒng",
+            "chu vi thần kinh hệ thống",
+            "paridhiya tantrika tantra"
+          ],
+          [
+            "Receptors",
+            "受容器",
+            "じゅようき",
+            "Juyōki",
+            "수용기",
+            "suyonggi",
+            "感受器",
+            "gǎn shòu qì",
+            "cảm thụ khí",
+            "grahak"
+          ],
+          [
+            "Skeletal muscle",
+            "骨格筋",
+            "こっかくきん",
+            "Kokkakukin",
+            "뼈대근육",
+            "ppyeodaegeunyuk",
+            "骨骼肌",
+            "gǔ gé jī",
+            "cốt cách cơ",
+            "kankaliya peshi"
+          ],
+          [
+            "Smooth muscle",
+            "平滑筋",
+            "へいかつきん",
+            "Heikatsukin",
+            "민무늬근육",
+            "minmunuigeunyuk",
+            "平滑肌",
+            "píng huá jī",
+            "bình hoạt cơ",
+            "chikni peshi"
+          ],
+          [
+            "Cardiac muscle",
+            "心筋",
+            "しんきん",
+            "Shinkin",
+            "심장근육",
+            "simjanggeunyuk",
+            "心肌",
+            "xīn jī",
+            "tâm cơ",
+            "hriday peshi"
+          ],
+          [
+            "Glands",
+            "腺",
+            "せん",
+            "Sen",
+            "샘",
+            "saem",
+            "腺",
+            "xiàn",
+            "tuyến",
+            "granthiyan"
+          ],
+          [
+            "Effectors",
+            "効果器",
+            "こうかき",
+            "Kōkaki",
+            "효과기",
+            "hyogwagi",
+            "效应器",
+            "xiào yìng qì",
+            "hiệu ứng khí",
+            "prabhavak"
           ]
         ],
         "id": "vocab-0",
@@ -5991,6 +6135,83 @@
           {
             "systems": [
               "circulatory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": [
+              "back"
+            ]
+          },
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "muscular",
+              "circulatory"
+            ],
+            "regions": [
+              "thorax"
+            ]
+          },
+          {
+            "systems": [],
+            "regions": []
+          },
+          {
+            "systems": [
+              "nervous"
             ],
             "regions": []
           }
@@ -8144,6 +8365,74 @@
       "診": {
         "hv": "chẩn",
         "meaning": "khám, chẩn đoán"
+      },
+      "枢": {
+        "hv": "xu",
+        "meaning": "trục, trung tâm"
+      },
+      "系": {
+        "hv": "hệ",
+        "meaning": "hệ thống, liên hệ"
+      },
+      "脳": {
+        "hv": "não",
+        "meaning": "não"
+      },
+      "脊": {
+        "hv": "tích",
+        "meaning": "cột sống, lưng"
+      },
+      "髄": {
+        "hv": "tủy",
+        "meaning": "tủy"
+      },
+      "末": {
+        "hv": "mạt",
+        "meaning": "cuối"
+      },
+      "梢": {
+        "hv": "sao",
+        "meaning": "ngọn, đầu xa"
+      },
+      "受": {
+        "hv": "thụ",
+        "meaning": "nhận"
+      },
+      "容": {
+        "hv": "dung",
+        "meaning": "chứa, tiếp nhận"
+      },
+      "器": {
+        "hv": "khí",
+        "meaning": "cơ quan, dụng cụ"
+      },
+      "格": {
+        "hv": "cách",
+        "meaning": "khung, khuôn"
+      },
+      "平": {
+        "hv": "bình",
+        "meaning": "bằng"
+      },
+      "滑": {
+        "hv": "hoạt",
+        "meaning": "trơn"
+      },
+      "心": {
+        "hv": "tâm",
+        "meaning": "tim"
+      },
+      "腺": {
+        "hv": "tuyến",
+        "meaning": "tuyến"
+      },
+      "効": {
+        "hv": "hiệu",
+        "meaning": "hiệu quả"
+      },
+      "果": {
+        "hv": "quả",
+        "meaning": "kết quả"
       }
     },
     "rootGlossaryStatus": "learning_components_draft",
@@ -8361,6 +8650,60 @@
         "Sokuhai dōmyaku no hakudō wa sokuhai de shokuchi dekiru.",
         "Có thể bắt mạch động mạch mu chân ở mu chân.",
         "Dorsalis pedis dhamani ki nabz paon ki oopari satah par mahsoos ki ja sakti hai."
+      ],
+      [
+        "Tĩnh mạch hệ thống",
+        "The superior vena cava returns blood to the right atrium.",
+        "上大静脈は右心房に血液を戻す。",
+        "じょうだいじょうみゃくはうしんぼうにけつえきをもどす。",
+        "Jōdaijōmyaku wa ushinbō ni ketsueki o modosu.",
+        "Tĩnh mạch chủ trên đưa máu về tâm nhĩ phải.",
+        "Urdhva vena kava rakt ko daahine aalind mein lautati hai."
+      ],
+      [
+        "Tĩnh mạch chi trên",
+        "The cephalic vein is a superficial vein of the upper limb.",
+        "橈側皮静脈は上肢の浅静脈である。",
+        "とうそくひじょうみゃくはじょうしのせんじょうみゃくである。",
+        "Tōsoku hi jōmyaku wa jōshi no sen jōmyaku de aru.",
+        "Tĩnh mạch đầu là tĩnh mạch nông của chi trên.",
+        "Sefalik shira oopri ang ki satahi shira hai."
+      ],
+      [
+        "Tĩnh mạch chi dưới",
+        "The great saphenous vein is a superficial vein of the lower limb.",
+        "大伏在静脈は下肢の浅静脈である。",
+        "だいふくざいじょうみゃくはかしのせんじょうみゃくである。",
+        "Daifukuzai jōmyaku wa kashi no sen jōmyaku de aru.",
+        "Tĩnh mạch hiển lớn là tĩnh mạch nông của chi dưới.",
+        "Badi safenas shira nichle ang ki satahi shira hai."
+      ],
+      [
+        "Hệ thần kinh trung ương",
+        "The central nervous system consists of the brain and spinal cord.",
+        "中枢神経系は脳と脊髄からなる。",
+        "ちゅうすうしんけいけいはのうとせきずいからなる。",
+        "Chūsū shinkeikei wa nō to sekizui kara naru.",
+        "Hệ thần kinh trung ương gồm não và tủy sống.",
+        "Kendriya tantrika tantra mastishk aur merurajju se bana hai."
+      ],
+      [
+        "Đường cảm giác",
+        "Sensory signals travel toward the central nervous system.",
+        "感覚信号は中枢神経系へ伝わる。",
+        "かんかくしんごうはちゅうすうしんけいけいへつたわる。",
+        "Kankaku shingō wa chūsū shinkeikei e tsutawaru.",
+        "Tín hiệu cảm giác được dẫn truyền về hệ thần kinh trung ương.",
+        "Sanvedi sanket kendriya tantrika tantra ki or jaate hain."
+      ],
+      [
+        "Hệ thần kinh tự chủ",
+        "The autonomic nervous system regulates smooth muscle, cardiac muscle and glands.",
+        "自律神経系は平滑筋、心筋、腺を調節する。",
+        "じりつしんけいけいはへいかつきん、しんきん、せんをちょうせつする。",
+        "Jiritsu shinkeikei wa heikatsukin, shinkin, sen o chōsetsu suru.",
+        "Hệ thần kinh tự chủ điều hòa cơ trơn, cơ tim và tuyến.",
+        "Svayatt tantrika tantra chikni peshi, hriday peshi aur granthiyon ko niyantrit karta hai."
       ]
     ],
     "notes": [],
@@ -8552,6 +8895,58 @@
           "lower"
         ],
         "plate": "4"
+      },
+      {
+        "systems": [
+          "circulatory"
+        ],
+        "regions": [
+          "thorax"
+        ],
+        "plate": "5"
+      },
+      {
+        "systems": [
+          "circulatory"
+        ],
+        "regions": [
+          "upper"
+        ],
+        "plate": "5"
+      },
+      {
+        "systems": [
+          "circulatory"
+        ],
+        "regions": [
+          "lower"
+        ],
+        "plate": "5"
+      },
+      {
+        "systems": [
+          "nervous"
+        ],
+        "regions": [
+          "head",
+          "back"
+        ],
+        "plate": "6"
+      },
+      {
+        "systems": [
+          "nervous"
+        ],
+        "regions": [],
+        "plate": "6"
+      },
+      {
+        "systems": [
+          "nervous",
+          "muscular"
+        ],
+        "regions": [],
+        "plate": "6"
       }
     ]
   },
@@ -12485,6 +12880,1383 @@
       ],
       "translationStatus": "draft",
       "classificationNote": "Do taxonomy chưa có vùng chậu, các động mạch chậu được xếp tạm vào nhóm Bụng (bụng–chậu), không đồng nhất với đáy chậu."
+    },
+    "notePolicy": "anatomy-only-v1"
+  },
+  {
+    "id": "netter5",
+    "label": "5 · Các tĩnh mạch hệ thống chính",
+    "title": "Các tĩnh mạch hệ thống chính của hệ tuần hoàn",
+    "desc": "Plate 5 · PDF 37",
+    "groups": [
+      {
+        "id": "netter5-veins",
+        "title": "Các tĩnh mạch chính",
+        "headers": [
+          "English",
+          "Kanji / Kana",
+          "Hiragana",
+          "Romaji",
+          "Korean (Hangul)",
+          "Korean Romanization",
+          "Chinese (Hanzi)",
+          "Pinyin",
+          "Hán Việt",
+          "Hindi (Latin)"
+        ],
+        "rows": [
+          [
+            "External jugular vein",
+            "外頸静脈",
+            "がいけいじょうみゃく",
+            "Gaikei jōmyaku",
+            "바깥목정맥",
+            "bakkatmokjeongmaek",
+            "颈外静脉",
+            "jǐng wài jìng mài",
+            "cảnh ngoại tĩnh mạch",
+            "bahya jagular shira"
+          ],
+          [
+            "Brachiocephalic vein",
+            "腕頭静脈",
+            "わんとうじょうみゃく",
+            "Wantō jōmyaku",
+            "팔머리정맥",
+            "palmeorijeongmaek",
+            "头臂静脉",
+            "tóu bì jìng mài",
+            "đầu tý tĩnh mạch",
+            "brekiyosefalik shira"
+          ],
+          [
+            "Superior vena cava",
+            "上大静脈",
+            "じょうだいじょうみゃく",
+            "Jōdaijōmyaku",
+            "위대정맥",
+            "widaejeongmaek",
+            "上腔静脉",
+            "shàng qiāng jìng mài",
+            "thượng khang tĩnh mạch",
+            "urdhva vena kava"
+          ],
+          [
+            "Azygos vein",
+            "奇静脈",
+            "きじょうみゃく",
+            "Ki jōmyaku",
+            "홀정맥",
+            "holjeongmaek",
+            "奇静脉",
+            "qí jìng mài",
+            "kỳ tĩnh mạch",
+            "azigos shira"
+          ],
+          [
+            "Intercostal veins",
+            "肋間静脈",
+            "ろっかんじょうみゃく",
+            "Rokkan jōmyaku",
+            "갈비사이정맥",
+            "galbisaijeongmaek",
+            "肋间静脉",
+            "lè jiān jìng mài",
+            "lặc gian tĩnh mạch",
+            "antarparshuki shirayen"
+          ],
+          [
+            "Inferior vena cava",
+            "下大静脈",
+            "かだいじょうみゃく",
+            "Kadaijōmyaku",
+            "아래대정맥",
+            "araedaejeongmaek",
+            "下腔静脉",
+            "xià qiāng jìng mài",
+            "hạ khang tĩnh mạch",
+            "nimna vena kava"
+          ],
+          [
+            "Renal vein",
+            "腎静脈",
+            "じんじょうみゃく",
+            "Jin jōmyaku",
+            "콩팥정맥",
+            "kongpatjeongmaek",
+            "肾静脉",
+            "shèn jìng mài",
+            "thận tĩnh mạch",
+            "vrikka shira"
+          ],
+          [
+            "Common iliac vein",
+            "総腸骨静脈",
+            "そうちょうこつじょうみゃく",
+            "Sōchōkotsu jōmyaku",
+            "온엉덩정맥",
+            "oneongdeongjeongmaek",
+            "髂总静脉",
+            "qià zǒng jìng mài",
+            "[髂?] tổng tĩnh mạch",
+            "samanya iliyak shira"
+          ],
+          [
+            "Internal iliac vein",
+            "内腸骨静脈",
+            "ないちょうこつじょうみゃく",
+            "Naichōkotsu jōmyaku",
+            "속엉덩정맥",
+            "sogeongdeongjeongmaek",
+            "髂内静脉",
+            "qià nèi jìng mài",
+            "[髂?] nội tĩnh mạch",
+            "antah iliyak shira"
+          ],
+          [
+            "External iliac vein",
+            "外腸骨静脈",
+            "がいちょうこつじょうみゃく",
+            "Gaichōkotsu jōmyaku",
+            "바깥엉덩정맥",
+            "bakateongdeongjeongmaek",
+            "髂外静脉",
+            "qià wài jìng mài",
+            "[髂?] ngoại tĩnh mạch",
+            "bahya iliyak shira"
+          ],
+          [
+            "Radial vein",
+            "橈骨静脈",
+            "とうこつじょうみゃく",
+            "Tōkotsu jōmyaku",
+            "노정맥",
+            "nojeongmaek",
+            "桡静脉",
+            "ráo jìng mài",
+            "nhiêu tĩnh mạch",
+            "rediyal shira"
+          ],
+          [
+            "Ulnar vein",
+            "尺骨静脈",
+            "しゃっこつじょうみゃく",
+            "Shakkotsu jōmyaku",
+            "자정맥",
+            "jajeongmaek",
+            "尺静脉",
+            "chǐ jìng mài",
+            "xích tĩnh mạch",
+            "ulnar shira"
+          ],
+          [
+            "Superficial venous palmar arch",
+            "浅掌静脈弓",
+            "せんしょうじょうみゃくきゅう",
+            "Senshō jōmyakukyū",
+            "얕은손바닥정맥활",
+            "yateunsonbadakjeongmaekhwal",
+            "掌浅静脉弓",
+            "zhǎng qiǎn jìng mài gōng",
+            "chưởng thiển tĩnh mạch cung",
+            "hatheli ka satahi shira chaap"
+          ],
+          [
+            "Palmar digital veins",
+            "掌側指静脈",
+            "しょうそくしじょうみゃく",
+            "Shōsokushi jōmyaku",
+            "손바닥쪽손가락정맥",
+            "sonbadakjjoksonkarakjeongmaek",
+            "掌侧指静脉",
+            "zhǎng cè zhǐ jìng mài",
+            "chưởng trắc chỉ tĩnh mạch",
+            "hatheli ki or ungliyon ki shirayen"
+          ],
+          [
+            "Deep femoral vein",
+            "大腿深静脈",
+            "だいたいしんじょうみゃく",
+            "Daitai shin jōmyaku",
+            "깊은넙다리정맥",
+            "gipeunneopdarijeongmaek",
+            "股深静脉",
+            "gǔ shēn jìng mài",
+            "cổ thâm tĩnh mạch",
+            "gahari femoral shira"
+          ],
+          [
+            "Femoral vein",
+            "大腿静脈",
+            "だいたいじょうみゃく",
+            "Daitai jōmyaku",
+            "넙다리정맥",
+            "neopdarijeongmaek",
+            "股静脉",
+            "gǔ jìng mài",
+            "cổ tĩnh mạch",
+            "femoral shira"
+          ],
+          [
+            "Great saphenous vein",
+            "大伏在静脈",
+            "だいふくざいじょうみゃく",
+            "Daifukuzai jōmyaku",
+            "큰두렁정맥",
+            "keundureongjeongmaek",
+            "大隐静脉",
+            "dà yǐn jìng mài",
+            "đại ẩn tĩnh mạch",
+            "badi safenas shira"
+          ],
+          [
+            "Posterior tibial vein",
+            "後脛骨静脈",
+            "こうけいこつじょうみゃく",
+            "Kōkeikotsu jōmyaku",
+            "뒤정강정맥",
+            "dwijeonggangjeongmaek",
+            "胫后静脉",
+            "jìng hòu jìng mài",
+            "hĩnh hậu tĩnh mạch",
+            "pashch tibiyal shira"
+          ],
+          [
+            "Anterior tibial vein",
+            "前脛骨静脈",
+            "ぜんけいこつじょうみゃく",
+            "Zenkeikotsu jōmyaku",
+            "앞정강정맥",
+            "apjeonggangjeongmaek",
+            "胫前静脉",
+            "jìng qián jìng mài",
+            "hĩnh tiền tĩnh mạch",
+            "agra tibiyal shira"
+          ],
+          [
+            "Dorsal venous arch",
+            "足背静脈弓",
+            "そくはいじょうみゃくきゅう",
+            "Sokuhai jōmyakukyū",
+            "발등정맥활",
+            "baldeungjeongmaekhwal",
+            "足背静脉弓",
+            "zú bèi jìng mài gōng",
+            "túc bối tĩnh mạch cung",
+            "paon ki oopari shira chaap"
+          ]
+        ],
+        "classification": [
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "thorax"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "thorax"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "thorax"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "thorax"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "abdomen",
+              "thorax"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "abdomen"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "abdomen"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "abdomen"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "abdomen"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "upper"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "upper"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "upper"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "upper"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "lower"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "lower"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "lower"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "lower"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "lower"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "lower"
+            ]
+          }
+        ],
+        "multilingual": true,
+        "koStatus": "draft",
+        "hiStatus": "draft_mixed_loanwords",
+        "hvStatus": "draft_reading_from_hanzi"
+      },
+      {
+        "id": "netter5-legend",
+        "title": "Phân loại tĩnh mạch theo chú giải hình",
+        "headers": [
+          "English",
+          "Kanji / Kana",
+          "Hiragana",
+          "Romaji",
+          "Korean (Hangul)",
+          "Korean Romanization",
+          "Chinese (Hanzi)",
+          "Pinyin",
+          "Hán Việt",
+          "Hindi (Latin)"
+        ],
+        "rows": [
+          [
+            "Superficial veins",
+            "浅静脈",
+            "せんじょうみゃく",
+            "Sen jōmyaku",
+            "얕은정맥",
+            "yateunjeongmaek",
+            "浅静脉",
+            "qiǎn jìng mài",
+            "thiển tĩnh mạch",
+            "satahi shirayen"
+          ],
+          [
+            "Deep veins",
+            "深静脈",
+            "しんじょうみゃく",
+            "Shin jōmyaku",
+            "깊은정맥",
+            "gipeunjeongmaek",
+            "深静脉",
+            "shēn jìng mài",
+            "thâm tĩnh mạch",
+            "gahari shirayen"
+          ]
+        ],
+        "classification": [
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": []
+          }
+        ],
+        "multilingual": true,
+        "koStatus": "draft",
+        "hiStatus": "draft_mixed_loanwords",
+        "hvStatus": "draft_reading_from_hanzi"
+      }
+    ],
+    "linkedRows": [
+      {
+        "group": "tongue68-6",
+        "key": "tongue68-6-3",
+        "classification": {
+          "systems": [
+            "circulatory"
+          ],
+          "regions": [
+            "head"
+          ]
+        },
+        "sourceLabel": "Internal jugular vein"
+      },
+      {
+        "group": "axilla-2",
+        "key": "axilla-2-0",
+        "classification": {
+          "systems": [
+            "circulatory"
+          ],
+          "regions": [
+            "head",
+            "upper"
+          ]
+        },
+        "sourceLabel": "Subclavian vein"
+      },
+      {
+        "group": "axilla-2",
+        "key": "axilla-2-4",
+        "classification": {
+          "systems": [
+            "circulatory"
+          ],
+          "regions": [
+            "upper"
+          ]
+        },
+        "sourceLabel": "Axillary vein"
+      },
+      {
+        "group": "axilla-2",
+        "key": "axilla-2-2",
+        "classification": {
+          "systems": [
+            "circulatory"
+          ],
+          "regions": [
+            "upper"
+          ]
+        },
+        "sourceLabel": "Cephalic vein"
+      },
+      {
+        "group": "axilla-2",
+        "key": "axilla-2-1",
+        "classification": {
+          "systems": [
+            "circulatory"
+          ],
+          "regions": [
+            "upper"
+          ]
+        },
+        "sourceLabel": "Brachial vein"
+      },
+      {
+        "group": "axilla-2",
+        "key": "axilla-2-3",
+        "classification": {
+          "systems": [
+            "circulatory"
+          ],
+          "regions": [
+            "upper"
+          ]
+        },
+        "sourceLabel": "Basilic vein"
+      },
+      {
+        "group": "hip-4",
+        "key": "hip-4-2",
+        "classification": {
+          "systems": [
+            "circulatory"
+          ],
+          "regions": [
+            "lower"
+          ]
+        },
+        "sourceLabel": "Popliteal vein"
+      }
+    ],
+    "notes": [
+      "Hình phân biệt tĩnh mạch nông và tĩnh mạch sâu bằng màu chú giải.",
+      "Tĩnh mạch chủ trên và tĩnh mạch chủ dưới là hai đường hồi lưu chính của tuần hoàn hệ thống.",
+      "Cần phân biệt cung tĩnh mạch gan tay và cung tĩnh mạch mu chân."
+    ],
+    "source": {
+      "edition": "Netter 7e (2019)",
+      "pdfPage": 37,
+      "plate": "5",
+      "sourceLabels": 29,
+      "importedRows": 22,
+      "linkedRows": 7,
+      "labelMap": [
+        {
+          "label": "External jugular vein",
+          "key": "netter5-veins-0",
+          "kind": "new"
+        },
+        {
+          "label": "Brachiocephalic vein",
+          "key": "netter5-veins-1",
+          "kind": "new"
+        },
+        {
+          "label": "Superior vena cava",
+          "key": "netter5-veins-2",
+          "kind": "new"
+        },
+        {
+          "label": "Azygos vein",
+          "key": "netter5-veins-3",
+          "kind": "new"
+        },
+        {
+          "label": "Intercostal veins",
+          "key": "netter5-veins-4",
+          "kind": "new"
+        },
+        {
+          "label": "Inferior vena cava",
+          "key": "netter5-veins-5",
+          "kind": "new"
+        },
+        {
+          "label": "Renal vein",
+          "key": "netter5-veins-6",
+          "kind": "new"
+        },
+        {
+          "label": "Common iliac vein",
+          "key": "netter5-veins-7",
+          "kind": "new"
+        },
+        {
+          "label": "Internal iliac vein",
+          "key": "netter5-veins-8",
+          "kind": "new"
+        },
+        {
+          "label": "External iliac vein",
+          "key": "netter5-veins-9",
+          "kind": "new"
+        },
+        {
+          "label": "Radial vein",
+          "key": "netter5-veins-10",
+          "kind": "new"
+        },
+        {
+          "label": "Ulnar vein",
+          "key": "netter5-veins-11",
+          "kind": "new"
+        },
+        {
+          "label": "Superficial venous palmar arch",
+          "key": "netter5-veins-12",
+          "kind": "new"
+        },
+        {
+          "label": "Palmar digital veins",
+          "key": "netter5-veins-13",
+          "kind": "new"
+        },
+        {
+          "label": "Deep femoral vein",
+          "key": "netter5-veins-14",
+          "kind": "new"
+        },
+        {
+          "label": "Femoral vein",
+          "key": "netter5-veins-15",
+          "kind": "new"
+        },
+        {
+          "label": "Great saphenous vein",
+          "key": "netter5-veins-16",
+          "kind": "new"
+        },
+        {
+          "label": "Posterior tibial vein",
+          "key": "netter5-veins-17",
+          "kind": "new"
+        },
+        {
+          "label": "Anterior tibial vein",
+          "key": "netter5-veins-18",
+          "kind": "new"
+        },
+        {
+          "label": "Dorsal venous arch",
+          "key": "netter5-veins-19",
+          "kind": "new"
+        },
+        {
+          "label": "Superficial vv.",
+          "key": "netter5-legend-0",
+          "kind": "new"
+        },
+        {
+          "label": "Deep vv.",
+          "key": "netter5-legend-1",
+          "kind": "new"
+        },
+        {
+          "label": "Internal jugular vein",
+          "key": "tongue68-6-3",
+          "kind": "linked"
+        },
+        {
+          "label": "Subclavian vein",
+          "key": "axilla-2-0",
+          "kind": "linked"
+        },
+        {
+          "label": "Axillary vein",
+          "key": "axilla-2-4",
+          "kind": "linked"
+        },
+        {
+          "label": "Cephalic vein",
+          "key": "axilla-2-2",
+          "kind": "linked"
+        },
+        {
+          "label": "Brachial vein",
+          "key": "axilla-2-1",
+          "kind": "linked"
+        },
+        {
+          "label": "Basilic vein",
+          "key": "axilla-2-3",
+          "kind": "linked"
+        },
+        {
+          "label": "Popliteal vein",
+          "key": "hip-4-2",
+          "kind": "linked"
+        }
+      ],
+      "translationStatus": "draft",
+      "classificationNote": "Tĩnh mạch chậu tạm xếp Bụng (bụng–chậu); không đồng nhất với đáy chậu."
+    },
+    "notePolicy": "anatomy-only-v1"
+  },
+  {
+    "id": "netter6",
+    "label": "6 · Tổ chức chung của hệ thần kinh",
+    "title": "Tổ chức chung của hệ thần kinh",
+    "desc": "Plate 6 · PDF 38",
+    "groups": [
+      {
+        "id": "netter6-structure",
+        "title": "Tổ chức hệ thần kinh",
+        "headers": [
+          "English",
+          "Kanji / Kana",
+          "Hiragana",
+          "Romaji",
+          "Korean (Hangul)",
+          "Korean Romanization",
+          "Chinese (Hanzi)",
+          "Pinyin",
+          "Hán Việt",
+          "Hindi (Latin)"
+        ],
+        "rows": [
+          [
+            "Central nervous system",
+            "中枢神経系",
+            "ちゅうすうしんけいけい",
+            "Chūsū shinkeikei",
+            "중추신경계",
+            "jungchusingyeonggye",
+            "中枢神经系统",
+            "zhōng shū shén jīng xì tǒng",
+            "trung xu thần kinh hệ thống",
+            "kendriya tantrika tantra"
+          ],
+          [
+            "Brain",
+            "脳",
+            "のう",
+            "Nō",
+            "뇌",
+            "noe",
+            "脑",
+            "nǎo",
+            "não",
+            "mastishk"
+          ],
+          [
+            "Spinal cord",
+            "脊髄",
+            "せきずい",
+            "Sekizui",
+            "척수",
+            "cheoksu",
+            "脊髓",
+            "jǐ suǐ",
+            "tích tủy",
+            "merurajju"
+          ],
+          [
+            "Peripheral nervous system",
+            "末梢神経系",
+            "まっしょうしんけいけい",
+            "Masshō shinkeikei",
+            "말초신경계",
+            "malchosingyeonggye",
+            "周围神经系统",
+            "zhōu wéi shén jīng xì tǒng",
+            "chu vi thần kinh hệ thống",
+            "paridhiya tantrika tantra"
+          ]
+        ],
+        "classification": [
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": [
+              "back"
+            ]
+          },
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": []
+          }
+        ],
+        "multilingual": true,
+        "koStatus": "draft",
+        "hiStatus": "draft_mixed_loanwords",
+        "hvStatus": "draft_reading_from_hanzi"
+      },
+      {
+        "id": "netter6-flow",
+        "title": "Thụ thể và đường truyền tín hiệu",
+        "headers": [
+          "English",
+          "Kanji / Kana",
+          "Hiragana",
+          "Romaji",
+          "Korean (Hangul)",
+          "Korean Romanization",
+          "Chinese (Hanzi)",
+          "Pinyin",
+          "Hán Việt",
+          "Hindi (Latin)"
+        ],
+        "rows": [
+          [
+            "Receptors",
+            "受容器",
+            "じゅようき",
+            "Juyōki",
+            "수용기",
+            "suyonggi",
+            "感受器",
+            "gǎn shòu qì",
+            "cảm thụ khí",
+            "grahak"
+          ],
+          [
+            "Somatic sensory receptors",
+            "体性感覚受容器",
+            "たいせいかんかくじゅようき",
+            "Taisei kankaku juyōki",
+            "몸감각수용기",
+            "momgamgaksuyonggi",
+            "躯体感觉感受器",
+            "qū tǐ gǎn jué gǎn shòu qì",
+            "khu thể cảm giác cảm thụ khí",
+            "kayik sanvedi grahak"
+          ],
+          [
+            "Visceral sensory receptors",
+            "内臓感覚受容器",
+            "ないぞうかんかくじゅようき",
+            "Naizō kankaku juyōki",
+            "내장감각수용기",
+            "naejanggamgaksuyonggi",
+            "内脏感觉感受器",
+            "nèi zàng gǎn jué gǎn shòu qì",
+            "nội tạng cảm giác cảm thụ khí",
+            "antargat angon ke sanvedi grahak"
+          ],
+          [
+            "Sensory signals within afferent division",
+            "求心性部門の感覚信号",
+            "きゅうしんせいぶもんのかんかくしんごう",
+            "Kyūshinsei bumon no kankaku shingō",
+            "들신경부의 감각신호",
+            "deulsingyeongbuui gamgaksinho",
+            "传入部分的感觉信号",
+            "chuán rù bù fèn de gǎn jué xìn hào",
+            "truyền nhập bộ phân đích cảm giác tín hiệu",
+            "abhivahi tantra ke sanvedi sanket"
+          ],
+          [
+            "CNS processing",
+            "中枢神経系での情報処理",
+            "ちゅうすうしんけいけいでのじょうほうしょり",
+            "Chūsū shinkeikei de no jōhō shori",
+            "중추신경계의 정보처리",
+            "jungchusingyeonggyeui jeongbocheori",
+            "中枢神经系统的信息处理",
+            "zhōng shū shén jīng xì tǒng de xìn xī chǔ lǐ",
+            "trung xu thần kinh hệ thống đích tín tức xử lý",
+            "kendriya tantrika tantra mein soochana prasanskaran"
+          ],
+          [
+            "Motor commands within efferent division",
+            "遠心性部門の運動指令",
+            "えんしんせいぶもんのうんどうしれい",
+            "Enshinsei bumon no undō shirei",
+            "날신경부의 운동명령",
+            "nalsingyeongbuui undongmyeongnyeong",
+            "传出部分的运动指令",
+            "chuán chū bù fèn de yùn dòng zhǐ lìng",
+            "truyền xuất bộ phân đích vận động chỉ lệnh",
+            "apavahi tantra ke gati nirdesh"
+          ]
+        ],
+        "classification": [
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": []
+          }
+        ],
+        "multilingual": true,
+        "koStatus": "draft",
+        "hiStatus": "draft_mixed_loanwords",
+        "hvStatus": "draft_reading_from_hanzi"
+      },
+      {
+        "id": "netter6-division",
+        "title": "Các phân hệ thần kinh",
+        "headers": [
+          "English",
+          "Kanji / Kana",
+          "Hiragana",
+          "Romaji",
+          "Korean (Hangul)",
+          "Korean Romanization",
+          "Chinese (Hanzi)",
+          "Pinyin",
+          "Hán Việt",
+          "Hindi (Latin)"
+        ],
+        "rows": [
+          [
+            "Somatic nervous system",
+            "体性神経系",
+            "たいせいしんけいけい",
+            "Taisei shinkeikei",
+            "몸신경계",
+            "momsingyeonggye",
+            "躯体神经系统",
+            "qū tǐ shén jīng xì tǒng",
+            "khu thể thần kinh hệ thống",
+            "kayik tantrika tantra"
+          ],
+          [
+            "Autonomic nervous system",
+            "自律神経系",
+            "じりつしんけいけい",
+            "Jiritsu shinkeikei",
+            "자율신경계",
+            "jayulsingyeonggye",
+            "自主神经系统",
+            "zì zhǔ shén jīng xì tǒng",
+            "tự chủ thần kinh hệ thống",
+            "svayatt tantrika tantra"
+          ],
+          [
+            "Parasympathetic division",
+            "副交感神経系",
+            "ふくこうかんしんけいけい",
+            "Fukukōkan shinkeikei",
+            "부교감신경계",
+            "bugyogamsingyeonggye",
+            "副交感神经系统",
+            "fù jiāo gǎn shén jīng xì tǒng",
+            "phó giao cảm thần kinh hệ thống",
+            "parasimpathetik tantra"
+          ],
+          [
+            "Sympathetic division",
+            "交感神経系",
+            "こうかんしんけいけい",
+            "Kōkan shinkeikei",
+            "교감신경계",
+            "gyogamsingyeonggye",
+            "交感神经系统",
+            "jiāo gǎn shén jīng xì tǒng",
+            "giao cảm thần kinh hệ thống",
+            "simpathetik tantra"
+          ],
+          [
+            "Enteric nervous system",
+            "腸管神経系",
+            "ちょうかんしんけいけい",
+            "Chōkan shinkeikei",
+            "장신경계",
+            "jangsingyeonggye",
+            "肠神经系统",
+            "cháng shén jīng xì tǒng",
+            "trường thần kinh hệ thống",
+            "aantrik tantrika tantra"
+          ]
+        ],
+        "classification": [
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "nervous",
+              "digestive"
+            ],
+            "regions": [
+              "abdomen"
+            ]
+          }
+        ],
+        "multilingual": true,
+        "koStatus": "draft",
+        "hiStatus": "draft_mixed_loanwords",
+        "hvStatus": "draft_reading_from_hanzi"
+      },
+      {
+        "id": "netter6-effector",
+        "title": "Cơ quan đáp ứng",
+        "headers": [
+          "English",
+          "Kanji / Kana",
+          "Hiragana",
+          "Romaji",
+          "Korean (Hangul)",
+          "Korean Romanization",
+          "Chinese (Hanzi)",
+          "Pinyin",
+          "Hán Việt",
+          "Hindi (Latin)"
+        ],
+        "rows": [
+          [
+            "Skeletal muscle",
+            "骨格筋",
+            "こっかくきん",
+            "Kokkakukin",
+            "뼈대근육",
+            "ppyeodaegeunyuk",
+            "骨骼肌",
+            "gǔ gé jī",
+            "cốt cách cơ",
+            "kankaliya peshi"
+          ],
+          [
+            "Smooth muscle",
+            "平滑筋",
+            "へいかつきん",
+            "Heikatsukin",
+            "민무늬근육",
+            "minmunuigeunyuk",
+            "平滑肌",
+            "píng huá jī",
+            "bình hoạt cơ",
+            "chikni peshi"
+          ],
+          [
+            "Cardiac muscle",
+            "心筋",
+            "しんきん",
+            "Shinkin",
+            "심장근육",
+            "simjanggeunyuk",
+            "心肌",
+            "xīn jī",
+            "tâm cơ",
+            "hriday peshi"
+          ],
+          [
+            "Glands",
+            "腺",
+            "せん",
+            "Sen",
+            "샘",
+            "saem",
+            "腺",
+            "xiàn",
+            "tuyến",
+            "granthiyan"
+          ],
+          [
+            "Gastrointestinal smooth muscle",
+            "消化管平滑筋",
+            "しょうかかんへいかつきん",
+            "Shōkakan heikatsukin",
+            "소화관 민무늬근육",
+            "sohwagwan minmunuigeunyuk",
+            "胃肠道平滑肌",
+            "wèi cháng dào píng huá jī",
+            "vị trường đạo bình hoạt cơ",
+            "pachan tantra ki chikni peshi"
+          ],
+          [
+            "Effectors",
+            "効果器",
+            "こうかき",
+            "Kōkaki",
+            "효과기",
+            "hyogwagi",
+            "效应器",
+            "xiào yìng qì",
+            "hiệu ứng khí",
+            "prabhavak"
+          ]
+        ],
+        "classification": [
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "muscular",
+              "circulatory"
+            ],
+            "regions": [
+              "thorax"
+            ]
+          },
+          {
+            "systems": [],
+            "regions": []
+          },
+          {
+            "systems": [
+              "muscular",
+              "digestive"
+            ],
+            "regions": [
+              "abdomen"
+            ]
+          },
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": []
+          }
+        ],
+        "multilingual": true,
+        "koStatus": "draft",
+        "hiStatus": "draft_mixed_loanwords",
+        "hvStatus": "draft_reading_from_hanzi"
+      }
+    ],
+    "linkedRows": [],
+    "notes": [
+      "Hệ thần kinh trung ương gồm não và tủy sống; hệ thần kinh ngoại biên liên kết trung ương với các cấu trúc ngoại vi.",
+      "Sơ đồ biểu diễn thụ thể cảm giác, đường hướng tâm, xử lý trung ương, đường ly tâm và cơ quan đáp ứng.",
+      "Hệ thần kinh thân thể liên quan cơ vân; hệ tự chủ liên quan cơ trơn, cơ tim và tuyến. Hình cũng thể hiện hệ thần kinh ruột."
+    ],
+    "source": {
+      "edition": "Netter 7e (2019)",
+      "pdfPage": 38,
+      "plate": "6",
+      "sourceLabels": 21,
+      "importedRows": 21,
+      "linkedRows": 0,
+      "labelMap": [
+        {
+          "label": "Central nervous system",
+          "key": "netter6-structure-0",
+          "kind": "new"
+        },
+        {
+          "label": "Brain",
+          "key": "netter6-structure-1",
+          "kind": "new"
+        },
+        {
+          "label": "Spinal cord",
+          "key": "netter6-structure-2",
+          "kind": "new"
+        },
+        {
+          "label": "Peripheral nervous system",
+          "key": "netter6-structure-3",
+          "kind": "new"
+        },
+        {
+          "label": "Receptors",
+          "key": "netter6-flow-0",
+          "kind": "new"
+        },
+        {
+          "label": "Somatic sensory receptors",
+          "key": "netter6-flow-1",
+          "kind": "new"
+        },
+        {
+          "label": "Visceral sensory receptors",
+          "key": "netter6-flow-2",
+          "kind": "new"
+        },
+        {
+          "label": "Sensory signals within afferent division",
+          "key": "netter6-flow-3",
+          "kind": "new"
+        },
+        {
+          "label": "CNS processing",
+          "key": "netter6-flow-4",
+          "kind": "new"
+        },
+        {
+          "label": "Motor commands within efferent division",
+          "key": "netter6-flow-5",
+          "kind": "new"
+        },
+        {
+          "label": "Somatic nervous system",
+          "key": "netter6-division-0",
+          "kind": "new"
+        },
+        {
+          "label": "Autonomic nervous system",
+          "key": "netter6-division-1",
+          "kind": "new"
+        },
+        {
+          "label": "Parasympathetic division",
+          "key": "netter6-division-2",
+          "kind": "new"
+        },
+        {
+          "label": "Sympathetic division",
+          "key": "netter6-division-3",
+          "kind": "new"
+        },
+        {
+          "label": "Enteric nervous system",
+          "key": "netter6-division-4",
+          "kind": "new"
+        },
+        {
+          "label": "Skeletal muscle",
+          "key": "netter6-effector-0",
+          "kind": "new"
+        },
+        {
+          "label": "Smooth muscle",
+          "key": "netter6-effector-1",
+          "kind": "new"
+        },
+        {
+          "label": "Cardiac muscle",
+          "key": "netter6-effector-2",
+          "kind": "new"
+        },
+        {
+          "label": "Glands",
+          "key": "netter6-effector-3",
+          "kind": "new"
+        },
+        {
+          "label": "Gastrointestinal smooth muscle",
+          "key": "netter6-effector-4",
+          "kind": "new"
+        },
+        {
+          "label": "Effectors",
+          "key": "netter6-effector-5",
+          "kind": "new"
+        }
+      ],
+      "translationStatus": "draft",
+      "sourceExplanations": [
+        {
+          "label": "Somatic sensory receptors",
+          "summary": "Theo dõi môi trường bên ngoài và vị trí cơ thể."
+        },
+        {
+          "label": "Visceral sensory receptors",
+          "summary": "Theo dõi điều kiện bên trong và các hệ cơ quan."
+        }
+      ],
+      "note": "Các nhãn quá trình được giữ nguyên tiếng Anh theo sơ đồ; diễn giải thụ thể được lưu riêng."
     },
     "notePolicy": "anatomy-only-v1"
   }
