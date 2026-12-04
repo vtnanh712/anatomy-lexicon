@@ -17,7 +17,8 @@
           "Korean (Hangul)",
           "Korean Romanization",
           "Chinese (Hanzi)",
-          "Pinyin"
+          "Pinyin",
+          "Hindi (Latin)"
         ],
         "rows": [
           [
@@ -28,7 +29,8 @@
             "가시위근",
             "gasiwigeun",
             "冈上肌",
-            "gāng shàng jī"
+            "gāng shàng jī",
+            "supraspainetas peshi"
           ],
           [
             "Infraspinatus muscle",
@@ -38,7 +40,8 @@
             "가시아래근",
             "gasiaeraegeun",
             "冈下肌",
-            "gāng xià jī"
+            "gāng xià jī",
+            "infraspainetas peshi"
           ],
           [
             "Teres minor muscle",
@@ -48,7 +51,8 @@
             "작은원근",
             "jageunwongeun",
             "小圆肌",
-            "xiǎo yuán jī"
+            "xiǎo yuán jī",
+            "chhoti gol peshi"
           ],
           [
             "Teres major muscle",
@@ -58,7 +62,8 @@
             "큰원근",
             "keunwongeun",
             "大圆肌",
-            "dà yuán jī"
+            "dà yuán jī",
+            "badi gol peshi"
           ],
           [
             "Deltoid muscle",
@@ -68,7 +73,8 @@
             "어깨세모근",
             "eokkaesemogeun",
             "三角肌",
-            "sān jiǎo jī"
+            "sān jiǎo jī",
+            "deltayaid peshi"
           ],
           [
             "Triceps brachii muscle",
@@ -78,7 +84,8 @@
             "위팔세갈래근",
             "wipalsegallaegeun",
             "肱三头肌",
-            "gōng sān tóu jī"
+            "gōng sān tóu jī",
+            "bahu ki trishirsh peshi"
           ],
           [
             "Long head",
@@ -88,7 +95,8 @@
             "긴갈래",
             "gingallae",
             "长头",
-            "cháng tóu"
+            "cháng tóu",
+            "lamba shirsh"
           ],
           [
             "Lateral head",
@@ -98,7 +106,8 @@
             "가쪽갈래",
             "gajjokgallae",
             "外侧头",
-            "wài cè tóu"
+            "wài cè tóu",
+            "parshviya shirsh"
           ],
           [
             "Medial head",
@@ -108,7 +117,8 @@
             "안쪽갈래",
             "anjjokgallae",
             "内侧头",
-            "nèi cè tóu"
+            "nèi cè tóu",
+            "abhimadhya shirsh"
           ],
           [
             "Brachioradialis muscle",
@@ -118,7 +128,8 @@
             "위팔노근",
             "wipallogeun",
             "肱桡肌",
-            "gōng ráo jī"
+            "gōng ráo jī",
+            "brekiyorediyalis peshi"
           ],
           [
             "Anconeus muscle",
@@ -128,7 +139,8 @@
             "팔꿈치근",
             "palkkumchigeun",
             "肘肌",
-            "zhǒu jī"
+            "zhǒu jī",
+            "enkoniyas peshi"
           ],
           [
             "Flexor carpi ulnaris muscle",
@@ -138,7 +150,8 @@
             "자쪽손목굽힘근",
             "jajjoksonmokgupimgeun",
             "尺侧腕屈肌",
-            "chǐ cè wàn qū jī"
+            "chǐ cè wàn qū jī",
+            "ulnar karpal flexor peshi"
           ],
           [
             "Extensor carpi radialis longus muscle",
@@ -148,7 +161,8 @@
             "긴노쪽손목폄근",
             "ginnojjoksonmokpyeomgeun",
             "桡侧腕长伸肌",
-            "ráo cè wàn cháng shēn jī"
+            "ráo cè wàn cháng shēn jī",
+            "lambi rediyal karpal extensar peshi"
           ],
           [
             "Extensor carpi radialis brevis muscle",
@@ -158,7 +172,8 @@
             "짧은노쪽손목폄근",
             "jjalbeunnojjoksonmokpyeomgeun",
             "桡侧腕短伸肌",
-            "ráo cè wàn duǎn shēn jī"
+            "ráo cè wàn duǎn shēn jī",
+            "chhoti rediyal karpal extensar peshi"
           ],
           [
             "Extensor carpi ulnaris muscle",
@@ -168,7 +183,8 @@
             "자쪽손목폄근",
             "jajjoksonmokpyeomgeun",
             "尺侧腕伸肌",
-            "chǐ cè wàn shēn jī"
+            "chǐ cè wàn shēn jī",
+            "ulnar karpal extensar peshi"
           ],
           [
             "Extensor digitorum muscle",
@@ -178,7 +194,8 @@
             "손가락폄근",
             "songarakpyeomgeun",
             "指伸肌",
-            "zhǐ shēn jī"
+            "zhǐ shēn jī",
+            "anguli prasarak peshi"
           ]
         ],
         "id": "arm-0",
@@ -313,7 +330,8 @@
               "upper"
             ]
           }
-        ]
+        ],
+        "hiStatus": "draft_mixed_loanwords"
       },
       {
         "title": "Động mạch – Arteries",
@@ -325,7 +343,8 @@
           "Korean (Hangul)",
           "Korean Romanization",
           "Chinese (Hanzi)",
-          "Pinyin"
+          "Pinyin",
+          "Hindi (Latin)"
         ],
         "rows": [
           [
@@ -336,7 +355,8 @@
             "뒤위팔휘돌이동맥",
             "dwiwipalhwidoridongmaek",
             "旋肱后动脉",
-            "xuán gōng hòu dòng mài"
+            "xuán gōng hòu dòng mài",
+            "pashch humeral parivestak dhamani"
           ],
           [
             "Profunda brachii artery (deep brachial artery)",
@@ -346,7 +366,8 @@
             "깊은위팔동맥",
             "gipeunwipaldongmaek",
             "肱深动脉",
-            "gōng shēn dòng mài"
+            "gōng shēn dòng mài",
+            "gahari bahu dhamani"
           ],
           [
             "Middle collateral artery",
@@ -356,7 +377,8 @@
             "중간곁동맥",
             "junggangyeotdongmaek",
             "中副动脉",
-            "zhōng fù dòng mài"
+            "zhōng fù dòng mài",
+            "madhya samparshvik dhamani"
           ],
           [
             "Radial collateral artery",
@@ -366,7 +388,8 @@
             "노쪽곁동맥",
             "nojjokgyeotdongmaek",
             "桡侧副动脉",
-            "ráo cè fù dòng mài"
+            "ráo cè fù dòng mài",
+            "rediyal samparshvik dhamani"
           ]
         ],
         "id": "arm-1",
@@ -405,7 +428,8 @@
               "upper"
             ]
           }
-        ]
+        ],
+        "hiStatus": "draft_mixed_loanwords"
       },
       {
         "title": "Thần kinh – Nerves",
@@ -417,7 +441,8 @@
           "Korean (Hangul)",
           "Korean Romanization",
           "Chinese (Hanzi)",
-          "Pinyin"
+          "Pinyin",
+          "Hindi (Latin)"
         ],
         "rows": [
           [
@@ -428,7 +453,8 @@
             "겨드랑신경",
             "gyeodeurangsingyeong",
             "腋神经",
-            "yè shén jīng"
+            "yè shén jīng",
+            "kakshiya tantrika"
           ],
           [
             "Radial nerve",
@@ -438,7 +464,8 @@
             "노신경",
             "nosin-gyeong",
             "桡神经",
-            "ráo shén jīng"
+            "ráo shén jīng",
+            "rediyal tantrika"
           ],
           [
             "Ulnar nerve",
@@ -448,7 +475,8 @@
             "자신경",
             "jasingyeong",
             "尺神经",
-            "chǐ shén jīng"
+            "chǐ shén jīng",
+            "ulnar tantrika"
           ],
           [
             "Superior lateral brachial cutaneous nerve",
@@ -458,7 +486,8 @@
             "위가쪽위팔피부신경",
             "wigajjogwipalpibusingyeong",
             "臂外侧上皮神经",
-            "bì wài cè shàng pí shén jīng"
+            "bì wài cè shàng pí shén jīng",
+            "urdhva parshviya bahu tvachiya tantrika"
           ],
           [
             "Inferior lateral brachial cutaneous nerve",
@@ -468,7 +497,8 @@
             "아래가쪽위팔피부신경",
             "araegajjogwipalpibusingyeong",
             "臂外侧下皮神经",
-            "bì wài cè xià pí shén jīng"
+            "bì wài cè xià pí shén jīng",
+            "nimna parshviya bahu tvachiya tantrika"
           ],
           [
             "Posterior brachial cutaneous nerve",
@@ -478,7 +508,8 @@
             "뒤위팔피부신경",
             "dwiwipalpibusingyeong",
             "臂后皮神经",
-            "bì hòu pí shén jīng"
+            "bì hòu pí shén jīng",
+            "pashch bahu tvachiya tantrika"
           ],
           [
             "Posterior antebrachial cutaneous nerve",
@@ -488,7 +519,8 @@
             "뒤아래팔피부신경",
             "dwiaraepalpibusingyeong",
             "前臂后皮神经",
-            "qián bì hòu pí shén jīng"
+            "qián bì hòu pí shén jīng",
+            "pashch agrabahu tvachiya tantrika"
           ],
           [
             "Radial nerve branch to anconeus muscle and medial head of triceps brachii muscle",
@@ -498,7 +530,8 @@
             "팔꿈치근과 위팔세갈래근 안쪽갈래로 가는 노신경 가지",
             "palkkumchigeungwa wipalsegallaegeun anjjokgallaero ganeun nosingyeong gaji",
             "桡神经至肘肌和肱三头肌内侧头的肌支",
-            "ráo shén jīng zhì zhǒu jī hé gōng sān tóu jī nèi cè tóu de jī zhī"
+            "ráo shén jīng zhì zhǒu jī hé gōng sān tóu jī nèi cè tóu de jī zhī",
+            "enkoniyas aur triceps ke abhimadhya shirsh ki rediyal tantrika shakha"
           ]
         ],
         "id": "arm-2",
@@ -569,7 +602,8 @@
               "upper"
             ]
           }
-        ]
+        ],
+        "hiStatus": "draft_mixed_loanwords"
       },
       {
         "title": "Xương và mốc xương",
@@ -581,7 +615,8 @@
           "Korean (Hangul)",
           "Korean Romanization",
           "Chinese (Hanzi)",
-          "Pinyin"
+          "Pinyin",
+          "Hindi (Latin)"
         ],
         "rows": [
           [
@@ -592,7 +627,8 @@
             "위팔뼈",
             "wipalppyeo",
             "肱骨",
-            "gōng gǔ"
+            "gōng gǔ",
+            "hyoomaras asthi"
           ],
           [
             "Ulna",
@@ -602,7 +638,8 @@
             "자뼈",
             "jappyeo",
             "尺骨",
-            "chǐ gǔ"
+            "chǐ gǔ",
+            "alna asthi"
           ],
           [
             "Medial epicondyle of humerus",
@@ -612,7 +649,8 @@
             "위팔뼈 안쪽위관절융기",
             "wipalppyeo anjjogwigwanjeoryunggi",
             "肱骨内上髁",
-            "gōng gǔ nèi shàng kē"
+            "gōng gǔ nèi shàng kē",
+            "hyoomaras ka abhimadhya epicondyle"
           ],
           [
             "Lateral epicondyle of humerus",
@@ -622,7 +660,8 @@
             "위팔뼈 가쪽위관절융기",
             "wipalppyeo gajjogwigwanjeoryunggi",
             "肱骨外上髁",
-            "gōng gǔ wài shàng kē"
+            "gōng gǔ wài shàng kē",
+            "hyoomaras ka parshviya epicondyle"
           ],
           [
             "Olecranon of ulna",
@@ -632,7 +671,8 @@
             "팔꿈치머리",
             "palkkumchimeori",
             "尺骨鹰嘴",
-            "chǐ gǔ yīng zuǐ"
+            "chǐ gǔ yīng zuǐ",
+            "alna ka olekranon"
           ]
         ],
         "id": "arm-3",
@@ -679,7 +719,8 @@
               "upper"
             ]
           }
-        ]
+        ],
+        "hiStatus": "draft_mixed_loanwords"
       },
       {
         "title": "Gân, vách gian cơ và bao khớp",
@@ -691,7 +732,8 @@
           "Korean (Hangul)",
           "Korean Romanization",
           "Chinese (Hanzi)",
-          "Pinyin"
+          "Pinyin",
+          "Hindi (Latin)"
         ],
         "rows": [
           [
@@ -702,7 +744,8 @@
             "힘줄",
             "himjul",
             "肌腱",
-            "jī jiàn"
+            "jī jiàn",
+            "kandara"
           ],
           [
             "Triceps brachii tendon",
@@ -712,7 +755,8 @@
             "위팔세갈래근 힘줄",
             "wipalsegallaegeun himjul",
             "肱三头肌腱",
-            "gōng sān tóu jī jiàn"
+            "gōng sān tóu jī jiàn",
+            "triceps brachii ki kandara"
           ],
           [
             "Supraspinatus tendon",
@@ -722,7 +766,8 @@
             "가시위근 힘줄",
             "gasiwigeun himjul",
             "冈上肌腱",
-            "gāng shàng jī jiàn"
+            "gāng shàng jī jiàn",
+            "supraspainetas kandara"
           ],
           [
             "Infraspinatus tendon",
@@ -732,7 +777,8 @@
             "가시아래근 힘줄",
             "gasiaraegeun himjul",
             "冈下肌腱",
-            "gāng xià jī jiàn"
+            "gāng xià jī jiàn",
+            "infraspainetas kandara"
           ],
           [
             "Teres minor tendon",
@@ -742,7 +788,8 @@
             "작은원근 힘줄",
             "jageunwongeun himjul",
             "小圆肌腱",
-            "xiǎo yuán jī jiàn"
+            "xiǎo yuán jī jiàn",
+            "chhoti gol peshi ki kandara"
           ],
           [
             "Teres major muscle and tendon",
@@ -752,7 +799,8 @@
             "큰원근과 그 힘줄",
             "keunwongeungwa geu himjul",
             "大圆肌及其肌腱",
-            "dà yuán jī jí qí jī jiàn"
+            "dà yuán jī jí qí jī jiàn",
+            "badi gol peshi aur kandara"
           ],
           [
             "Medial intermuscular septum",
@@ -762,7 +810,8 @@
             "위팔 안쪽근육사이막",
             "wipal anjjokgeunyuksaimak",
             "臂内侧肌间隔",
-            "bì nèi cè jī jiān gé"
+            "bì nèi cè jī jiān gé",
+            "abhimadhya antarpeshiya pat"
           ],
           [
             "Lateral intermuscular septum",
@@ -772,7 +821,8 @@
             "위팔 가쪽근육사이막",
             "wipal gajjokgeunyuksaimak",
             "臂外侧肌间隔",
-            "bì wài cè jī jiān gé"
+            "bì wài cè jī jiān gé",
+            "parshviya antarpeshiya pat"
           ],
           [
             "Capsule of glenohumeral joint",
@@ -782,7 +832,8 @@
             "어깨관절 관절주머니",
             "eokkaegwanjeol gwanjeoljumeoni",
             "肩关节囊",
-            "jiān guān jié náng"
+            "jiān guān jié náng",
+            "glenohumeral sandhi ka samput"
           ]
         ],
         "id": "arm-4",
@@ -859,7 +910,8 @@
               "upper"
             ]
           }
-        ]
+        ],
+        "hiStatus": "draft_mixed_loanwords"
       }
     ],
     "notes": [
@@ -885,7 +937,8 @@
           "Korean (Hangul)",
           "Korean Romanization",
           "Chinese (Hanzi)",
-          "Pinyin"
+          "Pinyin",
+          "Hindi (Latin)"
         ],
         "rows": [
           [
@@ -896,7 +949,8 @@
             "큰볼기근",
             "keunbolgigeun",
             "臀大肌",
-            "tún dà jī"
+            "tún dà jī",
+            "brihad nitamb peshi"
           ],
           [
             "Gluteus medius",
@@ -906,7 +960,8 @@
             "중간볼기근",
             "jungganbolgigeun",
             "臀中肌",
-            "tún zhōng jī"
+            "tún zhōng jī",
+            "madhya nitamb peshi"
           ],
           [
             "Gluteus minimus",
@@ -916,7 +971,8 @@
             "작은볼기근",
             "jageunbolgigeun",
             "臀小肌",
-            "tún xiǎo jī"
+            "tún xiǎo jī",
+            "laghu nitamb peshi"
           ],
           [
             "Piriformis",
@@ -926,7 +982,8 @@
             "궁둥구멍근",
             "gungdunggumeonggeun",
             "梨状肌",
-            "lí zhuàng jī"
+            "lí zhuàng jī",
+            "piriformis peshi"
           ],
           [
             "Superior gemellus",
@@ -936,7 +993,8 @@
             "위쌍둥이근",
             "wissangdungigeun",
             "上孖肌",
-            "shàng zī jī"
+            "shàng zī jī",
+            "urdhva gemelas peshi"
           ],
           [
             "Obturator internus",
@@ -946,7 +1004,8 @@
             "속폐쇄근",
             "sokpyeswaegeun",
             "闭孔内肌",
-            "bì kǒng nèi jī"
+            "bì kǒng nèi jī",
+            "antah obturatar peshi"
           ],
           [
             "Inferior gemellus",
@@ -956,7 +1015,8 @@
             "아래쌍둥이근",
             "araessangdungigeun",
             "下孖肌",
-            "xià zī jī"
+            "xià zī jī",
+            "nimna gemelas peshi"
           ],
           [
             "Quadratus femoris",
@@ -966,7 +1026,8 @@
             "넙다리네모근",
             "neopdarinemogeun",
             "股方肌",
-            "gǔ fāng jī"
+            "gǔ fāng jī",
+            "quadratas femoris peshi"
           ]
         ],
         "id": "hip-0",
@@ -1037,7 +1098,8 @@
               "lower"
             ]
           }
-        ]
+        ],
+        "hiStatus": "draft_mixed_loanwords"
       },
       {
         "title": "Cơ vùng đùi",
@@ -1049,7 +1111,8 @@
           "Korean (Hangul)",
           "Korean Romanization",
           "Chinese (Hanzi)",
-          "Pinyin"
+          "Pinyin",
+          "Hindi (Latin)"
         ],
         "rows": [
           [
@@ -1060,7 +1123,8 @@
             "넙다리두갈래근",
             "neopdaridugallaegeun",
             "股二头肌",
-            "gǔ èr tóu jī"
+            "gǔ èr tóu jī",
+            "jangh ki dvishirsh peshi"
           ],
           [
             "Long head",
@@ -1070,7 +1134,8 @@
             "긴갈래",
             "gingallae",
             "长头",
-            "cháng tóu"
+            "cháng tóu",
+            "lamba shirsh"
           ],
           [
             "Short head",
@@ -1080,7 +1145,8 @@
             "짧은갈래",
             "jjalbeungallae",
             "短头",
-            "duǎn tóu"
+            "duǎn tóu",
+            "chhota shirsh"
           ],
           [
             "Semitendinosus",
@@ -1090,7 +1156,8 @@
             "반힘줄근",
             "banhimjulgeun",
             "半腱肌",
-            "bàn jiàn jī"
+            "bàn jiàn jī",
+            "semitendinosas peshi"
           ],
           [
             "Semimembranosus",
@@ -1100,7 +1167,8 @@
             "반막근",
             "banmakgeun",
             "半膜肌",
-            "bàn mó jī"
+            "bàn mó jī",
+            "semimembranosas peshi"
           ],
           [
             "Adductor magnus",
@@ -1110,7 +1178,8 @@
             "큰모음근",
             "keunmoeumgeun",
             "大收肌",
-            "dà shōu jī"
+            "dà shōu jī",
+            "brihad abhivartak peshi"
           ],
           [
             "Adductor minimus part of adductor magnus",
@@ -1120,7 +1189,8 @@
             "큰모음근의 작은모음근 부분",
             "keunmoeumgeunui jageunmoeumgeun bubun",
             "大收肌小收肌部",
-            "dà shōu jī xiǎo shōu jī bù"
+            "dà shōu jī xiǎo shōu jī bù",
+            "brihad abhivartak ka laghu abhivartak bhag"
           ],
           [
             "Gracilis",
@@ -1130,7 +1200,8 @@
             "두덩정강근",
             "dudeongjeongganggeun",
             "股薄肌",
-            "gǔ bó jī"
+            "gǔ bó jī",
+            "gresilis peshi"
           ],
           [
             "Sartorius",
@@ -1140,7 +1211,8 @@
             "넙다리빗근",
             "neopdaribitgeun",
             "缝匠肌",
-            "féng jiàng jī"
+            "féng jiàng jī",
+            "sartorias peshi"
           ]
         ],
         "id": "hip-1",
@@ -1219,7 +1291,8 @@
               "lower"
             ]
           }
-        ]
+        ],
+        "hiStatus": "draft_mixed_loanwords"
       },
       {
         "title": "Cơ vùng cẳng chân",
@@ -1231,7 +1304,8 @@
           "Korean (Hangul)",
           "Korean Romanization",
           "Chinese (Hanzi)",
-          "Pinyin"
+          "Pinyin",
+          "Hindi (Latin)"
         ],
         "rows": [
           [
@@ -1242,7 +1316,8 @@
             "장딴지근",
             "jangttanjigeun",
             "腓肠肌",
-            "féi cháng jī"
+            "féi cháng jī",
+            "gastroknimiyas peshi"
           ],
           [
             "Medial head",
@@ -1252,7 +1327,8 @@
             "안쪽갈래",
             "anjjokgallae",
             "内侧头",
-            "nèi cè tóu"
+            "nèi cè tóu",
+            "abhimadhya shirsh"
           ],
           [
             "Lateral head",
@@ -1262,7 +1338,8 @@
             "가쪽갈래",
             "gajjokgallae",
             "外侧头",
-            "wài cè tóu"
+            "wài cè tóu",
+            "parshviya shirsh"
           ],
           [
             "Soleus",
@@ -1272,7 +1349,8 @@
             "가자미근",
             "gajamigeun",
             "比目鱼肌",
-            "bǐ mù yú jī"
+            "bǐ mù yú jī",
+            "soliyas peshi"
           ],
           [
             "Plantaris",
@@ -1282,7 +1360,8 @@
             "장딴지빗근",
             "jangttanjibitgeun",
             "跖肌",
-            "zhí jī"
+            "zhí jī",
+            "plantaris peshi"
           ],
           [
             "Popliteus",
@@ -1292,7 +1371,8 @@
             "오금근",
             "ogeumgeun",
             "腘肌",
-            "guó jī"
+            "guó jī",
+            "poplitiyas peshi"
           ]
         ],
         "id": "hip-2",
@@ -1347,7 +1427,8 @@
               "lower"
             ]
           }
-        ]
+        ],
+        "hiStatus": "draft_mixed_loanwords"
       },
       {
         "title": "Thần kinh",
@@ -1359,7 +1440,8 @@
           "Korean (Hangul)",
           "Korean Romanization",
           "Chinese (Hanzi)",
-          "Pinyin"
+          "Pinyin",
+          "Hindi (Latin)"
         ],
         "rows": [
           [
@@ -1370,7 +1452,8 @@
             "궁둥신경",
             "gungdungsingyeong",
             "坐骨神经",
-            "zuò gǔ shén jīng"
+            "zuò gǔ shén jīng",
+            "sayatik tantrika"
           ],
           [
             "Tibial nerve",
@@ -1380,7 +1463,8 @@
             "정강신경",
             "jeonggangsingyeong",
             "胫神经",
-            "jìng shén jīng"
+            "jìng shén jīng",
+            "tibiyal tantrika"
           ],
           [
             "Common fibular nerve",
@@ -1390,7 +1474,8 @@
             "온종아리신경",
             "onjongarisingyeong",
             "腓总神经",
-            "féi zǒng shén jīng"
+            "féi zǒng shén jīng",
+            "samanya fibular tantrika"
           ]
         ],
         "id": "hip-3",
@@ -1421,7 +1506,8 @@
               "lower"
             ]
           }
-        ]
+        ],
+        "hiStatus": "draft_mixed_loanwords"
       },
       {
         "title": "Mạch máu",
@@ -1433,7 +1519,8 @@
           "Korean (Hangul)",
           "Korean Romanization",
           "Chinese (Hanzi)",
-          "Pinyin"
+          "Pinyin",
+          "Hindi (Latin)"
         ],
         "rows": [
           [
@@ -1444,7 +1531,8 @@
             "오금혈관",
             "ogeumhyeolgwan",
             "腘血管",
-            "guó xuè guǎn"
+            "guó xuè guǎn",
+            "poplitial rakt vahikayen"
           ],
           [
             "Popliteal artery",
@@ -1454,7 +1542,8 @@
             "오금동맥",
             "ogeumdongmaek",
             "腘动脉",
-            "guó dòng mài"
+            "guó dòng mài",
+            "poplitial dhamani"
           ],
           [
             "Popliteal vein",
@@ -1464,7 +1553,8 @@
             "오금정맥",
             "ogeumjeongmaek",
             "腘静脉",
-            "guó jìng mài"
+            "guó jìng mài",
+            "poplitial shira"
           ],
           [
             "Popliteal vessels and tibial nerve",
@@ -1474,7 +1564,8 @@
             "오금혈관과 정강신경",
             "ogeumhyeolgwangwa jeonggangsingyeong",
             "腘血管及胫神经",
-            "guó xuè guǎn jí jìng shén jīng"
+            "guó xuè guǎn jí jìng shén jīng",
+            "poplitial vahikayen aur tibiyal tantrika"
           ]
         ],
         "id": "hip-4",
@@ -1514,7 +1605,8 @@
               "lower"
             ]
           }
-        ]
+        ],
+        "hiStatus": "draft_mixed_loanwords"
       },
       {
         "title": "Xương và mốc xương",
@@ -1526,7 +1618,8 @@
           "Korean (Hangul)",
           "Korean Romanization",
           "Chinese (Hanzi)",
-          "Pinyin"
+          "Pinyin",
+          "Hindi (Latin)"
         ],
         "rows": [
           [
@@ -1537,7 +1630,8 @@
             "엉덩뼈능선",
             "eongdeongppyeoneungseon",
             "髂嵴",
-            "qià jǐ"
+            "qià jǐ",
+            "iliyak shikha"
           ],
           [
             "Ischial tuberosity",
@@ -1547,7 +1641,8 @@
             "궁둥뼈결절",
             "gungdungppyeogyeoljeol",
             "坐骨结节",
-            "zuò gǔ jié jié"
+            "zuò gǔ jié jié",
+            "ishiyal ubhar"
           ],
           [
             "Greater trochanter",
@@ -1557,7 +1652,8 @@
             "큰돌기",
             "keundolgi",
             "股骨大转子",
-            "gǔ gǔ dà zhuǎn zǐ"
+            "gǔ gǔ dà zhuǎn zǐ",
+            "brihad trokentar"
           ]
         ],
         "id": "hip-5",
@@ -1588,7 +1684,8 @@
               "lower"
             ]
           }
-        ]
+        ],
+        "hiStatus": "draft_mixed_loanwords"
       },
       {
         "title": "Dây chằng, mạc và gân",
@@ -1600,7 +1697,8 @@
           "Korean (Hangul)",
           "Korean Romanization",
           "Chinese (Hanzi)",
-          "Pinyin"
+          "Pinyin",
+          "Hindi (Latin)"
         ],
         "rows": [
           [
@@ -1611,7 +1709,8 @@
             "엉치가시인대",
             "eongchigasiindae",
             "骶棘韧带",
-            "dǐ jí rèn dài"
+            "dǐ jí rèn dài",
+            "sakrospainas snayubandh"
           ],
           [
             "Sacrotuberous ligament",
@@ -1621,7 +1720,8 @@
             "엉치결절인대",
             "eongchigyeoljeorindae",
             "骶结节韧带",
-            "dǐ jié jié rèn dài"
+            "dǐ jié jié rèn dài",
+            "sakrotubaras snayubandh"
           ],
           [
             "Iliotibial tract",
@@ -1631,7 +1731,8 @@
             "엉덩정강근막띠",
             "eongdeongjeongganggeunmaktti",
             "髂胫束",
-            "qià jìng shù"
+            "qià jìng shù",
+            "iliotibiyal patti"
           ],
           [
             "Gluteal aponeurosis",
@@ -1641,7 +1742,8 @@
             "볼기근 널힘줄",
             "bolgigeun neolhimjul",
             "臀肌腱膜",
-            "tún jī jiàn mó"
+            "tún jī jiàn mó",
+            "nitamb peshi ka prasarit kandara pat"
           ],
           [
             "Gluteal aponeurosis over gluteus medius",
@@ -1651,7 +1753,8 @@
             "중간볼기근을 덮는 볼기근 널힘줄",
             "jungganbolgigeuneul deomneun bolgigeun neolhimjul",
             "覆盖臀中肌的臀肌腱膜",
-            "fù gài tún zhōng jī de tún jī jiàn mó"
+            "fù gài tún zhōng jī de tún jī jiàn mó",
+            "madhya nitamb peshi par kandara pat"
           ],
           [
             "Tendinous arch of soleus",
@@ -1661,7 +1764,8 @@
             "가자미근 힘줄활",
             "gajamigeun himjulhwal",
             "比目鱼肌腱弓",
-            "bǐ mù yú jī jiàn gōng"
+            "bǐ mù yú jī jiàn gōng",
+            "soliyas ka kandara chaap"
           ],
           [
             "Plantaris tendon (cut)",
@@ -1671,7 +1775,8 @@
             "장딴지빗근 힘줄（절단）",
             "jangttanjibitgeun himjul（jeoldan）",
             "跖肌腱（切断）",
-            "zhí jī jiàn (qiē duàn)"
+            "zhí jī jiàn (qiē duàn)",
+            "kati hui plantaris kandara"
           ]
         ],
         "id": "hip-6",
@@ -1734,7 +1839,8 @@
               "lower"
             ]
           }
-        ]
+        ],
+        "hiStatus": "draft_mixed_loanwords"
       }
     ],
     "notes": [
@@ -1764,7 +1870,8 @@
           "Korean (Hangul)",
           "Korean Romanization",
           "Chinese (Hanzi)",
-          "Pinyin"
+          "Pinyin",
+          "Hindi (Latin)"
         ],
         "rows": [
           [
@@ -1775,7 +1882,8 @@
             "큰가슴근",
             "keungaseumgeun",
             "胸大肌",
-            "xiōng dà jī"
+            "xiōng dà jī",
+            "brihad vaksh peshi"
           ],
           [
             "Pectoralis minor",
@@ -1785,7 +1893,8 @@
             "작은가슴근",
             "jageungaseumgeun",
             "胸小肌",
-            "xiōng xiǎo jī"
+            "xiōng xiǎo jī",
+            "laghu vaksh peshi"
           ],
           [
             "Subclavius",
@@ -1795,7 +1904,8 @@
             "빗장밑근",
             "bitjangmitgeun",
             "锁骨下肌",
-            "suǒ gǔ xià jī"
+            "suǒ gǔ xià jī",
+            "sabkleeviyas peshi"
           ],
           [
             "Deltoid",
@@ -1805,7 +1915,8 @@
             "어깨세모근",
             "eokkaesemogeun",
             "三角肌",
-            "sān jiǎo jī"
+            "sān jiǎo jī",
+            "deltayaid peshi"
           ],
           [
             "Coracobrachialis",
@@ -1815,7 +1926,8 @@
             "부리위팔근",
             "buriwipalgeun",
             "喙肱肌",
-            "huì gōng jī"
+            "huì gōng jī",
+            "korakobrekiyalis peshi"
           ],
           [
             "Biceps brachii",
@@ -1825,7 +1937,8 @@
             "위팔두갈래근",
             "wipaldugallaegeun",
             "肱二头肌",
-            "gōng èr tóu jī"
+            "gōng èr tóu jī",
+            "bahu ki dvishirsh peshi"
           ],
           [
             "Triceps brachii",
@@ -1835,7 +1948,8 @@
             "위팔세갈래근",
             "wipalsegallaegeun",
             "肱三头肌",
-            "gōng sān tóu jī"
+            "gōng sān tóu jī",
+            "bahu ki trishirsh peshi"
           ],
           [
             "Brachialis",
@@ -1845,7 +1959,8 @@
             "위팔근",
             "wipalgeun",
             "肱肌",
-            "gōng jī"
+            "gōng jī",
+            "brekiyalis peshi"
           ],
           [
             "Trapezius",
@@ -1855,7 +1970,8 @@
             "등세모근",
             "deungsemogeun",
             "斜方肌",
-            "xié fāng jī"
+            "xié fāng jī",
+            "trapeziyas peshi"
           ],
           [
             "Latissimus dorsi",
@@ -1865,7 +1981,8 @@
             "넓은등근",
             "neolbeundeunggeun",
             "背阔肌",
-            "bèi kuò jī"
+            "bèi kuò jī",
+            "latisimas dorsi peshi"
           ],
           [
             "Teres major",
@@ -1875,7 +1992,8 @@
             "큰원근",
             "keunwongeun",
             "大圆肌",
-            "dà yuán jī"
+            "dà yuán jī",
+            "badi gol peshi"
           ],
           [
             "Serratus anterior",
@@ -1885,7 +2003,8 @@
             "앞톱니근",
             "aptomnigeun",
             "前锯肌",
-            "qián jù jī"
+            "qián jù jī",
+            "agra seretas peshi"
           ],
           [
             "Anterior scalene",
@@ -1895,7 +2014,8 @@
             "앞목갈비근",
             "ammokgalbigeun",
             "前斜角肌",
-            "qián xié jiǎo jī"
+            "qián xié jiǎo jī",
+            "agra skelin peshi"
           ],
           [
             "Sternocleidomastoid",
@@ -1905,7 +2025,8 @@
             "목빗근",
             "mokbitgeun",
             "胸锁乳突肌",
-            "xiōng suǒ rǔ tū jī"
+            "xiōng suǒ rǔ tū jī",
+            "sternokleidomastoid peshi"
           ],
           [
             "Omohyoid",
@@ -1915,7 +2036,8 @@
             "어깨목뿔근",
             "eokkaemokppulgeun",
             "肩胛舌骨肌",
-            "jiān jiǎ shé gǔ jī"
+            "jiān jiǎ shé gǔ jī",
+            "omohyoid peshi"
           ],
           [
             "Pectoralis minor tendon",
@@ -1925,7 +2047,8 @@
             "작은가슴근 힘줄",
             "jageungaseumgeun himjul",
             "胸小肌腱",
-            "xiōng xiǎo jī jiàn"
+            "xiōng xiǎo jī jiàn",
+            "laghu vaksh peshi ki kandara"
           ]
         ],
         "id": "axilla-0",
@@ -2068,7 +2191,8 @@
               "thorax"
             ]
           }
-        ]
+        ],
+        "hiStatus": "draft_mixed_loanwords"
       },
       {
         "title": "Động mạch",
@@ -2080,7 +2204,8 @@
           "Korean (Hangul)",
           "Korean Romanization",
           "Chinese (Hanzi)",
-          "Pinyin"
+          "Pinyin",
+          "Hindi (Latin)"
         ],
         "rows": [
           [
@@ -2091,7 +2216,8 @@
             "빗장밑동맥",
             "bitjangmitdongmaek",
             "锁骨下动脉",
-            "suǒ gǔ xià dòng mài"
+            "suǒ gǔ xià dòng mài",
+            "adhahansali dhamani"
           ],
           [
             "Axillary artery",
@@ -2101,7 +2227,8 @@
             "겨드랑동맥",
             "gyeodeurangdongmaek",
             "腋动脉",
-            "yè dòng mài"
+            "yè dòng mài",
+            "kakshiya dhamani"
           ],
           [
             "Brachial artery",
@@ -2111,7 +2238,8 @@
             "위팔동맥",
             "wipaldongmaek",
             "肱动脉",
-            "gōng dòng mài"
+            "gōng dòng mài",
+            "bahu dhamani"
           ],
           [
             "Deep brachial artery",
@@ -2121,7 +2249,8 @@
             "깊은위팔동맥",
             "gipeunwipaldongmaek",
             "肱深动脉",
-            "gōng shēn dòng mài"
+            "gōng shēn dòng mài",
+            "gahari bahu dhamani"
           ],
           [
             "Superior thoracic artery",
@@ -2131,7 +2260,8 @@
             "위가슴동맥",
             "wigaseumdongmaek",
             "胸上动脉",
-            "xiōng shàng dòng mài"
+            "xiōng shàng dòng mài",
+            "urdhva vaksh dhamani"
           ],
           [
             "Thoracoacromial artery",
@@ -2141,7 +2271,8 @@
             "가슴어깨봉우리동맥",
             "gaseumeokkaebonguridongmaek",
             "胸肩峰动脉",
-            "xiōng jiān fēng dòng mài"
+            "xiōng jiān fēng dòng mài",
+            "thorakoakromiyal dhamani"
           ],
           [
             "Acromial branch",
@@ -2151,7 +2282,8 @@
             "어깨봉우리가지",
             "eokkaebongurigaji",
             "肩峰支",
-            "jiān fēng zhī"
+            "jiān fēng zhī",
+            "akromiyal shakha"
           ],
           [
             "Deltoid branch",
@@ -2161,7 +2293,8 @@
             "어깨세모근가지",
             "eokkaesemogeungaji",
             "三角肌支",
-            "sān jiǎo jī zhī"
+            "sān jiǎo jī zhī",
+            "deltayaid shakha"
           ],
           [
             "Clavicular branch",
@@ -2171,7 +2304,8 @@
             "빗장뼈가지",
             "bitjangppyeogaji",
             "锁骨支",
-            "suǒ gǔ zhī"
+            "suǒ gǔ zhī",
+            "hansali ki shakha"
           ],
           [
             "Pectoral branch",
@@ -2181,7 +2315,8 @@
             "가슴근가지",
             "gaseumgeungaji",
             "胸肌支",
-            "xiōng jī zhī"
+            "xiōng jī zhī",
+            "vakshiya shakha"
           ],
           [
             "Lateral thoracic artery",
@@ -2191,7 +2326,8 @@
             "가쪽가슴동맥",
             "gajjokgaseumdongmaek",
             "胸外侧动脉",
-            "xiōng wài cè dòng mài"
+            "xiōng wài cè dòng mài",
+            "parshviya vaksh dhamani"
           ],
           [
             "Subscapular artery",
@@ -2201,7 +2337,8 @@
             "어깨밑동맥",
             "eokkaemitdongmaek",
             "肩胛下动脉",
-            "jiān jiǎ xià dòng mài"
+            "jiān jiǎ xià dòng mài",
+            "sabskapular dhamani"
           ],
           [
             "Circumflex scapular artery",
@@ -2211,7 +2348,8 @@
             "어깨휘돌이동맥",
             "eokkaehwidoridongmaek",
             "旋肩胛动脉",
-            "xuán jiān jiǎ dòng mài"
+            "xuán jiān jiǎ dòng mài",
+            "skapula parivestak dhamani"
           ],
           [
             "Thoracodorsal artery",
@@ -2221,7 +2359,8 @@
             "가슴등동맥",
             "gaseumdeungdongmaek",
             "胸背动脉",
-            "xiōng bèi dòng mài"
+            "xiōng bèi dòng mài",
+            "thorakodorsal dhamani"
           ],
           [
             "Anterior circumflex humeral artery",
@@ -2231,7 +2370,8 @@
             "앞위팔휘돌이동맥",
             "apwipalhwidoridongmaek",
             "旋肱前动脉",
-            "xuán gōng qián dòng mài"
+            "xuán gōng qián dòng mài",
+            "agra humeral parivestak dhamani"
           ],
           [
             "Posterior circumflex humeral artery",
@@ -2241,7 +2381,8 @@
             "뒤위팔휘돌이동맥",
             "dwiwipalhwidoridongmaek",
             "旋肱后动脉",
-            "xuán gōng hòu dòng mài"
+            "xuán gōng hòu dòng mài",
+            "pashch humeral parivestak dhamani"
           ],
           [
             "Suprascapular artery",
@@ -2251,7 +2392,8 @@
             "어깨위동맥",
             "eokkaewidongmaek",
             "肩胛上动脉",
-            "jiān jiǎ shàng dòng mài"
+            "jiān jiǎ shàng dòng mài",
+            "supraskapular dhamani"
           ],
           [
             "Dorsal scapular artery",
@@ -2261,7 +2403,8 @@
             "등쪽어깨동맥",
             "deungjjogeokkaedongmaek",
             "肩胛背动脉",
-            "jiān jiǎ bèi dòng mài"
+            "jiān jiǎ bèi dòng mài",
+            "prishth skapular dhamani"
           ],
           [
             "Transverse cervical artery",
@@ -2271,7 +2414,8 @@
             "가로목동맥",
             "garomokdongmaek",
             "颈横动脉",
-            "jǐng héng dòng mài"
+            "jǐng héng dòng mài",
+            "anuprasth griva dhamani"
           ]
         ],
         "id": "axilla-1",
@@ -2439,7 +2583,8 @@
               "upper"
             ]
           }
-        ]
+        ],
+        "hiStatus": "draft_mixed_loanwords"
       },
       {
         "title": "Tĩnh mạch",
@@ -2451,7 +2596,8 @@
           "Korean (Hangul)",
           "Korean Romanization",
           "Chinese (Hanzi)",
-          "Pinyin"
+          "Pinyin",
+          "Hindi (Latin)"
         ],
         "rows": [
           [
@@ -2462,7 +2608,8 @@
             "빗장밑정맥",
             "bitjangmitjeongmaek",
             "锁骨下静脉",
-            "suǒ gǔ xià jìng mài"
+            "suǒ gǔ xià jìng mài",
+            "adhahansali shira"
           ],
           [
             "Brachial veins",
@@ -2472,7 +2619,8 @@
             "위팔정맥",
             "wipaljeongmaek",
             "肱静脉",
-            "gōng jìng mài"
+            "gōng jìng mài",
+            "bahu shirayen"
           ],
           [
             "Cephalic vein",
@@ -2482,7 +2630,8 @@
             "노쪽피부정맥",
             "nojjokpibujeongmaek",
             "头静脉",
-            "tóu jìng mài"
+            "tóu jìng mài",
+            "sefalik shira"
           ],
           [
             "Basilic vein",
@@ -2492,7 +2641,8 @@
             "자쪽피부정맥",
             "jajjokpibujeongmaek",
             "贵要静脉",
-            "guì yào jìng mài"
+            "guì yào jìng mài",
+            "basilik shira"
           ],
           [
             "Axillary vein (bổ sung)",
@@ -2502,7 +2652,8 @@
             "겨드랑정맥",
             "gyeodeurangjeongmaek",
             "腋静脉",
-            "yè jìng mài"
+            "yè jìng mài",
+            "kakshiya shira"
           ]
         ],
         "id": "axilla-2",
@@ -2550,7 +2701,8 @@
               "upper"
             ]
           }
-        ]
+        ],
+        "hiStatus": "draft_mixed_loanwords"
       },
       {
         "title": "Xương và mốc xương",
@@ -2562,7 +2714,8 @@
           "Korean (Hangul)",
           "Korean Romanization",
           "Chinese (Hanzi)",
-          "Pinyin"
+          "Pinyin",
+          "Hindi (Latin)"
         ],
         "rows": [
           [
@@ -2573,7 +2726,8 @@
             "빗장뼈",
             "bitjangppyeo",
             "锁骨",
-            "suǒ gǔ"
+            "suǒ gǔ",
+            "hansali"
           ],
           [
             "Coracoid process",
@@ -2583,7 +2737,8 @@
             "부리돌기",
             "buridolgi",
             "喙突",
-            "huì tū"
+            "huì tū",
+            "korakoid pravardh"
           ],
           [
             "Acromion",
@@ -2593,7 +2748,8 @@
             "어깨봉우리",
             "eokkaebonguri",
             "肩峰",
-            "jiān fēng"
+            "jiān fēng",
+            "akromiyan"
           ],
           [
             "First rib",
@@ -2603,7 +2759,8 @@
             "첫째갈비뼈",
             "cheotjjaegalbippyeo",
             "第一肋骨",
-            "dì yī lèi gǔ"
+            "dì yī lèi gǔ",
+            "pahli pasli"
           ]
         ],
         "id": "axilla-3",
@@ -2643,7 +2800,8 @@
               "thorax"
             ]
           }
-        ]
+        ],
+        "hiStatus": "draft_mixed_loanwords"
       }
     ],
     "notes": [
@@ -2672,7 +2830,8 @@
           "Korean (Hangul)",
           "Korean Romanization",
           "Chinese (Hanzi)",
-          "Pinyin"
+          "Pinyin",
+          "Hindi (Latin)"
         ],
         "rows": [
           [
@@ -2683,7 +2842,8 @@
             "팔신경얼기",
             "palsingyeongeolgi",
             "臂丛",
-            "bì cóng"
+            "bì cóng",
+            "brachiyal tantrika jaal"
           ],
           [
             "Spinal nerve",
@@ -2693,7 +2853,8 @@
             "척수신경",
             "cheoksusingyeong",
             "脊神经",
-            "jǐ shén jīng"
+            "jǐ shén jīng",
+            "meru tantrika"
           ],
           [
             "Root",
@@ -2703,7 +2864,8 @@
             "신경뿌리",
             "singyeongppuri",
             "神经根",
-            "shén jīng gēn"
+            "shén jīng gēn",
+            "mool"
           ],
           [
             "Anterior ramus",
@@ -2713,7 +2875,8 @@
             "앞가지",
             "apgaji",
             "前支",
-            "qián zhī"
+            "qián zhī",
+            "agra shakha"
           ],
           [
             "Posterior ramus",
@@ -2723,7 +2886,8 @@
             "뒤가지",
             "dwigaji",
             "后支",
-            "hòu zhī"
+            "hòu zhī",
+            "pashch shakha"
           ],
           [
             "Trunk",
@@ -2733,7 +2897,8 @@
             "신경줄기",
             "singyeongjulgi",
             "神经干",
-            "shén jīng gàn"
+            "shén jīng gàn",
+            "tantrika kand"
           ],
           [
             "Superior trunk",
@@ -2743,7 +2908,8 @@
             "위줄기",
             "wijulgi",
             "上干",
-            "shàng gàn"
+            "shàng gàn",
+            "urdhva kand"
           ],
           [
             "Middle trunk",
@@ -2753,7 +2919,8 @@
             "중간줄기",
             "jungganjulgi",
             "中干",
-            "zhōng gàn"
+            "zhōng gàn",
+            "madhya kand"
           ],
           [
             "Inferior trunk",
@@ -2763,7 +2930,8 @@
             "아래줄기",
             "araejulgi",
             "下干",
-            "xià gàn"
+            "xià gàn",
+            "nimna kand"
           ],
           [
             "Anterior division",
@@ -2773,7 +2941,8 @@
             "앞갈래",
             "apgallae",
             "前股",
-            "qián gǔ"
+            "qián gǔ",
+            "agra vibhajan"
           ],
           [
             "Posterior division",
@@ -2783,7 +2952,8 @@
             "뒤갈래",
             "dwigallae",
             "后股",
-            "hòu gǔ"
+            "hòu gǔ",
+            "pashch vibhajan"
           ],
           [
             "Cord",
@@ -2793,7 +2963,8 @@
             "신경다발",
             "singyeongdabal",
             "神经束",
-            "shén jīng shù"
+            "shén jīng shù",
+            "tantrika rajju"
           ],
           [
             "Lateral cord",
@@ -2803,7 +2974,8 @@
             "가쪽다발",
             "gajjokdabal",
             "外侧束",
-            "wài cè shù"
+            "wài cè shù",
+            "parshviya rajju"
           ],
           [
             "Medial cord",
@@ -2813,7 +2985,8 @@
             "안쪽다발",
             "anjjokdabal",
             "内侧束",
-            "nèi cè shù"
+            "nèi cè shù",
+            "abhimadhya rajju"
           ],
           [
             "Posterior cord",
@@ -2823,7 +2996,8 @@
             "뒤다발",
             "dwidabal",
             "后束",
-            "hòu shù"
+            "hòu shù",
+            "pashch rajju"
           ],
           [
             "Terminal branch",
@@ -2833,7 +3007,8 @@
             "끝가지",
             "kkeutgaji",
             "终支",
-            "zhōng zhī"
+            "zhōng zhī",
+            "antim shakha"
           ]
         ],
         "id": "plexus-0",
@@ -2975,7 +3150,8 @@
               "upper"
             ]
           }
-        ]
+        ],
+        "hiStatus": "draft_mixed_loanwords"
       },
       {
         "title": "Nhánh từ rễ và thân",
@@ -2987,7 +3163,8 @@
           "Korean (Hangul)",
           "Korean Romanization",
           "Chinese (Hanzi)",
-          "Pinyin"
+          "Pinyin",
+          "Hindi (Latin)"
         ],
         "rows": [
           [
@@ -2998,7 +3175,8 @@
             "등쪽어깨신경",
             "deungjjogeokkaesingyeong",
             "肩胛背神经",
-            "jiān jiǎ bèi shén jīng"
+            "jiān jiǎ bèi shén jīng",
+            "prishth skapular tantrika"
           ],
           [
             "Long thoracic nerve",
@@ -3008,7 +3186,8 @@
             "긴가슴신경",
             "gingaseumsingyeong",
             "胸长神经",
-            "xiōng cháng shén jīng"
+            "xiōng cháng shén jīng",
+            "lambi vakshiya tantrika"
           ],
           [
             "Suprascapular nerve",
@@ -3018,7 +3197,8 @@
             "어깨위신경",
             "eokkaewisingyeong",
             "肩胛上神经",
-            "jiān jiǎ shàng shén jīng"
+            "jiān jiǎ shàng shén jīng",
+            "supraskapular tantrika"
           ],
           [
             "Nerve to subclavius",
@@ -3028,7 +3208,8 @@
             "빗장밑근신경",
             "bitjangmitgeunsingyeong",
             "锁骨下肌神经",
-            "suǒ gǔ xià jī shén jīng"
+            "suǒ gǔ xià jī shén jīng",
+            "sabkleeviyas peshi ki tantrika"
           ]
         ],
         "id": "plexus-1",
@@ -3073,7 +3254,8 @@
               "upper"
             ]
           }
-        ]
+        ],
+        "hiStatus": "draft_mixed_loanwords"
       },
       {
         "title": "Nhánh từ bó",
@@ -3085,7 +3267,8 @@
           "Korean (Hangul)",
           "Korean Romanization",
           "Chinese (Hanzi)",
-          "Pinyin"
+          "Pinyin",
+          "Hindi (Latin)"
         ],
         "rows": [
           [
@@ -3096,7 +3279,8 @@
             "가쪽가슴근신경",
             "gajjokgaseumgeunsingyeong",
             "胸外侧神经",
-            "xiōng wài cè shén jīng"
+            "xiōng wài cè shén jīng",
+            "parshviya pektoral tantrika"
           ],
           [
             "Medial pectoral nerve",
@@ -3106,7 +3290,8 @@
             "안쪽가슴근신경",
             "anjjokgaseumgeunsingyeong",
             "胸内侧神经",
-            "xiōng nèi cè shén jīng"
+            "xiōng nèi cè shén jīng",
+            "abhimadhya pektoral tantrika"
           ],
           [
             "Medial brachial cutaneous nerve",
@@ -3116,7 +3301,8 @@
             "안쪽위팔피부신경",
             "anjjogwipalpibusingyeong",
             "臂内侧皮神经",
-            "bì nèi cè pí shén jīng"
+            "bì nèi cè pí shén jīng",
+            "abhimadhya bahu tvachiya tantrika"
           ],
           [
             "Medial antebrachial cutaneous nerve",
@@ -3126,7 +3312,8 @@
             "안쪽아래팔피부신경",
             "anjjogaraepalpibusingyeong",
             "前臂内侧皮神经",
-            "qián bì nèi cè pí shén jīng"
+            "qián bì nèi cè pí shén jīng",
+            "abhimadhya agrabahu tvachiya tantrika"
           ],
           [
             "Upper subscapular nerve",
@@ -3136,7 +3323,8 @@
             "위어깨밑신경",
             "wieokkaemitsingyeong",
             "肩胛下上神经",
-            "jiān jiǎ xià shàng shén jīng"
+            "jiān jiǎ xià shàng shén jīng",
+            "urdhva sabskapular tantrika"
           ],
           [
             "Lower subscapular nerve",
@@ -3146,7 +3334,8 @@
             "아래어깨밑신경",
             "araeeokkaemitsingyeong",
             "肩胛下下神经",
-            "jiān jiǎ xià xià shén jīng"
+            "jiān jiǎ xià xià shén jīng",
+            "nimna sabskapular tantrika"
           ],
           [
             "Thoracodorsal nerve",
@@ -3156,7 +3345,8 @@
             "가슴등신경",
             "gaseumdeungsingyeong",
             "胸背神经",
-            "xiōng bèi shén jīng"
+            "xiōng bèi shén jīng",
+            "thorakodorsal tantrika"
           ],
           [
             "Ansa pectoralis",
@@ -3166,7 +3356,8 @@
             "가슴근신경고리",
             "gaseumgeunsingyeonggori",
             "胸肌神经袢",
-            "xiōng jī shén jīng pàn"
+            "xiōng jī shén jīng pàn",
+            "pektoral tantrika ka paash"
           ]
         ],
         "id": "plexus-2",
@@ -3237,7 +3428,8 @@
               "upper"
             ]
           }
-        ]
+        ],
+        "hiStatus": "draft_mixed_loanwords"
       },
       {
         "title": "Năm nhánh tận chính",
@@ -3249,7 +3441,8 @@
           "Korean (Hangul)",
           "Korean Romanization",
           "Chinese (Hanzi)",
-          "Pinyin"
+          "Pinyin",
+          "Hindi (Latin)"
         ],
         "rows": [
           [
@@ -3260,7 +3453,8 @@
             "근육피부신경",
             "geunyukpibusingyeong",
             "肌皮神经",
-            "jī pí shén jīng"
+            "jī pí shén jīng",
+            "peshi-tvachiya tantrika"
           ],
           [
             "Axillary nerve",
@@ -3270,7 +3464,8 @@
             "겨드랑신경",
             "gyeodeurangsingyeong",
             "腋神经",
-            "yè shén jīng"
+            "yè shén jīng",
+            "kakshiya tantrika"
           ],
           [
             "Radial nerve",
@@ -3280,7 +3475,8 @@
             "노신경",
             "nosin-gyeong",
             "桡神经",
-            "ráo shén jīng"
+            "ráo shén jīng",
+            "rediyal tantrika"
           ],
           [
             "Median nerve",
@@ -3290,7 +3486,8 @@
             "정중신경",
             "jeongjungsingyeong",
             "正中神经",
-            "zhèng zhōng shén jīng"
+            "zhèng zhōng shén jīng",
+            "midiyan tantrika"
           ],
           [
             "Ulnar nerve",
@@ -3300,7 +3497,8 @@
             "자신경",
             "jasingyeong",
             "尺神经",
-            "chǐ shén jīng"
+            "chǐ shén jīng",
+            "ulnar tantrika"
           ]
         ],
         "id": "plexus-3",
@@ -3347,7 +3545,8 @@
               "upper"
             ]
           }
-        ]
+        ],
+        "hiStatus": "draft_mixed_loanwords"
       },
       {
         "title": "Thần kinh và cấu trúc liên quan",
@@ -3359,7 +3558,8 @@
           "Korean (Hangul)",
           "Korean Romanization",
           "Chinese (Hanzi)",
-          "Pinyin"
+          "Pinyin",
+          "Hindi (Latin)"
         ],
         "rows": [
           [
@@ -3370,7 +3570,8 @@
             "가로막신경",
             "garomaksingyeong",
             "膈神经",
-            "gé shén jīng"
+            "gé shén jīng",
+            "frenik tantrika"
           ],
           [
             "Intercostobrachial nerve",
@@ -3380,7 +3581,8 @@
             "갈비사이위팔신경",
             "galbisaiwipalsingyeong",
             "肋间臂神经",
-            "lèi jiān bì shén jīng"
+            "lèi jiān bì shén jīng",
+            "antarparshuki-bahu tantrika"
           ],
           [
             "First intercostal nerve",
@@ -3390,7 +3592,8 @@
             "첫째갈비사이신경",
             "cheotjjaegalbisaisingyeong",
             "第一肋间神经",
-            "dì yī lèi jiān shén jīng"
+            "dì yī lèi jiān shén jīng",
+            "pahli antarparshuki tantrika"
           ],
           [
             "Longus colli muscle",
@@ -3400,7 +3603,8 @@
             "긴목근",
             "ginmokgeun",
             "颈长肌",
-            "jǐng cháng jī"
+            "jǐng cháng jī",
+            "longas koli peshi"
           ],
           [
             "Scalene muscles",
@@ -3410,7 +3614,8 @@
             "목갈비근군",
             "mokgalbigeungun",
             "斜角肌群",
-            "xié jiǎo jī qún"
+            "xié jiǎo jī qún",
+            "skelin peshiyan"
           ],
           [
             "Cervical nerve",
@@ -3420,7 +3625,8 @@
             "목신경",
             "moksingyeong",
             "颈神经",
-            "jǐng shén jīng"
+            "jǐng shén jīng",
+            "griva tantrika"
           ],
           [
             "Thoracic nerve",
@@ -3430,7 +3636,8 @@
             "가슴신경",
             "gaseumsingyeong",
             "胸神经",
-            "xiōng shén jīng"
+            "xiōng shén jīng",
+            "vakshiya tantrika"
           ]
         ],
         "id": "plexus-4",
@@ -3495,7 +3702,8 @@
               "thorax"
             ]
           }
-        ]
+        ],
+        "hiStatus": "draft_mixed_loanwords"
       },
       {
         "title": "Nguyên ủy và mức tủy theo Plate 420",
@@ -3624,7 +3832,8 @@
           "Korean (Hangul)",
           "Korean Romanization",
           "Chinese (Hanzi)",
-          "Pinyin"
+          "Pinyin",
+          "Hindi (Latin)"
         ],
         "rows": [
           [
@@ -3635,7 +3844,8 @@
             "위세로혀근",
             "wiserohyeogeun",
             "舌上纵肌",
-            "shé shàng zòng jī"
+            "shé shàng zòng jī",
+            "jihva ki urdhva anudairghya peshi"
           ],
           [
             "Inferior longitudinal lingual muscle",
@@ -3645,7 +3855,8 @@
             "아래세로혀근",
             "araeserohyeogeun",
             "舌下纵肌",
-            "shé xià zòng jī"
+            "shé xià zòng jī",
+            "jihva ki nimna anudairghya peshi"
           ],
           [
             "Vertical muscle of tongue",
@@ -3655,7 +3866,8 @@
             "수직혀근",
             "sujikyeogeun",
             "舌垂直肌",
-            "shé chuí zhí jī"
+            "shé chuí zhí jī",
+            "jihva ki urdhvadhar peshi"
           ],
           [
             "Transverse muscle of tongue",
@@ -3665,7 +3877,8 @@
             "가로혀근",
             "garohyeogeun",
             "舌横肌",
-            "shé héng jī"
+            "shé héng jī",
+            "jihva ki anuprasth peshi"
           ]
         ],
         "id": "tongue68-1",
@@ -3708,7 +3921,8 @@
               "head"
             ]
           }
-        ]
+        ],
+        "hiStatus": "draft_mixed_loanwords"
       },
       {
         "title": "Cơ ngoại lai của lưỡi – Extrinsic muscles",
@@ -3720,7 +3934,8 @@
           "Korean (Hangul)",
           "Korean Romanization",
           "Chinese (Hanzi)",
-          "Pinyin"
+          "Pinyin",
+          "Hindi (Latin)"
         ],
         "rows": [
           [
@@ -3731,7 +3946,8 @@
             "턱끝혀근",
             "teokkkeutyeogeun",
             "颏舌肌",
-            "kē shé jī"
+            "kē shé jī",
+            "jinioglosas peshi"
           ],
           [
             "Hyoglossus muscle",
@@ -3741,7 +3957,8 @@
             "목뿔혀근",
             "mokppulhyeogeun",
             "舌骨舌肌",
-            "shé gǔ shé jī"
+            "shé gǔ shé jī",
+            "hayoglosas peshi"
           ],
           [
             "Styloglossus muscle",
@@ -3751,7 +3968,8 @@
             "붓혀근",
             "butyeogeun",
             "茎突舌肌",
-            "jīng tū shé jī"
+            "jīng tū shé jī",
+            "stailoglosas peshi"
           ],
           [
             "Palatoglossus muscle",
@@ -3761,7 +3979,8 @@
             "입천장혀근",
             "ipcheonjanghyeogeun",
             "腭舌肌",
-            "è shé jī"
+            "è shé jī",
+            "pelatoglosas peshi"
           ]
         ],
         "id": "tongue68-2",
@@ -3804,7 +4023,8 @@
               "head"
             ]
           }
-        ]
+        ],
+        "hiStatus": "draft_mixed_loanwords"
       },
       {
         "title": "Cơ lân cận – Adjacent muscles",
@@ -3816,7 +4036,8 @@
           "Korean (Hangul)",
           "Korean Romanization",
           "Chinese (Hanzi)",
-          "Pinyin"
+          "Pinyin",
+          "Hindi (Latin)"
         ],
         "rows": [
           [
@@ -3827,7 +4048,8 @@
             "입둘레근",
             "ipdullegeun",
             "口轮匝肌",
-            "kǒu lún zā jī"
+            "kǒu lún zā jī",
+            "mukh ki valayakar peshi"
           ],
           [
             "Buccinator muscle",
@@ -3837,7 +4059,8 @@
             "볼근",
             "bolgeun",
             "颊肌",
-            "jiá jī"
+            "jiá jī",
+            "baksinetar peshi"
           ],
           [
             "Masseter muscle",
@@ -3847,7 +4070,8 @@
             "깨물근",
             "kkaemulgeun",
             "咬肌",
-            "yǎo jī"
+            "yǎo jī",
+            "masetar peshi"
           ],
           [
             "Medial pterygoid muscle",
@@ -3857,7 +4081,8 @@
             "안쪽날개근",
             "anjjongnalgaegeun",
             "翼内肌",
-            "yì nèi jī"
+            "yì nèi jī",
+            "abhimadhya pterigoid peshi"
           ],
           [
             "Superior pharyngeal constrictor muscle",
@@ -3867,7 +4092,8 @@
             "위인두수축근",
             "wiindusuchukgeun",
             "咽上缩肌",
-            "yān shàng suō jī"
+            "yān shàng suō jī",
+            "urdhva grasani sankochak peshi"
           ],
           [
             "Palatopharyngeus muscle",
@@ -3877,7 +4103,8 @@
             "입천장인두근",
             "ipcheonjangindugeun",
             "腭咽肌",
-            "è yān jī"
+            "è yān jī",
+            "pelatofairinjiyas peshi"
           ],
           [
             "Stylopharyngeus muscle",
@@ -3887,7 +4114,8 @@
             "붓인두근",
             "busindugeun",
             "茎突咽肌",
-            "jīng tū yān jī"
+            "jīng tū yān jī",
+            "stailofairinjiyas peshi"
           ],
           [
             "Stylohyoid muscle",
@@ -3897,7 +4125,8 @@
             "붓목뿔근",
             "bunmokppulgeun",
             "茎突舌骨肌",
-            "jīng tū shé gǔ jī"
+            "jīng tū shé gǔ jī",
+            "stailohayoid peshi"
           ],
           [
             "Sternocleidomastoid muscle",
@@ -3907,7 +4136,8 @@
             "목빗근",
             "mokbitgeun",
             "胸锁乳突肌",
-            "xiōng suǒ rǔ tū jī"
+            "xiōng suǒ rǔ tū jī",
+            "sternokleidomastoid peshi"
           ],
           [
             "Digastric muscle (posterior belly)",
@@ -3917,7 +4147,8 @@
             "두힘살근（뒤힘살）",
             "duhimsalgeun（dwihimsal）",
             "二腹肌（后腹）",
-            "èr fù jī (hòu fù)"
+            "èr fù jī (hòu fù)",
+            "dviodar peshi ka pashch udar"
           ],
           [
             "Mylohyoid muscle",
@@ -3927,7 +4158,8 @@
             "턱목뿔근",
             "teongmokppulgeun",
             "下颌舌骨肌",
-            "xià hé shé gǔ jī"
+            "xià hé shé gǔ jī",
+            "mayolohayoid peshi"
           ],
           [
             "Longus capitis muscle",
@@ -3937,7 +4169,8 @@
             "긴머리근",
             "ginmeorigeun",
             "头长肌",
-            "tóu cháng jī"
+            "tóu cháng jī",
+            "longas kepitis peshi"
           ],
           [
             "Intermediate tendon of digastric muscle",
@@ -3947,7 +4180,8 @@
             "두힘살근 중간힘줄",
             "duhimsalgeun jungganhimjul",
             "二腹肌中间腱",
-            "èr fù jī zhōng jiān jiàn"
+            "èr fù jī zhōng jiān jiàn",
+            "dviodar peshi ki madhyavarti kandara"
           ]
         ],
         "id": "tongue68-3",
@@ -4058,7 +4292,8 @@
               "head"
             ]
           }
-        ]
+        ],
+        "hiStatus": "draft_mixed_loanwords"
       },
       {
         "title": "Tuyến nước bọt và mô lympho – Glands and lymphoid structures",
@@ -4070,7 +4305,8 @@
           "Korean (Hangul)",
           "Korean Romanization",
           "Chinese (Hanzi)",
-          "Pinyin"
+          "Pinyin",
+          "Hindi (Latin)"
         ],
         "rows": [
           [
@@ -4081,7 +4317,8 @@
             "귀밑샘",
             "gwimitsaem",
             "腮腺",
-            "sāi xiàn"
+            "sāi xiàn",
+            "parotid lala granthi"
           ],
           [
             "Sublingual salivary gland",
@@ -4091,7 +4328,8 @@
             "혀밑샘",
             "hyeomitsaem",
             "舌下腺",
-            "shé xià xiàn"
+            "shé xià xiàn",
+            "jihva ke neeche ki lala granthi"
           ],
           [
             "Submandibular salivary gland",
@@ -4101,7 +4339,8 @@
             "턱밑샘",
             "teongmitsaem",
             "下颌下腺",
-            "xià hé xià xiàn"
+            "xià hé xià xiàn",
+            "adhomandibular lala granthi"
           ],
           [
             "Submandibular duct",
@@ -4111,7 +4350,8 @@
             "턱밑샘관",
             "teongmitsaemgwan",
             "下颌下腺管",
-            "xià hé xià xiàn guǎn"
+            "xià hé xià xiàn guǎn",
+            "adhomandibular nalika"
           ],
           [
             "Palatine tonsil",
@@ -4121,7 +4361,8 @@
             "입천장편도",
             "ipcheonjangpyeondo",
             "腭扁桃体",
-            "è biǎn táo tǐ"
+            "è biǎn táo tǐ",
+            "talavya tonsil"
           ],
           [
             "Submandibular lymph node",
@@ -4131,7 +4372,8 @@
             "턱밑림프절",
             "teongminnimpeujeol",
             "下颌下淋巴结",
-            "xià hé xià lín bā jié"
+            "xià hé xià lín bā jié",
+            "adhomandibular lasika granthi"
           ]
         ],
         "id": "tongue68-4",
@@ -4186,7 +4428,8 @@
               "head"
             ]
           }
-        ]
+        ],
+        "hiStatus": "draft_mixed_loanwords"
       },
       {
         "title": "Động mạch – Arteries",
@@ -4198,7 +4441,8 @@
           "Korean (Hangul)",
           "Korean Romanization",
           "Chinese (Hanzi)",
-          "Pinyin"
+          "Pinyin",
+          "Hindi (Latin)"
         ],
         "rows": [
           [
@@ -4209,7 +4453,8 @@
             "얼굴동맥",
             "eolguldongmaek",
             "面动脉",
-            "miàn dòng mài"
+            "miàn dòng mài",
+            "aanan dhamani"
           ],
           [
             "Inferior alveolar artery",
@@ -4219,7 +4464,8 @@
             "아래이틀동맥",
             "araeiteuldongmaek",
             "下牙槽动脉",
-            "xià yá cáo dòng mài"
+            "xià yá cáo dòng mài",
+            "nimna dantakosh dhamani"
           ],
           [
             "External carotid artery",
@@ -4229,7 +4475,8 @@
             "바깥목동맥",
             "bakkanmokdongmaek",
             "颈外动脉",
-            "jǐng wài dòng mài"
+            "jǐng wài dòng mài",
+            "bahya karotid dhamani"
           ],
           [
             "Internal carotid artery",
@@ -4239,7 +4486,8 @@
             "속목동맥",
             "songmokdongmaek",
             "颈内动脉",
-            "jǐng nèi dòng mài"
+            "jǐng nèi dòng mài",
+            "antah karotid dhamani"
           ],
           [
             "Lingual artery",
@@ -4249,7 +4497,8 @@
             "혀동맥",
             "hyeodongmaek",
             "舌动脉",
-            "shé dòng mài"
+            "shé dòng mài",
+            "jihva dhamani"
           ]
         ],
         "id": "tongue68-5",
@@ -4296,7 +4545,8 @@
               "head"
             ]
           }
-        ]
+        ],
+        "hiStatus": "draft_mixed_loanwords"
       },
       {
         "title": "Tĩnh mạch – Veins",
@@ -4308,7 +4558,8 @@
           "Korean (Hangul)",
           "Korean Romanization",
           "Chinese (Hanzi)",
-          "Pinyin"
+          "Pinyin",
+          "Hindi (Latin)"
         ],
         "rows": [
           [
@@ -4319,7 +4570,8 @@
             "얼굴정맥",
             "eolguljeongmaek",
             "面静脉",
-            "miàn jìng mài"
+            "miàn jìng mài",
+            "aanan shira"
           ],
           [
             "Inferior alveolar vein",
@@ -4329,7 +4581,8 @@
             "아래이틀정맥",
             "araeiteuljeongmaek",
             "下牙槽静脉",
-            "xià yá cáo jìng mài"
+            "xià yá cáo jìng mài",
+            "nimna dantakosh shira"
           ],
           [
             "Retromandibular vein",
@@ -4339,7 +4592,8 @@
             "아래턱뒤정맥",
             "araeteokdwijeongmaek",
             "下颌后静脉",
-            "xià hé hòu jìng mài"
+            "xià hé hòu jìng mài",
+            "retromandibular shira"
           ],
           [
             "Internal jugular vein",
@@ -4349,7 +4603,8 @@
             "속목정맥",
             "songmokjeongmaek",
             "颈内静脉",
-            "jǐng nèi jìng mài"
+            "jǐng nèi jìng mài",
+            "antah jagular shira"
           ],
           [
             "Vena comitans of hypoglossal nerve",
@@ -4359,7 +4614,8 @@
             "혀밑신경 동반정맥",
             "hyeomitsingyeong dongbanjeongmaek",
             "舌下神经伴行静脉",
-            "shé xià shén jīng bàn xíng jìng mài"
+            "shé xià shén jīng bàn xíng jìng mài",
+            "haypoglosal tantrika ki sahachari shira"
           ],
           [
             "Lingual vein",
@@ -4369,7 +4625,8 @@
             "혀정맥",
             "hyeojeongmaek",
             "舌静脉",
-            "shé jìng mài"
+            "shé jìng mài",
+            "jihva shira"
           ]
         ],
         "id": "tongue68-6",
@@ -4424,7 +4681,8 @@
               "head"
             ]
           }
-        ]
+        ],
+        "hiStatus": "draft_mixed_loanwords"
       },
       {
         "title": "Thần kinh và hạch – Nerves and ganglion",
@@ -4436,7 +4694,8 @@
           "Korean (Hangul)",
           "Korean Romanization",
           "Chinese (Hanzi)",
-          "Pinyin"
+          "Pinyin",
+          "Hindi (Latin)"
         ],
         "rows": [
           [
@@ -4447,7 +4706,8 @@
             "혀신경",
             "hyeosingyeong",
             "舌神经",
-            "shé shén jīng"
+            "shé shén jīng",
+            "jihva tantrika"
           ],
           [
             "Buccal nerve and branches",
@@ -4457,7 +4717,8 @@
             "볼신경과 그 가지",
             "bolsingyeonggwa geu gaji",
             "颊神经及其分支",
-            "jiá shén jīng jí qí fēn zhī"
+            "jiá shén jīng jí qí fēn zhī",
+            "bakkal tantrika aur shakhaen"
           ],
           [
             "Inferior alveolar nerve",
@@ -4467,7 +4728,8 @@
             "아래이틀신경",
             "araeiteulsingyeong",
             "下牙槽神经",
-            "xià yá cáo shén jīng"
+            "xià yá cáo shén jīng",
+            "nimna dantakosh tantrika"
           ],
           [
             "Nerve to mylohyoid muscle",
@@ -4477,7 +4739,8 @@
             "턱목뿔근신경",
             "teongmokppulgeunsingyeong",
             "下颌舌骨肌神经",
-            "xià hé shé gǔ jī shén jīng"
+            "xià hé shé gǔ jī shén jīng",
+            "mayolohayoid peshi ki tantrika"
           ],
           [
             "Facial nerve (CN VII)",
@@ -4487,7 +4750,8 @@
             "얼굴신경",
             "eolgulsingyeong",
             "面神经",
-            "miàn shén jīng"
+            "miàn shén jīng",
+            "aanan tantrika"
           ],
           [
             "Glossopharyngeal nerve (CN IX)",
@@ -4497,7 +4761,8 @@
             "혀인두신경",
             "hyeoindusingyeong",
             "舌咽神经",
-            "shé yān shén jīng"
+            "shé yān shén jīng",
+            "jihva-grasani tantrika"
           ],
           [
             "Vagus nerve (CN X)",
@@ -4507,7 +4772,8 @@
             "미주신경",
             "mijusingyeong",
             "迷走神经",
-            "mí zǒu shén jīng"
+            "mí zǒu shén jīng",
+            "vegas tantrika"
           ],
           [
             "Hypoglossal nerve (CN XII)",
@@ -4517,7 +4783,8 @@
             "혀밑신경",
             "hyeomitsingyeong",
             "舌下神经",
-            "shé xià shén jīng"
+            "shé xià shén jīng",
+            "haypoglosal tantrika"
           ],
           [
             "Superior cervical ganglion",
@@ -4527,7 +4794,8 @@
             "위목신경절",
             "wimoksingyeongjeol",
             "颈上神经节",
-            "jǐng shàng shén jīng jié"
+            "jǐng shàng shén jīng jié",
+            "urdhva griva tantrika granthi"
           ]
         ],
         "id": "tongue68-7",
@@ -4606,7 +4874,8 @@
               "head"
             ]
           }
-        ]
+        ],
+        "hiStatus": "draft_mixed_loanwords"
       },
       {
         "title": "Mạc, khoang và cung khẩu cái – Fascia, spaces and arches",
@@ -4618,7 +4887,8 @@
           "Korean (Hangul)",
           "Korean Romanization",
           "Chinese (Hanzi)",
-          "Pinyin"
+          "Pinyin",
+          "Hindi (Latin)"
         ],
         "rows": [
           [
@@ -4629,7 +4899,8 @@
             "볼인두근막",
             "borindugeunmak",
             "颊咽筋膜",
-            "jiá yān jīn mó"
+            "jiá yān jīn mó",
+            "bakkofairinjiyal fashiya"
           ],
           [
             "Pterygomandibular raphe",
@@ -4639,7 +4910,8 @@
             "날개아래턱솔기",
             "nalgaearaeteoksolgi",
             "翼下颌缝",
-            "yì xià hé féng"
+            "yì xià hé féng",
+            "pterigomandibular raphe"
           ],
           [
             "Prevertebral fascia",
@@ -4649,7 +4921,8 @@
             "척주앞근막",
             "cheokjuapgeunmak",
             "椎前筋膜",
-            "zhuī qián jīn mó"
+            "zhuī qián jīn mó",
+            "poorvakasherukiya fashiya"
           ],
           [
             "Retropharyngeal space",
@@ -4659,7 +4932,8 @@
             "인두뒤공간",
             "indudwigonggan",
             "咽后间隙",
-            "yān hòu jiān xì"
+            "yān hòu jiān xì",
+            "grasani ke pichhe ka avakash"
           ],
           [
             "Carotid sheath",
@@ -4669,7 +4943,8 @@
             "목동맥집",
             "mokdongmaekjip",
             "颈动脉鞘",
-            "jǐng dòng mài qiào"
+            "jǐng dòng mài qiào",
+            "karotid avaran"
           ],
           [
             "Palatoglossal arch",
@@ -4679,7 +4954,8 @@
             "입천장혀활",
             "ipcheonjanghyeohwal",
             "腭舌弓",
-            "è shé gōng"
+            "è shé gōng",
+            "taloo-jihva chaap"
           ],
           [
             "Palatopharyngeal arch",
@@ -4689,7 +4965,8 @@
             "입천장인두활",
             "ipcheonjanginduhwal",
             "腭咽弓",
-            "è yān gōng"
+            "è yān gōng",
+            "taloo-grasani chaap"
           ]
         ],
         "id": "tongue68-8",
@@ -4753,7 +5030,8 @@
               "head"
             ]
           }
-        ]
+        ],
+        "hiStatus": "draft_mixed_loanwords"
       },
       {
         "title": "Xương và mốc giải phẫu – Bones and landmarks",
@@ -4765,7 +5043,8 @@
           "Korean (Hangul)",
           "Korean Romanization",
           "Chinese (Hanzi)",
-          "Pinyin"
+          "Pinyin",
+          "Hindi (Latin)"
         ],
         "rows": [
           [
@@ -4776,7 +5055,8 @@
             "아래턱뼈가지",
             "araeteokppyeogaji",
             "下颌支",
-            "xià hé zhī"
+            "xià hé zhī",
+            "adhomandibula ki shakha"
           ],
           [
             "Lingula of mandible",
@@ -4786,7 +5066,8 @@
             "아래턱뼈혀",
             "araeteokppyeohyeo",
             "下颌小舌",
-            "xià hé xiǎo shé"
+            "xià hé xiǎo shé",
+            "mandibula ki lingula"
           ],
           [
             "Mandibular canal",
@@ -4796,7 +5077,8 @@
             "아래턱뼈관",
             "araeteokppyeogwan",
             "下颌管",
-            "xià hé guǎn"
+            "xià hé guǎn",
+            "mandibular nahar"
           ],
           [
             "Axis (C2)",
@@ -4806,7 +5088,8 @@
             "중쇠뼈",
             "jungsoeppyeo",
             "枢椎",
-            "shū zhuī"
+            "shū zhuī",
+            "eksis kasheruka (C2)"
           ],
           [
             "Hyoid bone",
@@ -4816,7 +5099,8 @@
             "목뿔뼈",
             "mokppulppyeo",
             "舌骨",
-            "shé gǔ"
+            "shé gǔ",
+            "hayoid asthi"
           ],
           [
             "First molar tooth",
@@ -4826,7 +5110,8 @@
             "첫째큰어금니",
             "cheotjjaekeuneogeumni",
             "第一磨牙",
-            "dì yī mó yá"
+            "dì yī mó yá",
+            "pahli daadh"
           ]
         ],
         "id": "tongue68-9",
@@ -4881,7 +5166,8 @@
               "head"
             ]
           }
-        ]
+        ],
+        "hiStatus": "draft_mixed_loanwords"
       },
       {
         "title": "Mặt cắt và vùng – Sections and regions",
@@ -4893,7 +5179,8 @@
           "Korean (Hangul)",
           "Korean Romanization",
           "Chinese (Hanzi)",
-          "Pinyin"
+          "Pinyin",
+          "Hindi (Latin)"
         ],
         "rows": [
           [
@@ -4904,7 +5191,8 @@
             "혀",
             "hyeo",
             "舌",
-            "shé"
+            "shé",
+            "jihva"
           ],
           [
             "Horizontal section",
@@ -4914,7 +5202,8 @@
             "수평단면",
             "supyeongdanmyeon",
             "水平切面",
-            "shuǐ píng qiē miàn"
+            "shuǐ píng qiē miàn",
+            "kshaitij kaat"
           ],
           [
             "Coronal section",
@@ -4924,7 +5213,8 @@
             "관상단면",
             "gwansangdanmyeon",
             "冠状切面",
-            "guān zhuàng qiē miàn"
+            "guān zhuàng qiē miàn",
+            "koronal kaat"
           ],
           [
             "Superior view",
@@ -4934,7 +5224,8 @@
             "위에서 본 모습",
             "wieseo bon moseup",
             "上面观",
-            "shàng miàn guān"
+            "shàng miàn guān",
+            "upar se drishya"
           ],
           [
             "Anterior view",
@@ -4944,7 +5235,8 @@
             "앞에서 본 모습",
             "apeseo bon moseup",
             "前面观",
-            "qián miàn guān"
+            "qián miàn guān",
+            "samne se drishya"
           ]
         ],
         "id": "tongue68-10",
@@ -4976,7 +5268,8 @@
             "systems": [],
             "regions": []
           }
-        ]
+        ],
+        "hiStatus": "draft_mixed_loanwords"
       }
     ],
     "notes": [
@@ -5007,7 +5300,8 @@
           "Korean (Hangul)",
           "Korean Romanization",
           "Chinese (Hanzi)",
-          "Pinyin"
+          "Pinyin",
+          "Hindi (Latin)"
         ],
         "rows": [
           [
@@ -5018,7 +5312,8 @@
             "근육",
             "geunyuk",
             "肌",
-            "jī"
+            "jī",
+            "peshi"
           ],
           [
             "Artery",
@@ -5028,7 +5323,8 @@
             "동맥",
             "dongmaek",
             "动脉",
-            "dòng mài"
+            "dòng mài",
+            "dhamani"
           ],
           [
             "Vein",
@@ -5038,7 +5334,8 @@
             "정맥",
             "jeongmaek",
             "静脉",
-            "jìng mài"
+            "jìng mài",
+            "shira"
           ],
           [
             "Nerve",
@@ -5048,7 +5345,8 @@
             "신경",
             "singyeong",
             "神经",
-            "shén jīng"
+            "shén jīng",
+            "tantrika"
           ],
           [
             "Bone",
@@ -5058,7 +5356,8 @@
             "뼈",
             "ppyeo",
             "骨",
-            "gǔ"
+            "gǔ",
+            "asthi"
           ],
           [
             "Joint",
@@ -5068,7 +5367,8 @@
             "관절",
             "gwanjeol",
             "关节",
-            "guān jié"
+            "guān jié",
+            "sandhi"
           ],
           [
             "Ligament",
@@ -5078,7 +5378,8 @@
             "인대",
             "indae",
             "韧带",
-            "rèn dài"
+            "rèn dài",
+            "snayubandh"
           ],
           [
             "Tendon",
@@ -5088,7 +5389,8 @@
             "힘줄",
             "himjul",
             "肌腱",
-            "jī jiàn"
+            "jī jiàn",
+            "kandara"
           ],
           [
             "Aponeurosis",
@@ -5098,7 +5400,8 @@
             "널힘줄",
             "neolhimjul",
             "腱膜",
-            "jiàn mó"
+            "jiàn mó",
+            "prasarit kandara pat"
           ],
           [
             "Fascia",
@@ -5108,7 +5411,8 @@
             "근막",
             "geunmak",
             "筋膜",
-            "jīn mó"
+            "jīn mó",
+            "fashiya"
           ],
           [
             "Skin",
@@ -5118,7 +5422,8 @@
             "피부",
             "pibu",
             "皮肤",
-            "pí fū"
+            "pí fū",
+            "tvacha"
           ],
           [
             "Cutaneous nerve",
@@ -5128,7 +5433,8 @@
             "피부신경",
             "pibusingyeong",
             "皮神经",
-            "pí shén jīng"
+            "pí shén jīng",
+            "tvachiya tantrika"
           ],
           [
             "Flexor muscle",
@@ -5138,7 +5444,8 @@
             "굽힘근",
             "gupimgeun",
             "屈肌",
-            "qū jī"
+            "qū jī",
+            "aakunchak peshi"
           ],
           [
             "Extensor muscle",
@@ -5148,7 +5455,8 @@
             "폄근",
             "pyeomgeun",
             "伸肌",
-            "shēn jī"
+            "shēn jī",
+            "prasarak peshi"
           ],
           [
             "Plexus",
@@ -5158,7 +5466,8 @@
             "신경얼기",
             "singyeongeolgi",
             "神经丛",
-            "shén jīng cóng"
+            "shén jīng cóng",
+            "tantrika jaal"
           ],
           [
             "Carpus",
@@ -5168,7 +5477,8 @@
             "손목",
             "sonmok",
             "腕",
-            "wàn"
+            "wàn",
+            "kalai"
           ],
           [
             "Branch",
@@ -5178,7 +5488,8 @@
             "가지",
             "gaji",
             "支",
-            "zhī"
+            "zhī",
+            "shakha"
           ],
           [
             "Root",
@@ -5188,7 +5499,8 @@
             "뿌리",
             "ppuri",
             "根",
-            "gēn"
+            "gēn",
+            "mool"
           ],
           [
             "Trunk",
@@ -5198,7 +5510,8 @@
             "줄기",
             "julgi",
             "干",
-            "gàn"
+            "gàn",
+            "tantrika kand"
           ],
           [
             "Cord",
@@ -5208,7 +5521,8 @@
             "다발",
             "dabal",
             "束",
-            "shù"
+            "shù",
+            "tantrika rajju"
           ]
         ],
         "id": "vocab-0",
@@ -5330,7 +5644,8 @@
             "systems": [],
             "regions": []
           }
-        ]
+        ],
+        "hiStatus": "draft_mixed_loanwords"
       },
       {
         "title": "Vùng cơ thể",
@@ -5342,7 +5657,8 @@
           "Korean (Hangul)",
           "Korean Romanization",
           "Chinese (Hanzi)",
-          "Pinyin"
+          "Pinyin",
+          "Hindi (Latin)"
         ],
         "rows": [
           [
@@ -5353,7 +5669,8 @@
             "어깨",
             "eokkae",
             "肩",
-            "jiān"
+            "jiān",
+            "kandha"
           ],
           [
             "Axilla",
@@ -5363,7 +5680,8 @@
             "겨드랑",
             "gyeodeurang",
             "腋窝",
-            "yè wō"
+            "yè wō",
+            "bagal"
           ],
           [
             "Scapula",
@@ -5373,7 +5691,8 @@
             "어깨뼈",
             "eokkaeppyeo",
             "肩胛骨",
-            "jiān jiǎ gǔ"
+            "jiān jiǎ gǔ",
+            "skapula"
           ],
           [
             "Clavicle",
@@ -5383,7 +5702,8 @@
             "빗장뼈",
             "bitjangppyeo",
             "锁骨",
-            "suǒ gǔ"
+            "suǒ gǔ",
+            "hansali"
           ],
           [
             "Thorax",
@@ -5393,7 +5713,8 @@
             "가슴우리",
             "gaseumuri",
             "胸廓",
-            "xiōng kuò"
+            "xiōng kuò",
+            "vaksh"
           ],
           [
             "Arm",
@@ -5403,7 +5724,8 @@
             "위팔",
             "wipal",
             "臂",
-            "bì"
+            "bì",
+            "bahu"
           ],
           [
             "Forearm",
@@ -5413,7 +5735,8 @@
             "아래팔",
             "araepal",
             "前臂",
-            "qián bì"
+            "qián bì",
+            "agrabahu"
           ],
           [
             "Gluteal region",
@@ -5423,7 +5746,8 @@
             "볼기부위",
             "bolgibuwi",
             "臀部",
-            "tún bù"
+            "tún bù",
+            "nitamb kshetra"
           ],
           [
             "Hip joint",
@@ -5433,7 +5757,8 @@
             "엉덩관절",
             "eongdeonggwanjeol",
             "髋关节",
-            "kuān guān jié"
+            "kuān guān jié",
+            "koolha sandhi"
           ],
           [
             "Thigh",
@@ -5443,7 +5768,8 @@
             "넙다리",
             "neopdari",
             "大腿",
-            "dà tuǐ"
+            "dà tuǐ",
+            "jangh"
           ],
           [
             "Leg",
@@ -5453,7 +5779,8 @@
             "종아리",
             "jongari",
             "小腿",
-            "xiǎo tuǐ"
+            "xiǎo tuǐ",
+            "nichli taang"
           ],
           [
             "Popliteal fossa",
@@ -5463,7 +5790,8 @@
             "오금",
             "ogeum",
             "腘窝",
-            "guó wō"
+            "guó wō",
+            "ghutne ke pichhe ka gart"
           ]
         ],
         "id": "vocab-1",
@@ -5548,7 +5876,8 @@
               "lower"
             ]
           }
-        ]
+        ],
+        "hiStatus": "draft_mixed_loanwords"
       },
       {
         "title": "Vị trí và hình thái",
@@ -5560,7 +5889,8 @@
           "Korean (Hangul)",
           "Korean Romanization",
           "Chinese (Hanzi)",
-          "Pinyin"
+          "Pinyin",
+          "Hindi (Latin)"
         ],
         "rows": [
           [
@@ -5571,7 +5901,8 @@
             "노쪽",
             "nojjok",
             "桡侧",
-            "ráo cè"
+            "ráo cè",
+            "rediyal"
           ],
           [
             "Ulnar",
@@ -5581,7 +5912,8 @@
             "자쪽",
             "jajjok",
             "尺侧",
-            "chǐ cè"
+            "chǐ cè",
+            "ulnar"
           ],
           [
             "Medial",
@@ -5591,7 +5923,8 @@
             "안쪽",
             "anjjok",
             "内侧",
-            "nèi cè"
+            "nèi cè",
+            "abhimadhya"
           ],
           [
             "Lateral",
@@ -5601,7 +5934,8 @@
             "가쪽",
             "gajjok",
             "外侧",
-            "wài cè"
+            "wài cè",
+            "parshviya"
           ],
           [
             "Superior (prefix)",
@@ -5611,7 +5945,8 @@
             "위",
             "wi",
             "上",
-            "shàng"
+            "shàng",
+            "urdhva"
           ],
           [
             "Inferior (prefix)",
@@ -5621,7 +5956,8 @@
             "아래",
             "arae",
             "下",
-            "xià"
+            "xià",
+            "nimna"
           ],
           [
             "Anterior (prefix)",
@@ -5631,7 +5967,8 @@
             "앞",
             "ap",
             "前",
-            "qián"
+            "qián",
+            "agra"
           ],
           [
             "Posterior (prefix)",
@@ -5641,7 +5978,8 @@
             "뒤",
             "dwi",
             "后",
-            "hòu"
+            "hòu",
+            "pashch"
           ],
           [
             "Deep (prefix)",
@@ -5651,7 +5989,8 @@
             "깊은",
             "gipeun",
             "深",
-            "shēn"
+            "shēn",
+            "gahara"
           ],
           [
             "Collateral",
@@ -5661,7 +6000,8 @@
             "곁",
             "gyeot",
             "侧副",
-            "cè fù"
+            "cè fù",
+            "samparshvik"
           ],
           [
             "Circumflex",
@@ -5671,7 +6011,8 @@
             "휘돌이",
             "hwidori",
             "旋",
-            "xuán"
+            "xuán",
+            "parivestak"
           ],
           [
             "Large",
@@ -5681,7 +6022,8 @@
             "큰",
             "keun",
             "大",
-            "dà"
+            "dà",
+            "bada"
           ],
           [
             "Middle",
@@ -5691,7 +6033,8 @@
             "중간",
             "junggan",
             "中",
-            "zhōng"
+            "zhōng",
+            "madhya"
           ],
           [
             "Small",
@@ -5701,7 +6044,8 @@
             "작은",
             "jageun",
             "小",
-            "xiǎo"
+            "xiǎo",
+            "chhota"
           ],
           [
             "Half",
@@ -5711,7 +6055,8 @@
             "반",
             "ban",
             "半",
-            "bàn"
+            "bàn",
+            "ardh"
           ],
           [
             "Membrane",
@@ -5721,7 +6066,8 @@
             "막",
             "mak",
             "膜",
-            "mó"
+            "mó",
+            "jhilli"
           ],
           [
             "-like",
@@ -5731,7 +6077,8 @@
             "모양",
             "moyang",
             "样",
-            "yàng"
+            "yàng",
+            "sadrish"
           ],
           [
             "Two heads",
@@ -5741,7 +6088,8 @@
             "두갈래",
             "dugallae",
             "二头",
-            "èr tóu"
+            "èr tóu",
+            "dvishirsh"
           ],
           [
             "Twin",
@@ -5751,7 +6099,8 @@
             "쌍둥이",
             "ssangdungi",
             "孖",
-            "zī"
+            "zī",
+            "yugal"
           ],
           [
             "Quadrate",
@@ -5761,7 +6110,8 @@
             "네모",
             "nemo",
             "方形",
-            "fāng xíng"
+            "fāng xíng",
+            "chaturbhuj"
           ],
           [
             "Adduction",
@@ -5771,7 +6121,8 @@
             "모음",
             "moeum",
             "内收",
-            "nèi shōu"
+            "nèi shōu",
+            "abhivartan"
           ],
           [
             "Tubercle / tuberosity",
@@ -5781,7 +6132,8 @@
             "결절",
             "gyeoljeol",
             "结节",
-            "jié jié"
+            "jié jié",
+            "asthi ubhar"
           ]
         ],
         "id": "vocab-2",
@@ -5880,7 +6232,8 @@
             ],
             "regions": []
           }
-        ]
+        ],
+        "hiStatus": "draft_mixed_loanwords"
       },
       {
         "title": "Phẫu tích và mô tả",
@@ -5892,7 +6245,8 @@
           "Korean (Hangul)",
           "Korean Romanization",
           "Chinese (Hanzi)",
-          "Pinyin"
+          "Pinyin",
+          "Hindi (Latin)"
         ],
         "rows": [
           [
@@ -5903,7 +6257,8 @@
             "해부학",
             "haebuhak",
             "解剖学",
-            "jiě pōu xué"
+            "jiě pōu xué",
+            "sharir rachana vigyan"
           ],
           [
             "Dissection",
@@ -5913,7 +6268,8 @@
             "해부",
             "haebu",
             "解剖",
-            "jiě pōu"
+            "jiě pōu",
+            "vichchhedan"
           ],
           [
             "Superficial layer",
@@ -5923,7 +6279,8 @@
             "얕은층",
             "yateuncheung",
             "浅层",
-            "qiǎn céng"
+            "qiǎn céng",
+            "satahi parat"
           ],
           [
             "Deep layer",
@@ -5933,7 +6290,8 @@
             "깊은층",
             "gipeuncheung",
             "深层",
-            "shēn céng"
+            "shēn céng",
+            "gahari parat"
           ],
           [
             "Superficial dissection",
@@ -5943,7 +6301,8 @@
             "얕은층 해부",
             "yateuncheung haebu",
             "浅层解剖",
-            "qiǎn céng jiě pōu"
+            "qiǎn céng jiě pōu",
+            "satahi vichchhedan"
           ],
           [
             "Deep dissection",
@@ -5953,7 +6312,8 @@
             "깊은층 해부",
             "gipeuncheung haebu",
             "深层解剖",
-            "shēn céng jiě pōu"
+            "shēn céng jiě pōu",
+            "gahara vichchhedan"
           ],
           [
             "Posterior view",
@@ -5963,7 +6323,8 @@
             "뒤에서 본 모습",
             "dwieseo bon moseup",
             "后面观",
-            "hòu miàn guān"
+            "hòu miàn guān",
+            "pichhe se drishya"
           ],
           [
             "Anterior view",
@@ -5973,7 +6334,8 @@
             "앞에서 본 모습",
             "apeseo bon moseup",
             "前面观",
-            "qián miàn guān"
+            "qián miàn guān",
+            "samne se drishya"
           ],
           [
             "Cut",
@@ -5983,7 +6345,8 @@
             "절단",
             "jeoldan",
             "切断",
-            "qiē duàn"
+            "qiē duàn",
+            "kata hua"
           ],
           [
             "Reflected",
@@ -5993,7 +6356,8 @@
             "젖힘",
             "jeotim",
             "翻转",
-            "fān zhuǎn"
+            "fān zhuǎn",
+            "palataya hua"
           ],
           [
             "Cut and reflected",
@@ -6003,7 +6367,8 @@
             "절단하고 젖힘",
             "jeoldanhago jeotim",
             "切断及翻转",
-            "qiē duàn jí fān zhuǎn"
+            "qiē duàn jí fān zhuǎn",
+            "kaatkar palataya hua"
           ],
           [
             "Anatomical variation",
@@ -6013,7 +6378,8 @@
             "해부학적 변이",
             "haebuhakjeok byeoni",
             "解剖变异",
-            "jiě pōu biàn yì"
+            "jiě pōu biàn yì",
+            "sharir rachana ki bhinnata"
           ],
           [
             "Anastomosis",
@@ -6023,7 +6389,8 @@
             "문합",
             "munhap",
             "吻合",
-            "wěn hé"
+            "wěn hé",
+            "raktvahini sambandh (anastomosis)"
           ],
           [
             "Origin (muscle)",
@@ -6033,7 +6400,8 @@
             "이는곳",
             "ineungot",
             "起点",
-            "qǐ diǎn"
+            "qǐ diǎn",
+            "peshi ka udgam"
           ],
           [
             "Insertion (muscle)",
@@ -6043,7 +6411,8 @@
             "닿는곳",
             "danneungot",
             "止点",
-            "zhǐ diǎn"
+            "zhǐ diǎn",
+            "peshi ka lagav"
           ],
           [
             "Innervation",
@@ -6053,7 +6422,8 @@
             "신경지배",
             "singyeongjibae",
             "神经支配",
-            "shén jīng zhī pèi"
+            "shén jīng zhī pèi",
+            "tantrika aapurti"
           ],
           [
             "Blood supply",
@@ -6063,7 +6433,8 @@
             "혈액공급",
             "hyeoraekgonggeup",
             "血液供应",
-            "xuè yè gōng yìng"
+            "xuè yè gōng yìng",
+            "rakt aapurti"
           ],
           [
             "Branching",
@@ -6073,7 +6444,8 @@
             "분지",
             "bunji",
             "分支",
-            "fēn zhī"
+            "fēn zhī",
+            "shakhan"
           ],
           [
             "Communication",
@@ -6083,7 +6455,8 @@
             "교통",
             "gyotong",
             "交通",
-            "jiāo tōng"
+            "jiāo tōng",
+            "sampark"
           ],
           [
             "Accompany",
@@ -6093,7 +6466,8 @@
             "동반",
             "dongban",
             "伴行",
-            "bàn xíng"
+            "bàn xíng",
+            "saath chalna"
           ]
         ],
         "id": "vocab-3",
@@ -6190,7 +6564,8 @@
             "systems": [],
             "regions": []
           }
-        ]
+        ],
+        "hiStatus": "draft_mixed_loanwords"
       }
     ],
     "notes": [],
@@ -6230,7 +6605,8 @@
           "Korean Romanization",
           "Chinese (Hanzi)",
           "Pinyin",
-          "Hán Việt"
+          "Hán Việt",
+          "Hindi (Latin)"
         ],
         "rows": [
           [
@@ -6242,7 +6618,8 @@
             "singyeong",
             "神经",
             "shén jīng",
-            "Thần kinh"
+            "Thần kinh",
+            "tantrika"
           ],
           [
             "Nervous system",
@@ -6253,7 +6630,8 @@
             "singyeonggyetong",
             "神经系统",
             "shén jīng xì tǒng",
-            "Thần kinh hệ"
+            "Thần kinh hệ",
+            "tantrika tantra"
           ],
           [
             "Mind / spirit",
@@ -6264,7 +6642,8 @@
             "jeongsin",
             "精神",
             "jīng shén",
-            "Tinh thần"
+            "Tinh thần",
+            "man / aatma"
           ],
           [
             "Ganglion",
@@ -6275,7 +6654,8 @@
             "singyeongjeol",
             "神经节",
             "shén jīng jié",
-            "Thần kinh tiết"
+            "Thần kinh tiết",
+            "tantrika granthi"
           ],
           [
             "Nerve plexus",
@@ -6286,7 +6666,8 @@
             "singyeongeolgi",
             "神经丛",
             "shén jīng cóng",
-            "Thần kinh tùng"
+            "Thần kinh tùng",
+            "tantrika jaal"
           ],
           [
             "Pathway",
@@ -6297,7 +6678,8 @@
             "gyeongno",
             "通路",
             "tōng lù",
-            "Kinh lộ"
+            "Kinh lộ",
+            "path"
           ],
           [
             "Meridian",
@@ -6308,7 +6690,8 @@
             "gyeongmaek",
             "经脉",
             "jīng mài",
-            "Kinh mạch"
+            "Kinh mạch",
+            "meridiyan"
           ],
           [
             "Course / progress",
@@ -6319,7 +6702,8 @@
             "gyeonggwa",
             "经过",
             "jīng guò",
-            "Kinh quá"
+            "Kinh quá",
+            "pragati / gati"
           ],
           [
             "Experience",
@@ -6330,7 +6714,8 @@
             "gyeongheom",
             "经验",
             "jīng yàn",
-            "Kinh nghiệm"
+            "Kinh nghiệm",
+            "anubhav"
           ],
           [
             "Longitude",
@@ -6341,7 +6726,8 @@
             "gyeongdo",
             "经度",
             "jīng dù",
-            "Kinh độ"
+            "Kinh độ",
+            "deshantar"
           ]
         ],
         "id": "kanji-0",
@@ -6396,7 +6782,8 @@
             "systems": [],
             "regions": []
           }
-        ]
+        ],
+        "hiStatus": "draft_mixed_loanwords"
       },
       {
         "title": "Thuật ngữ thần kinh thường gặp",
@@ -6408,7 +6795,8 @@
           "Korean (Hangul)",
           "Korean Romanization",
           "Chinese (Hanzi)",
-          "Pinyin"
+          "Pinyin",
+          "Hindi (Latin)"
         ],
         "rows": [
           [
@@ -6419,7 +6807,8 @@
             "신경뿌리",
             "singyeongppuri",
             "神经根",
-            "shén jīng gēn"
+            "shén jīng gēn",
+            "tantrika mool"
           ],
           [
             "Nerve fiber",
@@ -6429,7 +6818,8 @@
             "신경섬유",
             "singyeongseomyu",
             "神经纤维",
-            "shén jīng xiān wéi"
+            "shén jīng xiān wéi",
+            "tantrika tantu"
           ],
           [
             "Innervation",
@@ -6439,7 +6829,8 @@
             "신경지배",
             "singyeongjibae",
             "神经支配",
-            "shén jīng zhī pèi"
+            "shén jīng zhī pèi",
+            "tantrika aapurti"
           ],
           [
             "Neurosurgery",
@@ -6449,7 +6840,8 @@
             "신경외과",
             "singyeongoegwa",
             "神经外科",
-            "shén jīng wài kē"
+            "shén jīng wài kē",
+            "tantrika shalya chikitsa"
           ],
           [
             "Neurology",
@@ -6459,7 +6851,8 @@
             "신경과",
             "singyeonggwa",
             "神经内科",
-            "shén jīng nèi kē"
+            "shén jīng nèi kē",
+            "tantrika vigyan"
           ]
         ],
         "id": "kanji-1",
@@ -6492,7 +6885,8 @@
             "systems": [],
             "regions": []
           }
-        ]
+        ],
+        "hiStatus": "draft_mixed_loanwords"
       },
       {
         "title": "So sánh từ nguyên Đông – Tây",
@@ -6548,7 +6942,8 @@
         "上腕深動脈は橈骨神経と伴行する。",
         "じょうわんしんどうみゃくはとうこつしんけいとはんこうする。",
         "Jōwan shin dōmyaku wa tōkotsu shinkei to hankō suru.",
-        "Động mạch cánh tay sâu đi tùy hành với thần kinh quay."
+        "Động mạch cánh tay sâu đi tùy hành với thần kinh quay.",
+        "Gahari bahu dhamani rediyal tantrika ke saath chalti hai."
       ],
       [
         "Cánh tay sau",
@@ -6556,7 +6951,8 @@
         "上腕深動脈は橈側側副動脈と中側副動脈に分岐する。",
         "じょうわんしんどうみゃくはとうそくそくふくどうみゃくとちゅうそくふくどうみゃくにぶんきする。",
         "Jōwan shin dōmyaku wa tōsoku sokufuku dōmyaku to chū sokufuku dōmyaku ni bunki suru.",
-        "Động mạch cánh tay sâu chia thành động mạch bên quay và động mạch bên giữa."
+        "Động mạch cánh tay sâu chia thành động mạch bên quay và động mạch bên giữa.",
+        "Gahari bahu dhamani rediyal aur madhya samparshvik dhamaniyon mein bantti hai."
       ],
       [
         "Mông – đùi sau",
@@ -6564,7 +6960,8 @@
         "坐骨神経は梨状筋の下を通る。",
         "ざこつしんけいはりじょうきんのしたをとおる。",
         "Zakotsu shinkei wa rijōkin no shita o tōru.",
-        "Thần kinh ngồi đi phía dưới cơ hình lê (dạng điển hình)."
+        "Thần kinh ngồi đi phía dưới cơ hình lê (dạng điển hình).",
+        "Sayatik tantrika piriformis peshi ke neeche se guzarti hai."
       ],
       [
         "Mông – đùi sau",
@@ -6572,7 +6969,8 @@
         "坐骨神経は脛骨神経と総腓骨神経に分岐する。",
         "ざこつしんけいはけいこつしんけいとそうひこつしんけいにぶんきする。",
         "Zakotsu shinkei wa keikotsu shinkei to sōhikotsu shinkei ni bunki suru.",
-        "Thần kinh ngồi chia thành thần kinh chày và thần kinh mác chung."
+        "Thần kinh ngồi chia thành thần kinh chày và thần kinh mác chung.",
+        "Sayatik tantrika tibiyal aur samanya fibular tantrika mein bantti hai."
       ],
       [
         "Mông – đùi sau",
@@ -6580,7 +6978,8 @@
         "脛骨神経はヒラメ筋腱弓の下を通る。",
         "けいこつしんけいはひらめきんけんきゅうのしたをとおる。",
         "Keikotsu shinkei wa hiramekin kenkyū no shita o tōru.",
-        "Thần kinh chày đi dưới cung gân cơ dép."
+        "Thần kinh chày đi dưới cung gân cơ dép.",
+        "Tibiyal tantrika soliyas peshi ke kandara chaap ke neeche se guzarti hai."
       ],
       [
         "Đám rối cánh tay",
@@ -6588,7 +6987,8 @@
         "腕神経叢は第5頸神経から第1胸神経までの前枝によって形成される。",
         "わんしんけいそうはだいごけいしんけいからだいいちきょうしんけいまでのぜんしによってけいせいされる。",
         "Wanshinkeisō wa daigo kei shinkei kara daiichi kyō shinkei made no zenshi ni yotte keisei sareru.",
-        "Đám rối thần kinh cánh tay được hình thành từ các nhánh trước thần kinh gai sống C5–T1."
+        "Đám rối thần kinh cánh tay được hình thành từ các nhánh trước thần kinh gai sống C5–T1.",
+        "Brachiyal tantrika jaal C5 se T1 meru tantrikaon ki agra shakhaon se banta hai."
       ],
       [
         "Vai – nách",
@@ -6596,7 +6996,8 @@
         "筋皮神経は烏口腕筋を貫通する。",
         "きんぴしんけいはうこうわんきんをかんつうする。",
         "Kinpi shinkei wa ukōwankin o kantsū suru.",
-        "Thần kinh cơ bì xuyên qua cơ quạ cánh tay (dạng điển hình)."
+        "Thần kinh cơ bì xuyên qua cơ quạ cánh tay (dạng điển hình).",
+        "Peshi-tvachiya tantrika korakobrekiyalis peshi ko bhedti hai."
       ],
       [
         "Vai – nách",
@@ -6604,7 +7005,8 @@
         "胸背神経は広背筋を支配する。",
         "きょうはいしんけいはこうはいきんをしはいする。",
         "Kyōhai shinkei wa kōhaikin o shihai suru.",
-        "Thần kinh ngực lưng chi phối cơ lưng rộng."
+        "Thần kinh ngực lưng chi phối cơ lưng rộng.",
+        "Thorakodorsal tantrika latisimas dorsi peshi ko tantrika aapurti deti hai."
       ],
       [
         "Vai – nách",
@@ -6612,7 +7014,8 @@
         "腋窩神経は後上腕回旋動脈と伴行する。",
         "えきかしんけいはこうじょうわんかいせんどうみゃくとはんこうする。",
         "Ekika shinkei wa kōjōwan kaisen dōmyaku to hankō suru.",
-        "Thần kinh nách đi tùy hành với động mạch mũ cánh tay sau."
+        "Thần kinh nách đi tùy hành với động mạch mũ cánh tay sau.",
+        "Kakshiya tantrika pashch humeral parivestak dhamani ke saath chalti hai."
       ],
       [
         "Vai – nách",
@@ -6620,7 +7023,8 @@
         "長胸神経は前鋸筋を支配する。",
         "ちょうきょうしんけいはぜんきょきんをしはいする。",
         "Chōkyō shinkei wa zenkyokin o shihai suru.",
-        "Thần kinh ngực dài chi phối cơ răng trước."
+        "Thần kinh ngực dài chi phối cơ răng trước.",
+        "Lambi vakshiya tantrika agra seretas peshi ko tantrika aapurti deti hai."
       ]
     ],
     "notes": [],
@@ -6645,7 +7049,8 @@
           "Korean (Hangul)",
           "Korean Romanization",
           "Chinese (Hanzi)",
-          "Pinyin"
+          "Pinyin",
+          "Hindi (Latin)"
         ],
         "rows": [
           [
@@ -6656,7 +7061,8 @@
             "대동맥",
             "daedongmaek",
             "主动脉",
-            "zhǔ dòng mài"
+            "zhǔ dòng mài",
+            "mahadhamani"
           ],
           [
             "Ascending aorta",
@@ -6666,7 +7072,8 @@
             "오름대동맥",
             "oreum daedongmaek",
             "升主动脉",
-            "shēng zhǔ dòng mài"
+            "shēng zhǔ dòng mài",
+            "aarohi mahadhamani"
           ],
           [
             "Arch of aorta",
@@ -6676,7 +7083,8 @@
             "대동맥활",
             "daedongmaekhwal",
             "主动脉弓",
-            "zhǔ dòng mài gōng"
+            "zhǔ dòng mài gōng",
+            "mahadhamani ka chaap"
           ],
           [
             "Descending aorta",
@@ -6686,7 +7094,8 @@
             "내림대동맥",
             "naerim daedongmaek",
             "降主动脉",
-            "jiàng zhǔ dòng mài"
+            "jiàng zhǔ dòng mài",
+            "avarohi mahadhamani"
           ],
           [
             "Brachiocephalic trunk",
@@ -6696,7 +7105,8 @@
             "팔머리동맥",
             "palmeori dongmaek",
             "头臂干",
-            "tóu bì gàn"
+            "tóu bì gàn",
+            "brekiyosefalik kand"
           ],
           [
             "Common carotid artery",
@@ -6706,7 +7116,8 @@
             "온목동맥",
             "onmok dongmaek",
             "颈总动脉",
-            "jǐng zǒng dòng mài"
+            "jǐng zǒng dòng mài",
+            "samanya karotid dhamani"
           ],
           [
             "Vertebral artery",
@@ -6716,7 +7127,8 @@
             "척추동맥",
             "cheokchu dongmaek",
             "椎动脉",
-            "zhuī dòng mài"
+            "zhuī dòng mài",
+            "kasheruka dhamani"
           ],
           [
             "Thyrocervical trunk",
@@ -6726,7 +7138,8 @@
             "갑상목동맥줄기",
             "gapsangmok dongmaekjulgi",
             "甲状颈干",
-            "jiǎ zhuàng jǐng gàn"
+            "jiǎ zhuàng jǐng gàn",
+            "thayroservikal kand"
           ],
           [
             "Costocervical trunk",
@@ -6736,7 +7149,8 @@
             "갈비목동맥줄기",
             "galbimok dongmaekjulgi",
             "肋颈干",
-            "lèi jǐng gàn"
+            "lèi jǐng gàn",
+            "kostoservikal kand"
           ]
         ],
         "multilingual": true,
@@ -6817,7 +7231,8 @@
               "head"
             ]
           }
-        ]
+        ],
+        "hiStatus": "draft_mixed_loanwords"
       },
       {
         "id": "brain149-1",
@@ -6830,7 +7245,8 @@
           "Korean (Hangul)",
           "Korean Romanization",
           "Chinese (Hanzi)",
-          "Pinyin"
+          "Pinyin",
+          "Hindi (Latin)"
         ],
         "rows": [
           [
@@ -6841,7 +7257,8 @@
             "앞대뇌동맥",
             "apdaenoe dongmaek",
             "大脑前动脉",
-            "dà nǎo qián dòng mài"
+            "dà nǎo qián dòng mài",
+            "agra pramastishk dhamani"
           ],
           [
             "Middle cerebral artery",
@@ -6851,7 +7268,8 @@
             "중간대뇌동맥",
             "junggan daenoe dongmaek",
             "大脑中动脉",
-            "dà nǎo zhōng dòng mài"
+            "dà nǎo zhōng dòng mài",
+            "madhya pramastishk dhamani"
           ],
           [
             "Posterior cerebral artery",
@@ -6861,7 +7279,8 @@
             "뒤대뇌동맥",
             "dwi daenoe dongmaek",
             "大脑后动脉",
-            "dà nǎo hòu dòng mài"
+            "dà nǎo hòu dòng mài",
+            "pashch pramastishk dhamani"
           ],
           [
             "Anterior communicating artery",
@@ -6871,7 +7290,8 @@
             "앞교통동맥",
             "apgyotong dongmaek",
             "前交通动脉",
-            "qián jiāo tōng dòng mài"
+            "qián jiāo tōng dòng mài",
+            "agra samyojak dhamani"
           ],
           [
             "Posterior communicating artery",
@@ -6881,7 +7301,8 @@
             "뒤교통동맥",
             "dwi gyotong dongmaek",
             "后交通动脉",
-            "hòu jiāo tōng dòng mài"
+            "hòu jiāo tōng dòng mài",
+            "pashch samyojak dhamani"
           ]
         ],
         "multilingual": true,
@@ -6927,7 +7348,8 @@
               "head"
             ]
           }
-        ]
+        ],
+        "hiStatus": "draft_mixed_loanwords"
       },
       {
         "id": "brain149-2",
@@ -6940,7 +7362,8 @@
           "Korean (Hangul)",
           "Korean Romanization",
           "Chinese (Hanzi)",
-          "Pinyin"
+          "Pinyin",
+          "Hindi (Latin)"
         ],
         "rows": [
           [
@@ -6951,7 +7374,8 @@
             "뇌바닥동맥",
             "noebadak dongmaek",
             "基底动脉",
-            "jī dǐ dòng mài"
+            "jī dǐ dòng mài",
+            "aadhaar dhamani (besilar)"
           ],
           [
             "Superior cerebellar artery",
@@ -6961,7 +7385,8 @@
             "위소뇌동맥",
             "wisonoe dongmaek",
             "小脑上动脉",
-            "xiǎo nǎo shàng dòng mài"
+            "xiǎo nǎo shàng dòng mài",
+            "urdhva laghumastishk dhamani"
           ],
           [
             "Anterior inferior cerebellar artery",
@@ -6971,7 +7396,8 @@
             "앞아래소뇌동맥",
             "aparae sonoe dongmaek",
             "小脑前下动脉",
-            "xiǎo nǎo qián xià dòng mài"
+            "xiǎo nǎo qián xià dòng mài",
+            "agra nimna laghumastishk dhamani"
           ],
           [
             "Posterior inferior cerebellar artery",
@@ -6981,7 +7407,8 @@
             "뒤아래소뇌동맥",
             "dwiarae sonoe dongmaek",
             "小脑后下动脉",
-            "xiǎo nǎo hòu xià dòng mài"
+            "xiǎo nǎo hòu xià dòng mài",
+            "pashch nimna laghumastishk dhamani"
           ],
           [
             "Anterior spinal artery",
@@ -6991,7 +7418,8 @@
             "앞척수동맥",
             "apcheoksu dongmaek",
             "脊髓前动脉",
-            "jǐ suǐ qián dòng mài"
+            "jǐ suǐ qián dòng mài",
+            "agra merurajju dhamani"
           ],
           [
             "Segmental medullary arteries",
@@ -7001,7 +7429,8 @@
             "분절척수동맥",
             "bunjeol cheoksu dongmaek",
             "节段性脊髓动脉",
-            "jié duàn xìng jǐ suǐ dòng mài"
+            "jié duàn xìng jǐ suǐ dòng mài",
+            "khandiya merurajju dhamaniyan"
           ]
         ],
         "multilingual": true,
@@ -7056,7 +7485,8 @@
               "back"
             ]
           }
-        ]
+        ],
+        "hiStatus": "draft_mixed_loanwords"
       },
       {
         "id": "brain149-3",
@@ -7069,7 +7499,8 @@
           "Korean (Hangul)",
           "Korean Romanization",
           "Chinese (Hanzi)",
-          "Pinyin"
+          "Pinyin",
+          "Hindi (Latin)"
         ],
         "rows": [
           [
@@ -7080,7 +7511,8 @@
             "목고실동맥",
             "mokgosil dongmaek",
             "颈鼓动脉",
-            "jǐng gǔ dòng mài"
+            "jǐng gǔ dòng mài",
+            "karotikotimpanik dhamani"
           ],
           [
             "Ophthalmic artery",
@@ -7090,7 +7522,8 @@
             "눈동맥",
             "nun dongmaek",
             "眼动脉",
-            "yǎn dòng mài"
+            "yǎn dòng mài",
+            "netra dhamani"
           ],
           [
             "Supraorbital artery",
@@ -7100,7 +7533,8 @@
             "눈확위동맥",
             "nunhwagwi dongmaek",
             "眶上动脉",
-            "kuàng shàng dòng mài"
+            "kuàng shàng dòng mài",
+            "supraorbital dhamani"
           ],
           [
             "Supratrochlear artery",
@@ -7110,7 +7544,8 @@
             "도르래위동맥",
             "doraerae-wi dongmaek",
             "滑车上动脉",
-            "huá chē shàng dòng mài"
+            "huá chē shàng dòng mài",
+            "supratrokliyar dhamani"
           ],
           [
             "Lacrimal artery",
@@ -7120,7 +7555,8 @@
             "눈물샘동맥",
             "nunmulsaem dongmaek",
             "泪腺动脉",
-            "lèi xiàn dòng mài"
+            "lèi xiàn dòng mài",
+            "ashru granthi ki dhamani"
           ],
           [
             "External nasal artery",
@@ -7130,7 +7566,8 @@
             "바깥코동맥",
             "bakkan ko dongmaek",
             "鼻外动脉",
-            "bí wài dòng mài"
+            "bí wài dòng mài",
+            "bahya nasa dhamani"
           ]
         ],
         "multilingual": true,
@@ -7184,7 +7621,8 @@
               "head"
             ]
           }
-        ]
+        ],
+        "hiStatus": "draft_mixed_loanwords"
       },
       {
         "id": "brain149-4",
@@ -7197,7 +7635,8 @@
           "Korean (Hangul)",
           "Korean Romanization",
           "Chinese (Hanzi)",
-          "Pinyin"
+          "Pinyin",
+          "Hindi (Latin)"
         ],
         "rows": [
           [
@@ -7208,7 +7647,8 @@
             "위갑상동맥",
             "wigapsang dongmaek",
             "甲状腺上动脉",
-            "jiǎ zhuàng xiàn shàng dòng mài"
+            "jiǎ zhuàng xiàn shàng dòng mài",
+            "urdhva avatu dhamani"
           ],
           [
             "Maxillary artery",
@@ -7218,7 +7658,8 @@
             "위턱동맥",
             "witeok dongmaek",
             "上颌动脉",
-            "shàng hé dòng mài"
+            "shàng hé dòng mài",
+            "maiksilari dhamani"
           ],
           [
             "Anterior tympanic artery",
@@ -7228,7 +7669,8 @@
             "앞고실동맥",
             "apgosil dongmaek",
             "鼓室前动脉",
-            "gǔ shì qián dòng mài"
+            "gǔ shì qián dòng mài",
+            "agra karnaguha dhamani"
           ],
           [
             "Middle meningeal artery",
@@ -7238,7 +7680,8 @@
             "중간뇌막동맥",
             "junggan noemak dongmaek",
             "脑膜中动脉",
-            "nǎo mó zhōng dòng mài"
+            "nǎo mó zhōng dòng mài",
+            "madhya meninjiyal dhamani"
           ],
           [
             "Angular artery",
@@ -7248,7 +7691,8 @@
             "눈구석동맥",
             "nunguseok dongmaek",
             "内眦动脉",
-            "nèi zì dòng mài"
+            "nèi zì dòng mài",
+            "koniy dhamani"
           ],
           [
             "Superficial temporal artery",
@@ -7258,7 +7702,8 @@
             "얕은관자동맥",
             "yateun gwanja dongmaek",
             "颞浅动脉",
-            "niè qiǎn dòng mài"
+            "niè qiǎn dòng mài",
+            "satahi temporal dhamani"
           ],
           [
             "Posterior auricular artery",
@@ -7268,7 +7713,8 @@
             "뒤귓바퀴동맥",
             "dwitguitbakwi dongmaek",
             "耳后动脉",
-            "ěr hòu dòng mài"
+            "ěr hòu dòng mài",
+            "pashch karn dhamani"
           ],
           [
             "Occipital artery",
@@ -7278,7 +7724,8 @@
             "뒤통수동맥",
             "dwitongsu dongmaek",
             "枕动脉",
-            "zhěn dòng mài"
+            "zhěn dòng mài",
+            "oksipital dhamani"
           ],
           [
             "Ascending pharyngeal artery",
@@ -7288,7 +7735,8 @@
             "오름인두동맥",
             "oreum indu dongmaek",
             "咽升动脉",
-            "yān shēng dòng mài"
+            "yān shēng dòng mài",
+            "aarohi grasani dhamani"
           ]
         ],
         "multilingual": true,
@@ -7366,7 +7814,8 @@
               "head"
             ]
           }
-        ]
+        ],
+        "hiStatus": "draft_mixed_loanwords"
       },
       {
         "id": "brain149-5",
@@ -7379,7 +7828,8 @@
           "Korean (Hangul)",
           "Korean Romanization",
           "Chinese (Hanzi)",
-          "Pinyin"
+          "Pinyin",
+          "Hindi (Latin)"
         ],
         "rows": [
           [
@@ -7390,7 +7840,8 @@
             "아래갑상동맥",
             "arae gapsang dongmaek",
             "甲状腺下动脉",
-            "jiǎ zhuàng xiàn xià dòng mài"
+            "jiǎ zhuàng xiàn xià dòng mài",
+            "nimna avatu dhamani"
           ],
           [
             "Ascending cervical artery",
@@ -7400,7 +7851,8 @@
             "오름목동맥",
             "oreum mok dongmaek",
             "颈升动脉",
-            "jǐng shēng dòng mài"
+            "jǐng shēng dòng mài",
+            "aarohi griva dhamani"
           ],
           [
             "Deep cervical artery",
@@ -7410,7 +7862,8 @@
             "깊은목동맥",
             "gipeun mok dongmaek",
             "颈深动脉",
-            "jǐng shēn dòng mài"
+            "jǐng shēn dòng mài",
+            "gahari griva dhamani"
           ],
           [
             "Supreme intercostal artery",
@@ -7420,7 +7873,8 @@
             "최상갈비사이동맥",
             "choesang galbisai dongmaek",
             "最上肋间动脉",
-            "zuì shàng lèi jiān dòng mài"
+            "zuì shàng lèi jiān dòng mài",
+            "sarvochch antarparshuki dhamani"
           ],
           [
             "Internal thoracic artery",
@@ -7430,7 +7884,8 @@
             "속가슴동맥",
             "sokgaseum dongmaek",
             "胸廓内动脉",
-            "xiōng kuò nèi dòng mài"
+            "xiōng kuò nèi dòng mài",
+            "antah vaksh dhamani"
           ]
         ],
         "multilingual": true,
@@ -7476,7 +7931,8 @@
               "thorax"
             ]
           }
-        ]
+        ],
+        "hiStatus": "draft_mixed_loanwords"
       },
       {
         "id": "brain149-anastomoses",
