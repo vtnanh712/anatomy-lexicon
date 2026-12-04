@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": "2026-12-04-kanji-root-catalog",
+  "revision": "2026-12-04-phrase-taxonomy",
   "status": "learning_draft_unreviewed",
   "term_rows": 360,
   "specialized_rows": 27,
@@ -14,5 +14,6 @@
   "han_viet_status": "draft_reading_from_hanzi",
   "han_viet_flagged_rows": 7,
   "root_glossary_chars": 92,
-  "root_vocab_rows": 74
+  "root_vocab_rows": 74,
+  "phrase_classification_rows": 10
 }

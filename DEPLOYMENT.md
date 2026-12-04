@@ -25,3 +25,5 @@ Không có backend, đăng nhập, đồng bộ tài khoản hay tự động nh
 Đây là quy trình được thực hiện khi có yêu cầu/hình ảnh trong cuộc trò chuyện, không phải đồng bộ nền tự động hay dịch vụ nhận ảnh liên tục.
 
 Tab Gốc Kanji hiển thị trực tiếp các dòng của Từ vựng nền; `kanji.rootGlossary` lưu nghĩa thành tố và âm Hán Việt của chữ Kanji. Khi bổ sung từ vựng nền, cập nhật glossary đối với chữ chưa có, không tạo bản sao từ điển. Ví dụ cùng gốc được lấy trực tiếp từ dữ liệu hiện hành theo chuỗi Kanji; chuyên đề 神経 cũ được bảo toàn. Âm Hán Việt của chữ Nhật có thể khác cột Hán Việt theo Hanzi của bản dịch Trung. Đây là phân tích thành tố, không tự suy ra lịch sử từ nguyên.
+
+Tab Mẫu câu dùng `phrases.phraseClassification`, mảng metadata song song với `phrases.phrases`, gồm `systems`, `regions`, `plate`. Khi thêm câu mới, bổ sung metadata cùng chỉ số, giữ nguyên chỉ số câu cũ để bảo toàn dấu sao lưu. Mỗi câu có thể thuộc nhiều hệ/vùng. Câu chưa phân loại hệ nằm trong mục <chưa chọn hệ cơ quan>. Bộ lọc hiển thị đúng thứ tự taxonomy, giữ danh mục rỗng để bổ sung sau.

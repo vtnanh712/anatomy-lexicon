@@ -7706,7 +7706,7 @@
     "title": "Mẫu câu thực tập và phẫu tích",
     "jp": "解剖実習",
     "reading": "かいぼうじっしゅう · Kaibō jisshū",
-    "desc": "10 mẫu câu Anh – Nhật – Hiragana – Romaji – Việt",
+    "desc": "Mẫu câu mô tả giải phẫu và hướng dẫn phẫu tích theo hệ cơ quan, phân vùng và Plate.",
     "groups": [],
     "phrases": [
       [
@@ -7801,7 +7801,109 @@
       ]
     ],
     "notes": [],
-    "notePolicy": "anatomy-only-v1"
+    "notePolicy": "anatomy-only-v1",
+    "phraseClassification": [
+      {
+        "systems": [
+          "circulatory",
+          "nervous"
+        ],
+        "regions": [
+          "upper"
+        ],
+        "plate": "422"
+      },
+      {
+        "systems": [
+          "circulatory"
+        ],
+        "regions": [
+          "upper"
+        ],
+        "plate": "422"
+      },
+      {
+        "systems": [
+          "nervous",
+          "muscular"
+        ],
+        "regions": [
+          "lower"
+        ],
+        "plate": "485"
+      },
+      {
+        "systems": [
+          "nervous"
+        ],
+        "regions": [
+          "lower"
+        ],
+        "plate": "485"
+      },
+      {
+        "systems": [
+          "nervous",
+          "muscular"
+        ],
+        "regions": [
+          "lower"
+        ],
+        "plate": "485"
+      },
+      {
+        "systems": [
+          "nervous"
+        ],
+        "regions": [
+          "head",
+          "upper"
+        ],
+        "plate": "420"
+      },
+      {
+        "systems": [
+          "nervous",
+          "muscular"
+        ],
+        "regions": [
+          "upper"
+        ],
+        "plate": "419"
+      },
+      {
+        "systems": [
+          "nervous",
+          "muscular"
+        ],
+        "regions": [
+          "upper",
+          "back"
+        ],
+        "plate": "419"
+      },
+      {
+        "systems": [
+          "nervous",
+          "circulatory"
+        ],
+        "regions": [
+          "upper"
+        ],
+        "plate": "419"
+      },
+      {
+        "systems": [
+          "nervous",
+          "muscular"
+        ],
+        "regions": [
+          "upper",
+          "thorax"
+        ],
+        "plate": "419"
+      }
+    ]
   },
   {
     "id": "brain149",
