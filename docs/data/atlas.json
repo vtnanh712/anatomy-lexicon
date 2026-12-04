@@ -6120,6 +6120,114 @@
             "guó wō",
             "quắc oa",
             "ghutne ke pichhe ka gart"
+          ],
+          [
+            "Frontal region",
+            "前頭部",
+            "ぜんとうぶ",
+            "Zentōbu",
+            "이마부위",
+            "imabuwi",
+            "额部",
+            "é bù",
+            "ngạch bộ",
+            "lalaat kshetra"
+          ],
+          [
+            "Nasal region",
+            "鼻部",
+            "びぶ",
+            "Bibu",
+            "코부위",
+            "kobuwi",
+            "鼻部",
+            "bí bù",
+            "tỵ bộ",
+            "nasika kshetra"
+          ],
+          [
+            "Umbilical region",
+            "臍部",
+            "さいぶ",
+            "Saibu",
+            "배꼽부위",
+            "baekkopbuwi",
+            "脐区",
+            "qí qū",
+            "tề khu",
+            "nabhi kshetra"
+          ],
+          [
+            "Lumbar region",
+            "腰部",
+            "ようぶ",
+            "Yōbu",
+            "허리부위",
+            "heoribuwi",
+            "腰区",
+            "yāo qū",
+            "yêu khu",
+            "kati kshetra"
+          ],
+          [
+            "Palmar region",
+            "手掌",
+            "しゅしょう",
+            "Shushō",
+            "손바닥",
+            "sonbadak",
+            "手掌",
+            "shǒu zhǎng",
+            "thủ chưởng",
+            "hatheli"
+          ],
+          [
+            "Inguinal region",
+            "鼠径部",
+            "そけいぶ",
+            "Sokeibu",
+            "샅굴부위",
+            "satgulbuwi",
+            "腹股沟区",
+            "fù gǔ gōu qū",
+            "phúc cổ câu khu",
+            "vangkshan kshetra"
+          ],
+          [
+            "Perineal region",
+            "会陰部",
+            "えいんぶ",
+            "Einbu",
+            "회음부위",
+            "hoeeumbuwi",
+            "会阴区",
+            "huì yīn qū",
+            "hội âm khu",
+            "periniyal kshetra"
+          ],
+          [
+            "Dorsum of foot",
+            "足背",
+            "そくはい",
+            "Sokuhai",
+            "발등",
+            "baldeung",
+            "足背",
+            "zú bèi",
+            "túc bối",
+            "paon ki oopari satah"
+          ],
+          [
+            "Dorsum of hand",
+            "手背",
+            "しゅはい",
+            "Shuhai",
+            "손등",
+            "sondeung",
+            "手背",
+            "shǒu bèi",
+            "thủ bối",
+            "haath ki pichhli satah"
           ]
         ],
         "id": "vocab-1",
@@ -6202,6 +6310,61 @@
             "systems": [],
             "regions": [
               "lower"
+            ]
+          },
+          {
+            "systems": [],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [],
+            "regions": [
+              "abdomen"
+            ]
+          },
+          {
+            "systems": [],
+            "regions": [
+              "abdomen",
+              "back"
+            ]
+          },
+          {
+            "systems": [],
+            "regions": [
+              "upper"
+            ]
+          },
+          {
+            "systems": [],
+            "regions": [
+              "abdomen"
+            ]
+          },
+          {
+            "systems": [],
+            "regions": [
+              "perineum"
+            ]
+          },
+          {
+            "systems": [],
+            "regions": [
+              "lower"
+            ]
+          },
+          {
+            "systems": [],
+            "regions": [
+              "upper"
             ]
           }
         ],
@@ -7873,6 +8036,46 @@
       "遠": {
         "hv": "viễn",
         "meaning": "xa"
+      },
+      "鼻": {
+        "hv": "tỵ",
+        "meaning": "mũi"
+      },
+      "臍": {
+        "hv": "tề",
+        "meaning": "rốn"
+      },
+      "腰": {
+        "hv": "yêu",
+        "meaning": "thắt lưng"
+      },
+      "掌": {
+        "hv": "chưởng",
+        "meaning": "lòng bàn tay"
+      },
+      "鼠": {
+        "hv": "thử",
+        "meaning": "chuột; thành tố trong 鼠径部"
+      },
+      "径": {
+        "hv": "kính",
+        "meaning": "đường, lối"
+      },
+      "会": {
+        "hv": "hội",
+        "meaning": "gặp, hội hợp"
+      },
+      "陰": {
+        "hv": "âm",
+        "meaning": "âm, mặt khuất"
+      },
+      "足": {
+        "hv": "túc",
+        "meaning": "chân, bàn chân"
+      },
+      "背": {
+        "hv": "bối",
+        "meaning": "lưng, mặt lưng"
       }
     },
     "rootGlossaryStatus": "learning_components_draft",
@@ -8009,6 +8212,60 @@
         "Ōdanmen wa shintai o jōbu to kabu ni wakeru.",
         "Mặt phẳng ngang chia cơ thể thành phần trên và phần dưới.",
         "Anuprasth tal sharir ko upar aur neeche ke bhagon mein baantta hai."
+      ],
+      [
+        "Giải phẫu bề mặt – mặt trước",
+        "The umbilical region is centered around the umbilicus.",
+        "臍部は臍を中心とする領域である。",
+        "さいぶはへそをちゅうしんとするりょういきである。",
+        "Saibu wa heso o chūshin to suru ryōiki de aru.",
+        "Vùng rốn là vùng có rốn ở trung tâm.",
+        "Nabhi kshetra nabhi ke charon or hota hai."
+      ],
+      [
+        "Giải phẫu bề mặt – mặt trước",
+        "The palmar region is on the anterior surface of the hand in the anatomical position.",
+        "解剖学的肢位では手掌は手の前面にある。",
+        "かいぼうがくてきしいではしゅしょうはてのぜんめんにある。",
+        "Kaibōgakuteki shii de wa shushō wa te no zenmen ni aru.",
+        "Trong tư thế giải phẫu, vùng gan tay nằm ở mặt trước bàn tay.",
+        "Sharirik sthiti mein hatheli haath ki agra satah par hoti hai."
+      ],
+      [
+        "Giải phẫu bề mặt – mặt trước",
+        "The inguinal region lies between the lower abdomen and the thigh.",
+        "鼠径部は下腹部と大腿の間にある。",
+        "そけいぶはかふくぶとだいたいのあいだにある。",
+        "Sokeibu wa kafukubu to daitai no aida ni aru.",
+        "Vùng bẹn nằm giữa bụng dưới và đùi.",
+        "Vangkshan kshetra nichle udara aur jangh ke beech hota hai."
+      ],
+      [
+        "Giải phẫu bề mặt – mặt sau",
+        "The interscapular region lies between the scapulae.",
+        "肩甲間部は左右の肩甲骨の間にある。",
+        "けんこうかんぶはさゆうのけんこうこつのあいだにある。",
+        "Kenkōkanbu wa sayū no kenkōkotsu no aida ni aru.",
+        "Vùng gian vai nằm giữa hai xương vai.",
+        "Dono skapulaon ke beech interscapular kshetra hota hai."
+      ],
+      [
+        "Giải phẫu bề mặt – mặt sau",
+        "The popliteal fossa is located behind the knee.",
+        "膝窩は膝の後方にある。",
+        "しつかはひざのこうほうにある。",
+        "Shitsuka wa hiza no kōhō ni aru.",
+        "Hố khoeo nằm phía sau gối.",
+        "Poplitial fossa ghutne ke pichhe hota hai."
+      ],
+      [
+        "Giải phẫu bề mặt – mặt sau",
+        "The sacral region lies over the sacrum.",
+        "仙骨部は仙骨の表面に相当する。",
+        "せんこつぶはせんこつのひょうめんにそうとうする。",
+        "Senkotsubu wa senkotsu no hyōmen ni sōtō suru.",
+        "Vùng cùng tương ứng với vùng bề mặt trên xương cùng.",
+        "Trikasthi kshetra trikasthi ke upar hota hai."
       ]
     ],
     "notes": [],
@@ -8128,6 +8385,51 @@
         "systems": [],
         "regions": [],
         "plate": "1"
+      },
+      {
+        "systems": [],
+        "regions": [
+          "abdomen"
+        ],
+        "plate": "2"
+      },
+      {
+        "systems": [],
+        "regions": [
+          "upper"
+        ],
+        "plate": "2"
+      },
+      {
+        "systems": [],
+        "regions": [
+          "abdomen",
+          "lower"
+        ],
+        "plate": "2"
+      },
+      {
+        "systems": [],
+        "regions": [
+          "back"
+        ],
+        "plate": "3"
+      },
+      {
+        "systems": [],
+        "regions": [
+          "lower"
+        ],
+        "plate": "3"
+      },
+      {
+        "systems": [
+          "skeletal"
+        ],
+        "regions": [
+          "back"
+        ],
+        "plate": "3"
       }
     ]
   },
@@ -9434,6 +9736,1773 @@
       "sourceLabels": 15,
       "importedRows": 13,
       "linkedRows": 2
+    },
+    "notePolicy": "anatomy-only-v1"
+  },
+  {
+    "id": "netter2",
+    "label": "2 · Giải phẫu bề mặt – mặt trước nữ",
+    "title": "Các vùng giải phẫu bề mặt: nhìn trước (nữ)",
+    "desc": "Plate 2 · PDF 34",
+    "groups": [
+      {
+        "id": "netter2-h",
+        "title": "Đầu - Mặt - Cổ",
+        "headers": [
+          "English",
+          "Kanji / Kana",
+          "Hiragana",
+          "Romaji",
+          "Korean (Hangul)",
+          "Korean Romanization",
+          "Chinese (Hanzi)",
+          "Pinyin",
+          "Hán Việt",
+          "Hindi (Latin)"
+        ],
+        "rows": [
+          [
+            "Temporal region",
+            "側頭部",
+            "そくとうぶ",
+            "Sokutōbu",
+            "관자부위",
+            "gwanjabuwi",
+            "颞部",
+            "niè bù",
+            "nhiếp bộ",
+            "kanpati ka kshetra"
+          ],
+          [
+            "Frontal region",
+            "前頭部",
+            "ぜんとうぶ",
+            "Zentōbu",
+            "이마부위",
+            "imabuwi",
+            "额部",
+            "é bù",
+            "ngạch bộ",
+            "lalaat kshetra"
+          ],
+          [
+            "Orbital region",
+            "眼窩部",
+            "がんかぶ",
+            "Gankabu",
+            "눈확부위",
+            "nunhwakbuwi",
+            "眶部",
+            "kuàng bù",
+            "khuông bộ",
+            "netrakotar kshetra"
+          ],
+          [
+            "Nasal region",
+            "鼻部",
+            "びぶ",
+            "Bibu",
+            "코부위",
+            "kobuwi",
+            "鼻部",
+            "bí bù",
+            "tỵ bộ",
+            "nasika kshetra"
+          ],
+          [
+            "Oral region",
+            "口部",
+            "こうぶ",
+            "Kōbu",
+            "입부위",
+            "ipbuwi",
+            "口部",
+            "kǒu bù",
+            "khẩu bộ",
+            "mukh kshetra"
+          ],
+          [
+            "Anterior cervical region",
+            "前頸部",
+            "ぜんけいぶ",
+            "Zenkeibu",
+            "앞목부위",
+            "apmokbuwi",
+            "颈前部",
+            "jǐng qián bù",
+            "cảnh tiền bộ",
+            "griva ka agra kshetra"
+          ],
+          [
+            "Mental region",
+            "オトガイ部",
+            "おとがいぶ",
+            "Otogaibu",
+            "턱끝부위",
+            "teokkeutbuwi",
+            "颏部",
+            "kē bù",
+            "hài bộ",
+            "thodi ka kshetra"
+          ],
+          [
+            "Lateral cervical region",
+            "外側頸部",
+            "がいそくけいぶ",
+            "Gaisoku keibu",
+            "가쪽목부위",
+            "gajjokmokbuwi",
+            "颈外侧部",
+            "jǐng wài cè bù",
+            "cảnh ngoại trắc bộ",
+            "griva ka parshva kshetra"
+          ],
+          [
+            "Sternocleidomastoid region",
+            "胸鎖乳突筋部",
+            "きょうさにゅうとつきんぶ",
+            "Kyōsanyūtotsukinbu",
+            "목빗근부위",
+            "mokbitgeunbuwi",
+            "胸锁乳突肌区",
+            "xiōng suǒ rǔ tū jī qū",
+            "hung tỏa nhũ đột cơ khu",
+            "sternokleidomastoid kshetra"
+          ]
+        ],
+        "classification": [
+          {
+            "systems": [],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [],
+            "regions": [
+              "head"
+            ]
+          }
+        ],
+        "multilingual": true,
+        "koStatus": "draft",
+        "hiStatus": "draft_mixed_loanwords",
+        "hvStatus": "draft_reading_from_hanzi"
+      },
+      {
+        "id": "netter2-t",
+        "title": "Ngực",
+        "headers": [
+          "English",
+          "Kanji / Kana",
+          "Hiragana",
+          "Romaji",
+          "Korean (Hangul)",
+          "Korean Romanization",
+          "Chinese (Hanzi)",
+          "Pinyin",
+          "Hán Việt",
+          "Hindi (Latin)"
+        ],
+        "rows": [
+          [
+            "Infraclavicular region",
+            "鎖骨下部",
+            "さこつかぶ",
+            "Sakotsukabu",
+            "빗장뼈아래부위",
+            "bitjangppyeoaraebuwi",
+            "锁骨下区",
+            "suǒ gǔ xià qū",
+            "tỏa cốt hạ khu",
+            "hansali ke neeche ka kshetra"
+          ],
+          [
+            "Pectoral region",
+            "胸筋部",
+            "きょうきんぶ",
+            "Kyōkinbu",
+            "가슴근부위",
+            "gaseumgeunbuwi",
+            "胸肌区",
+            "xiōng jī qū",
+            "hung cơ khu",
+            "vaksh peshi kshetra"
+          ],
+          [
+            "Mammary region",
+            "乳房部",
+            "にゅうぼうぶ",
+            "Nyūbōbu",
+            "유방부위",
+            "yubangbuwi",
+            "乳房区",
+            "rǔ fáng qū",
+            "nhũ phòng khu",
+            "stan kshetra"
+          ],
+          [
+            "Presternal region",
+            "胸骨部",
+            "きょうこつぶ",
+            "Kyōkotsubu",
+            "복장뼈앞부위",
+            "bokjangppyeoapbuwi",
+            "胸骨前区",
+            "xiōng gǔ qián qū",
+            "hung cốt tiền khu",
+            "urosthi ke aage ka kshetra"
+          ],
+          [
+            "Lateral thoracic region",
+            "側胸部",
+            "そっきょうぶ",
+            "Sokkyōbu",
+            "가쪽가슴부위",
+            "gajjokgaseumbuwi",
+            "胸外侧区",
+            "xiōng wài cè qū",
+            "hung ngoại trắc khu",
+            "vaksh ka parshva kshetra"
+          ],
+          [
+            "Inframammary region",
+            "乳房下部",
+            "にゅうぼうかぶ",
+            "Nyūbōkabu",
+            "유방아래부위",
+            "yubangaraebuwi",
+            "乳房下区",
+            "rǔ fáng xià qū",
+            "nhũ phòng hạ khu",
+            "stan ke neeche ka kshetra"
+          ]
+        ],
+        "classification": [
+          {
+            "systems": [],
+            "regions": [
+              "thorax",
+              "upper"
+            ]
+          },
+          {
+            "systems": [],
+            "regions": [
+              "thorax"
+            ]
+          },
+          {
+            "systems": [],
+            "regions": [
+              "thorax"
+            ]
+          },
+          {
+            "systems": [],
+            "regions": [
+              "thorax"
+            ]
+          },
+          {
+            "systems": [],
+            "regions": [
+              "thorax"
+            ]
+          },
+          {
+            "systems": [],
+            "regions": [
+              "thorax"
+            ]
+          }
+        ],
+        "multilingual": true,
+        "koStatus": "draft",
+        "hiStatus": "draft_mixed_loanwords",
+        "hvStatus": "draft_reading_from_hanzi"
+      },
+      {
+        "id": "netter2-a",
+        "title": "Bụng",
+        "headers": [
+          "English",
+          "Kanji / Kana",
+          "Hiragana",
+          "Romaji",
+          "Korean (Hangul)",
+          "Korean Romanization",
+          "Chinese (Hanzi)",
+          "Pinyin",
+          "Hán Việt",
+          "Hindi (Latin)"
+        ],
+        "rows": [
+          [
+            "Hypochondriac region",
+            "季肋部",
+            "きろくぶ",
+            "Kirokubu",
+            "갈비밑부위",
+            "galbimitbuwi",
+            "季肋区",
+            "jì lè qū",
+            "quý lặc khu",
+            "pasliyon ke neeche ka kshetra"
+          ],
+          [
+            "Epigastric region",
+            "上腹部",
+            "じょうふくぶ",
+            "Jōfukubu",
+            "윗배부위",
+            "witbaebuwi",
+            "腹上区",
+            "fù shàng qū",
+            "phúc thượng khu",
+            "udara ka urdhva madhya kshetra"
+          ],
+          [
+            "Umbilical region",
+            "臍部",
+            "さいぶ",
+            "Saibu",
+            "배꼽부위",
+            "baekkopbuwi",
+            "脐区",
+            "qí qū",
+            "tề khu",
+            "nabhi kshetra"
+          ],
+          [
+            "Lumbar region",
+            "腰部",
+            "ようぶ",
+            "Yōbu",
+            "허리부위",
+            "heoribuwi",
+            "腰区",
+            "yāo qū",
+            "yêu khu",
+            "kati kshetra"
+          ],
+          [
+            "Inguinal region",
+            "鼠径部",
+            "そけいぶ",
+            "Sokeibu",
+            "샅굴부위",
+            "satgulbuwi",
+            "腹股沟区",
+            "fù gǔ gōu qū",
+            "phúc cổ câu khu",
+            "vangkshan kshetra"
+          ],
+          [
+            "Hypogastric region",
+            "下腹部",
+            "かふくぶ",
+            "Kafukubu",
+            "아랫배부위",
+            "araetbaebuwi",
+            "腹下区",
+            "fù xià qū",
+            "phúc hạ khu",
+            "udara ka nimna madhya kshetra"
+          ]
+        ],
+        "classification": [
+          {
+            "systems": [],
+            "regions": [
+              "abdomen"
+            ]
+          },
+          {
+            "systems": [],
+            "regions": [
+              "abdomen"
+            ]
+          },
+          {
+            "systems": [],
+            "regions": [
+              "abdomen"
+            ]
+          },
+          {
+            "systems": [],
+            "regions": [
+              "abdomen",
+              "back"
+            ]
+          },
+          {
+            "systems": [],
+            "regions": [
+              "abdomen"
+            ]
+          },
+          {
+            "systems": [],
+            "regions": [
+              "abdomen"
+            ]
+          }
+        ],
+        "multilingual": true,
+        "koStatus": "draft",
+        "hiStatus": "draft_mixed_loanwords",
+        "hvStatus": "draft_reading_from_hanzi"
+      },
+      {
+        "id": "netter2-u",
+        "title": "Chi trên",
+        "headers": [
+          "English",
+          "Kanji / Kana",
+          "Hiragana",
+          "Romaji",
+          "Korean (Hangul)",
+          "Korean Romanization",
+          "Chinese (Hanzi)",
+          "Pinyin",
+          "Hán Việt",
+          "Hindi (Latin)"
+        ],
+        "rows": [
+          [
+            "Deltoid region",
+            "三角筋部",
+            "さんかくきんぶ",
+            "Sankakukinbu",
+            "어깨세모근부위",
+            "eokkaesemogeunbuwi",
+            "三角肌区",
+            "sān jiǎo jī qū",
+            "tam giác cơ khu",
+            "deltayaid kshetra"
+          ],
+          [
+            "Anterior brachial region",
+            "前上腕部",
+            "ぜんじょうわんぶ",
+            "Zenjōwanbu",
+            "위팔앞부위",
+            "wipalapbuwi",
+            "臂前区",
+            "bì qián qū",
+            "tý tiền khu",
+            "bahu ka agra kshetra"
+          ],
+          [
+            "Posterior brachial region",
+            "後上腕部",
+            "こうじょうわんぶ",
+            "Kōjōwanbu",
+            "위팔뒤부위",
+            "wipaldwibuwi",
+            "臂后区",
+            "bì hòu qū",
+            "tý hậu khu",
+            "bahu ka pashch kshetra"
+          ],
+          [
+            "Cubital region",
+            "肘部",
+            "ちゅうぶ",
+            "Chūbu",
+            "팔꿈치부위",
+            "palkkumchibuwi",
+            "肘部",
+            "zhǒu bù",
+            "trửu bộ",
+            "kohni ka kshetra"
+          ],
+          [
+            "Anterior cubital region",
+            "前肘部",
+            "ぜんちゅうぶ",
+            "Zenchūbu",
+            "팔꿈치앞부위",
+            "palkkumchiapbuwi",
+            "肘前区",
+            "zhǒu qián qū",
+            "trửu tiền khu",
+            "kohni ka agra kshetra"
+          ],
+          [
+            "Anterior antebrachial region",
+            "前前腕部",
+            "ぜんぜんわんぶ",
+            "Zenzenwanbu",
+            "아래팔앞부위",
+            "araepalapbuwi",
+            "前臂前区",
+            "qián bì qián qū",
+            "tiền tý tiền khu",
+            "agrabahu ka agra kshetra"
+          ],
+          [
+            "Palmar region",
+            "手掌",
+            "しゅしょう",
+            "Shushō",
+            "손바닥",
+            "sonbadak",
+            "手掌",
+            "shǒu zhǎng",
+            "thủ chưởng",
+            "hatheli"
+          ],
+          [
+            "Posterior antebrachial region",
+            "後前腕部",
+            "こうぜんわんぶ",
+            "Kōzenwanbu",
+            "아래팔뒤부위",
+            "araepaldwibuwi",
+            "前臂后区",
+            "qián bì hòu qū",
+            "tiền tý hậu khu",
+            "agrabahu ka pashch kshetra"
+          ]
+        ],
+        "classification": [
+          {
+            "systems": [],
+            "regions": [
+              "upper"
+            ]
+          },
+          {
+            "systems": [],
+            "regions": [
+              "upper"
+            ]
+          },
+          {
+            "systems": [],
+            "regions": [
+              "upper"
+            ]
+          },
+          {
+            "systems": [],
+            "regions": [
+              "upper"
+            ]
+          },
+          {
+            "systems": [],
+            "regions": [
+              "upper"
+            ]
+          },
+          {
+            "systems": [],
+            "regions": [
+              "upper"
+            ]
+          },
+          {
+            "systems": [],
+            "regions": [
+              "upper"
+            ]
+          },
+          {
+            "systems": [],
+            "regions": [
+              "upper"
+            ]
+          }
+        ],
+        "multilingual": true,
+        "koStatus": "draft",
+        "hiStatus": "draft_mixed_loanwords",
+        "hvStatus": "draft_reading_from_hanzi"
+      },
+      {
+        "id": "netter2-l",
+        "title": "Chi dưới",
+        "headers": [
+          "English",
+          "Kanji / Kana",
+          "Hiragana",
+          "Romaji",
+          "Korean (Hangul)",
+          "Korean Romanization",
+          "Chinese (Hanzi)",
+          "Pinyin",
+          "Hán Việt",
+          "Hindi (Latin)"
+        ],
+        "rows": [
+          [
+            "Hip region",
+            "寛骨部",
+            "かんこつぶ",
+            "Kankotsubu",
+            "엉덩부위",
+            "eongdeongbuwi",
+            "髋部",
+            "kuān bù",
+            "[髋?] bộ",
+            "koolha kshetra"
+          ],
+          [
+            "Femoral triangle",
+            "大腿三角",
+            "だいたいさんかく",
+            "Daitai sankaku",
+            "넙다리삼각",
+            "neopdarisamgak",
+            "股三角",
+            "gǔ sān jiǎo",
+            "cổ tam giác",
+            "jangh ka trikon"
+          ],
+          [
+            "Anterior femoral region",
+            "前大腿部",
+            "ぜんだいたいぶ",
+            "Zendaitaibu",
+            "넙다리앞부위",
+            "neopdariapbuwi",
+            "股前区",
+            "gǔ qián qū",
+            "cổ tiền khu",
+            "jangh ka agra kshetra"
+          ],
+          [
+            "Anterior knee region",
+            "前膝部",
+            "ぜんしつぶ",
+            "Zenshitsubu",
+            "무릎앞부위",
+            "mureupapbuwi",
+            "膝前区",
+            "xī qián qū",
+            "tất tiền khu",
+            "ghutne ka agra kshetra"
+          ],
+          [
+            "Anterior leg region",
+            "前下腿部",
+            "ぜんかたいぶ",
+            "Zenkataibu",
+            "종아리앞부위",
+            "jongariapbuwi",
+            "小腿前区",
+            "xiǎo tuǐ qián qū",
+            "tiểu thoái tiền khu",
+            "nichli taang ka agra kshetra"
+          ],
+          [
+            "Posterior leg region",
+            "後下腿部",
+            "こうかたいぶ",
+            "Kōkataibu",
+            "종아리뒤부위",
+            "jongaridwibuwi",
+            "小腿后区",
+            "xiǎo tuǐ hòu qū",
+            "tiểu thoái hậu khu",
+            "nichli taang ka pashch kshetra"
+          ],
+          [
+            "Calcaneal region (heel)",
+            "踵部",
+            "しょうぶ",
+            "Shōbu",
+            "발꿈치부위",
+            "balkkumchibuwi",
+            "足跟部",
+            "zú gēn bù",
+            "túc cân bộ",
+            "edi ka kshetra"
+          ],
+          [
+            "Dorsum of foot",
+            "足背",
+            "そくはい",
+            "Sokuhai",
+            "발등",
+            "baldeung",
+            "足背",
+            "zú bèi",
+            "túc bối",
+            "paon ki oopari satah"
+          ]
+        ],
+        "classification": [
+          {
+            "systems": [],
+            "regions": [
+              "lower"
+            ]
+          },
+          {
+            "systems": [],
+            "regions": [
+              "lower"
+            ]
+          },
+          {
+            "systems": [],
+            "regions": [
+              "lower"
+            ]
+          },
+          {
+            "systems": [],
+            "regions": [
+              "lower"
+            ]
+          },
+          {
+            "systems": [],
+            "regions": [
+              "lower"
+            ]
+          },
+          {
+            "systems": [],
+            "regions": [
+              "lower"
+            ]
+          },
+          {
+            "systems": [],
+            "regions": [
+              "lower"
+            ]
+          },
+          {
+            "systems": [],
+            "regions": [
+              "lower"
+            ]
+          }
+        ],
+        "multilingual": true,
+        "koStatus": "draft",
+        "hiStatus": "draft_mixed_loanwords",
+        "hvStatus": "draft_reading_from_hanzi"
+      },
+      {
+        "id": "netter2-p",
+        "title": "Đáy chậu",
+        "headers": [
+          "English",
+          "Kanji / Kana",
+          "Hiragana",
+          "Romaji",
+          "Korean (Hangul)",
+          "Korean Romanization",
+          "Chinese (Hanzi)",
+          "Pinyin",
+          "Hán Việt",
+          "Hindi (Latin)"
+        ],
+        "rows": [
+          [
+            "Perineal region",
+            "会陰部",
+            "えいんぶ",
+            "Einbu",
+            "회음부위",
+            "hoeeumbuwi",
+            "会阴区",
+            "huì yīn qū",
+            "hội âm khu",
+            "periniyal kshetra"
+          ]
+        ],
+        "classification": [
+          {
+            "systems": [],
+            "regions": [
+              "perineum"
+            ]
+          }
+        ],
+        "multilingual": true,
+        "koStatus": "draft",
+        "hiStatus": "draft_mixed_loanwords",
+        "hvStatus": "draft_reading_from_hanzi"
+      }
+    ],
+    "linkedRows": [
+      {
+        "group": "vocab-1",
+        "key": "vocab-1-1",
+        "classification": {
+          "systems": [],
+          "regions": [
+            "upper"
+          ]
+        }
+      }
+    ],
+    "notes": [
+      "Các vùng bề mặt được mô tả theo tư thế giải phẫu; trước và sau dùng để định hướng các vùng của chi.",
+      "Vùng dưới sườn, thượng vị, rốn, thắt lưng và hạ vị là những vùng định khu bụng.",
+      "Vùng bẹn, tam giác đùi và đáy chậu là các mốc định khu bề mặt riêng biệt."
+    ],
+    "source": {
+      "edition": "Netter 7e (2019)",
+      "pdfPage": 34,
+      "plate": "2",
+      "sourceLabels": 39,
+      "importedRows": 38,
+      "linkedRows": 1,
+      "labelMap": [
+        {
+          "label": "Temporal",
+          "key": "netter2-h-0",
+          "kind": "new"
+        },
+        {
+          "label": "Frontal",
+          "key": "netter2-h-1",
+          "kind": "new"
+        },
+        {
+          "label": "Orbital",
+          "key": "netter2-h-2",
+          "kind": "new"
+        },
+        {
+          "label": "Nasal",
+          "key": "netter2-h-3",
+          "kind": "new"
+        },
+        {
+          "label": "Oral",
+          "key": "netter2-h-4",
+          "kind": "new"
+        },
+        {
+          "label": "Anterior cervical",
+          "key": "netter2-h-5",
+          "kind": "new"
+        },
+        {
+          "label": "Mental",
+          "key": "netter2-h-6",
+          "kind": "new"
+        },
+        {
+          "label": "Lateral cervical",
+          "key": "netter2-h-7",
+          "kind": "new"
+        },
+        {
+          "label": "Sternocleidomastoid",
+          "key": "netter2-h-8",
+          "kind": "new"
+        },
+        {
+          "label": "Infraclavicular",
+          "key": "netter2-t-0",
+          "kind": "new"
+        },
+        {
+          "label": "Deltoid",
+          "key": "netter2-u-0",
+          "kind": "new"
+        },
+        {
+          "label": "Pectoral",
+          "key": "netter2-t-1",
+          "kind": "new"
+        },
+        {
+          "label": "Axillary",
+          "key": "vocab-1-1",
+          "kind": "linked"
+        },
+        {
+          "label": "Mammary",
+          "key": "netter2-t-2",
+          "kind": "new"
+        },
+        {
+          "label": "Presternal",
+          "key": "netter2-t-3",
+          "kind": "new"
+        },
+        {
+          "label": "Anterior brachial",
+          "key": "netter2-u-1",
+          "kind": "new"
+        },
+        {
+          "label": "Posterior brachial",
+          "key": "netter2-u-2",
+          "kind": "new"
+        },
+        {
+          "label": "Lateral thoracic",
+          "key": "netter2-t-4",
+          "kind": "new"
+        },
+        {
+          "label": "Inframammary",
+          "key": "netter2-t-5",
+          "kind": "new"
+        },
+        {
+          "label": "Cubital",
+          "key": "netter2-u-3",
+          "kind": "new"
+        },
+        {
+          "label": "Anterior elbow",
+          "key": "netter2-u-4",
+          "kind": "new"
+        },
+        {
+          "label": "Hypochondriac",
+          "key": "netter2-a-0",
+          "kind": "new"
+        },
+        {
+          "label": "Epigastric",
+          "key": "netter2-a-1",
+          "kind": "new"
+        },
+        {
+          "label": "Anterior antebrachial",
+          "key": "netter2-u-5",
+          "kind": "new"
+        },
+        {
+          "label": "Umbilical",
+          "key": "netter2-a-2",
+          "kind": "new"
+        },
+        {
+          "label": "Lumbar",
+          "key": "netter2-a-3",
+          "kind": "new"
+        },
+        {
+          "label": "Palmar",
+          "key": "netter2-u-6",
+          "kind": "new"
+        },
+        {
+          "label": "Inguinal",
+          "key": "netter2-a-4",
+          "kind": "new"
+        },
+        {
+          "label": "Hip",
+          "key": "netter2-l-0",
+          "kind": "new"
+        },
+        {
+          "label": "Posterior antebrachial",
+          "key": "netter2-u-7",
+          "kind": "new"
+        },
+        {
+          "label": "Hypogastric",
+          "key": "netter2-a-5",
+          "kind": "new"
+        },
+        {
+          "label": "Femoral triangle",
+          "key": "netter2-l-1",
+          "kind": "new"
+        },
+        {
+          "label": "Anterior femoral",
+          "key": "netter2-l-2",
+          "kind": "new"
+        },
+        {
+          "label": "Perineal",
+          "key": "netter2-p-0",
+          "kind": "new"
+        },
+        {
+          "label": "Anterior knee",
+          "key": "netter2-l-3",
+          "kind": "new"
+        },
+        {
+          "label": "Anterior leg",
+          "key": "netter2-l-4",
+          "kind": "new"
+        },
+        {
+          "label": "Posterior leg",
+          "key": "netter2-l-5",
+          "kind": "new"
+        },
+        {
+          "label": "Heel",
+          "key": "netter2-l-6",
+          "kind": "new"
+        },
+        {
+          "label": "Dorsum of the foot",
+          "key": "netter2-l-7",
+          "kind": "new"
+        }
+      ],
+      "translationStatus": "draft",
+      "externalTerminologyReferences": [
+        "https://www.pref.yamagata.jp/documents/1025/08tebiki.pdf",
+        "https://hosho.ees.hokudai.ac.jp/tsuyu/top/dct/hanatomy-j.html"
+      ]
+    },
+    "notePolicy": "anatomy-only-v1"
+  },
+  {
+    "id": "netter3",
+    "label": "3 · Giải phẫu bề mặt – mặt sau nam",
+    "title": "Các vùng giải phẫu bề mặt: nhìn sau (nam)",
+    "desc": "Plate 3 · PDF 35",
+    "groups": [
+      {
+        "id": "netter3-h",
+        "title": "Đầu - Mặt - Cổ",
+        "headers": [
+          "English",
+          "Kanji / Kana",
+          "Hiragana",
+          "Romaji",
+          "Korean (Hangul)",
+          "Korean Romanization",
+          "Chinese (Hanzi)",
+          "Pinyin",
+          "Hán Việt",
+          "Hindi (Latin)"
+        ],
+        "rows": [
+          [
+            "Parietal region",
+            "頭頂部",
+            "とうちょうぶ",
+            "Tōchōbu",
+            "마루부위",
+            "marubuwi",
+            "顶区",
+            "dǐng qū",
+            "đỉnh khu",
+            "sir ka shikhara kshetra"
+          ],
+          [
+            "Occipital region",
+            "後頭部",
+            "こうとうぶ",
+            "Kōtōbu",
+            "뒤통수부위",
+            "dwitongsubuwi",
+            "枕区",
+            "zhěn qū",
+            "chẩm khu",
+            "sir ka pashch kshetra"
+          ],
+          [
+            "Posterior cervical region",
+            "後頸部",
+            "こうけいぶ",
+            "Kōkeibu",
+            "뒷목부위",
+            "dwinmokbuwi",
+            "颈后区",
+            "jǐng hòu qū",
+            "cảnh hậu khu",
+            "griva ka pashch kshetra"
+          ]
+        ],
+        "classification": [
+          {
+            "systems": [],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [],
+            "regions": [
+              "head"
+            ]
+          }
+        ],
+        "multilingual": true,
+        "koStatus": "draft",
+        "hiStatus": "draft_mixed_loanwords",
+        "hvStatus": "draft_reading_from_hanzi"
+      },
+      {
+        "id": "netter3-t",
+        "title": "Ngực",
+        "headers": [
+          "English",
+          "Kanji / Kana",
+          "Hiragana",
+          "Romaji",
+          "Korean (Hangul)",
+          "Korean Romanization",
+          "Chinese (Hanzi)",
+          "Pinyin",
+          "Hán Việt",
+          "Hindi (Latin)"
+        ],
+        "rows": [
+          [
+            "Lateral pectoral region",
+            "外側胸部",
+            "がいそくきょうぶ",
+            "Gaisoku kyōbu",
+            "가쪽가슴부위",
+            "gajjokgaseumbuwi",
+            "胸外侧区",
+            "xiōng wài cè qū",
+            "hung ngoại trắc khu",
+            "vaksh ka parshva kshetra"
+          ]
+        ],
+        "classification": [
+          {
+            "systems": [],
+            "regions": [
+              "thorax"
+            ]
+          }
+        ],
+        "multilingual": true,
+        "koStatus": "draft",
+        "hiStatus": "draft_mixed_loanwords",
+        "hvStatus": "draft_reading_from_hanzi"
+      },
+      {
+        "id": "netter3-b",
+        "title": "Lưng",
+        "headers": [
+          "English",
+          "Kanji / Kana",
+          "Hiragana",
+          "Romaji",
+          "Korean (Hangul)",
+          "Korean Romanization",
+          "Chinese (Hanzi)",
+          "Pinyin",
+          "Hán Việt",
+          "Hindi (Latin)"
+        ],
+        "rows": [
+          [
+            "Suprascapular region",
+            "肩甲上部",
+            "けんこうじょうぶ",
+            "Kenkōjōbu",
+            "어깨뼈위부위",
+            "eokkaeppyeowibuwi",
+            "肩胛上区",
+            "jiān jiǎ shàng qū",
+            "kiên giáp thượng khu",
+            "skapula ke upar ka kshetra"
+          ],
+          [
+            "Interscapular region",
+            "肩甲間部",
+            "けんこうかんぶ",
+            "Kenkōkanbu",
+            "어깨뼈사이부위",
+            "eokkaeppyeosaibuwi",
+            "肩胛间区",
+            "jiān jiǎ jiān qū",
+            "kiên giáp gian khu",
+            "skapulaon ke beech ka kshetra"
+          ],
+          [
+            "Infrascapular region",
+            "肩甲下部",
+            "けんこうかぶ",
+            "Kenkōkabu",
+            "어깨뼈아래부위",
+            "eokkaeppyeoaraebuwi",
+            "肩胛下区",
+            "jiān jiǎ xià qū",
+            "kiên giáp hạ khu",
+            "skapula ke neeche ka kshetra"
+          ],
+          [
+            "Scapular region",
+            "肩甲部",
+            "けんこうぶ",
+            "Kenkōbu",
+            "어깨뼈부위",
+            "eokkaeppyeobuwi",
+            "肩胛区",
+            "jiān jiǎ qū",
+            "kiên giáp khu",
+            "skapula kshetra"
+          ],
+          [
+            "Vertebral region",
+            "脊柱部",
+            "せきちゅうぶ",
+            "Sekichūbu",
+            "척주부위",
+            "cheokjubuwi",
+            "椎区",
+            "zhuī qū",
+            "chuy khu",
+            "merudand kshetra"
+          ],
+          [
+            "Sacral region",
+            "仙骨部",
+            "せんこつぶ",
+            "Senkotsubu",
+            "엉치뼈부위",
+            "eongchippyeobuwi",
+            "骶区",
+            "dǐ qū",
+            "để khu",
+            "trikasthi kshetra"
+          ]
+        ],
+        "classification": [
+          {
+            "systems": [],
+            "regions": [
+              "back"
+            ]
+          },
+          {
+            "systems": [],
+            "regions": [
+              "back"
+            ]
+          },
+          {
+            "systems": [],
+            "regions": [
+              "back"
+            ]
+          },
+          {
+            "systems": [],
+            "regions": [
+              "back"
+            ]
+          },
+          {
+            "systems": [],
+            "regions": [
+              "back"
+            ]
+          },
+          {
+            "systems": [],
+            "regions": [
+              "back"
+            ]
+          }
+        ],
+        "multilingual": true,
+        "koStatus": "draft",
+        "hiStatus": "draft_mixed_loanwords",
+        "hvStatus": "draft_reading_from_hanzi"
+      },
+      {
+        "id": "netter3-u",
+        "title": "Chi trên",
+        "headers": [
+          "English",
+          "Kanji / Kana",
+          "Hiragana",
+          "Romaji",
+          "Korean (Hangul)",
+          "Korean Romanization",
+          "Chinese (Hanzi)",
+          "Pinyin",
+          "Hán Việt",
+          "Hindi (Latin)"
+        ],
+        "rows": [
+          [
+            "Posterior cubital region",
+            "後肘部",
+            "こうちゅうぶ",
+            "Kōchūbu",
+            "팔꿈치뒤부위",
+            "palkkumchidwibuwi",
+            "肘后区",
+            "zhǒu hòu qū",
+            "trửu hậu khu",
+            "kohni ka pashch kshetra"
+          ],
+          [
+            "Dorsum of hand",
+            "手背",
+            "しゅはい",
+            "Shuhai",
+            "손등",
+            "sondeung",
+            "手背",
+            "shǒu bèi",
+            "thủ bối",
+            "haath ki pichhli satah"
+          ]
+        ],
+        "classification": [
+          {
+            "systems": [],
+            "regions": [
+              "upper"
+            ]
+          },
+          {
+            "systems": [],
+            "regions": [
+              "upper"
+            ]
+          }
+        ],
+        "multilingual": true,
+        "koStatus": "draft",
+        "hiStatus": "draft_mixed_loanwords",
+        "hvStatus": "draft_reading_from_hanzi"
+      },
+      {
+        "id": "netter3-l",
+        "title": "Chi dưới",
+        "headers": [
+          "English",
+          "Kanji / Kana",
+          "Hiragana",
+          "Romaji",
+          "Korean (Hangul)",
+          "Korean Romanization",
+          "Chinese (Hanzi)",
+          "Pinyin",
+          "Hán Việt",
+          "Hindi (Latin)"
+        ],
+        "rows": [
+          [
+            "Posterior femoral region",
+            "後大腿部",
+            "こうだいたいぶ",
+            "Kōdaitaibu",
+            "넙다리뒤부위",
+            "neopdaridwibuwi",
+            "股后区",
+            "gǔ hòu qū",
+            "cổ hậu khu",
+            "jangh ka pashch kshetra"
+          ],
+          [
+            "Posterior knee region",
+            "後膝部",
+            "こうしつぶ",
+            "Kōshitsubu",
+            "무릎뒤부위",
+            "mureupdwibuwi",
+            "膝后区",
+            "xī hòu qū",
+            "tất hậu khu",
+            "ghutne ka pashch kshetra"
+          ]
+        ],
+        "classification": [
+          {
+            "systems": [],
+            "regions": [
+              "lower"
+            ]
+          },
+          {
+            "systems": [],
+            "regions": [
+              "lower"
+            ]
+          }
+        ],
+        "multilingual": true,
+        "koStatus": "draft",
+        "hiStatus": "draft_mixed_loanwords",
+        "hvStatus": "draft_reading_from_hanzi"
+      },
+      {
+        "id": "netter3-p",
+        "title": "Đáy chậu",
+        "headers": [
+          "English",
+          "Kanji / Kana",
+          "Hiragana",
+          "Romaji",
+          "Korean (Hangul)",
+          "Korean Romanization",
+          "Chinese (Hanzi)",
+          "Pinyin",
+          "Hán Việt",
+          "Hindi (Latin)"
+        ],
+        "rows": [
+          [
+            "Anal region",
+            "肛門部",
+            "こうもんぶ",
+            "Kōmonbu",
+            "항문부위",
+            "hangmunbuwi",
+            "肛门区",
+            "gāng mén qū",
+            "giang môn khu",
+            "guda kshetra"
+          ]
+        ],
+        "classification": [
+          {
+            "systems": [],
+            "regions": [
+              "perineum"
+            ]
+          }
+        ],
+        "multilingual": true,
+        "koStatus": "draft",
+        "hiStatus": "draft_mixed_loanwords",
+        "hvStatus": "draft_reading_from_hanzi"
+      }
+    ],
+    "linkedRows": [
+      {
+        "group": "netter2-h",
+        "key": "netter2-h-0",
+        "classification": {
+          "systems": [],
+          "regions": [
+            "head"
+          ]
+        }
+      },
+      {
+        "group": "netter2-h",
+        "key": "netter2-h-8",
+        "classification": {
+          "systems": [],
+          "regions": [
+            "head"
+          ]
+        }
+      },
+      {
+        "group": "netter2-u",
+        "key": "netter2-u-0",
+        "classification": {
+          "systems": [],
+          "regions": [
+            "upper"
+          ]
+        }
+      },
+      {
+        "group": "netter2-u",
+        "key": "netter2-u-2",
+        "classification": {
+          "systems": [],
+          "regions": [
+            "upper"
+          ]
+        }
+      },
+      {
+        "group": "netter2-a",
+        "key": "netter2-a-0",
+        "classification": {
+          "systems": [],
+          "regions": [
+            "abdomen"
+          ]
+        }
+      },
+      {
+        "group": "netter2-a",
+        "key": "netter2-a-3",
+        "classification": {
+          "systems": [],
+          "regions": [
+            "abdomen",
+            "back"
+          ]
+        }
+      },
+      {
+        "group": "netter2-u",
+        "key": "netter2-u-7",
+        "classification": {
+          "systems": [],
+          "regions": [
+            "upper"
+          ]
+        }
+      },
+      {
+        "group": "vocab-1",
+        "key": "vocab-1-7",
+        "classification": {
+          "systems": [],
+          "regions": [
+            "lower"
+          ]
+        }
+      },
+      {
+        "group": "vocab-1",
+        "key": "vocab-1-11",
+        "classification": {
+          "systems": [],
+          "regions": [
+            "lower"
+          ]
+        }
+      },
+      {
+        "group": "netter2-l",
+        "key": "netter2-l-5",
+        "classification": {
+          "systems": [],
+          "regions": [
+            "lower"
+          ]
+        }
+      },
+      {
+        "group": "netter2-l",
+        "key": "netter2-l-6",
+        "classification": {
+          "systems": [],
+          "regions": [
+            "lower"
+          ]
+        }
+      },
+      {
+        "group": "netter2-l",
+        "key": "netter2-l-7",
+        "classification": {
+          "systems": [],
+          "regions": [
+            "lower"
+          ]
+        }
+      }
+    ],
+    "notes": [
+      "Vùng vai sau gồm vùng trên vai, giữa hai xương vai, vùng vai và dưới vai.",
+      "Vùng thắt lưng và vùng cùng nằm ở phần dưới của lưng.",
+      "Hố khoeo nằm phía sau gối; vùng gót và mu chân là các vùng khác nhau."
+    ],
+    "source": {
+      "edition": "Netter 7e (2019)",
+      "pdfPage": 35,
+      "plate": "3",
+      "sourceLabels": 27,
+      "importedRows": 15,
+      "linkedRows": 12,
+      "labelMap": [
+        {
+          "label": "Parietal",
+          "key": "netter3-h-0",
+          "kind": "new"
+        },
+        {
+          "label": "Occipital",
+          "key": "netter3-h-1",
+          "kind": "new"
+        },
+        {
+          "label": "Temporal",
+          "key": "netter2-h-0",
+          "kind": "linked"
+        },
+        {
+          "label": "Posterior cervical",
+          "key": "netter3-h-2",
+          "kind": "new"
+        },
+        {
+          "label": "Sternocleidomastoid",
+          "key": "netter2-h-8",
+          "kind": "linked"
+        },
+        {
+          "label": "Suprascapular",
+          "key": "netter3-b-0",
+          "kind": "new"
+        },
+        {
+          "label": "Interscapular",
+          "key": "netter3-b-1",
+          "kind": "new"
+        },
+        {
+          "label": "Deltoid",
+          "key": "netter2-u-0",
+          "kind": "linked"
+        },
+        {
+          "label": "Infrascapular",
+          "key": "netter3-b-2",
+          "kind": "new"
+        },
+        {
+          "label": "Scapular",
+          "key": "netter3-b-3",
+          "kind": "new"
+        },
+        {
+          "label": "Lateral pectoral",
+          "key": "netter3-t-0",
+          "kind": "new"
+        },
+        {
+          "label": "Posterior brachial",
+          "key": "netter2-u-2",
+          "kind": "linked"
+        },
+        {
+          "label": "Hypochondriac",
+          "key": "netter2-a-0",
+          "kind": "linked"
+        },
+        {
+          "label": "Lumbar",
+          "key": "netter2-a-3",
+          "kind": "linked"
+        },
+        {
+          "label": "Posterior of elbow",
+          "key": "netter3-u-0",
+          "kind": "new"
+        },
+        {
+          "label": "Vertebral",
+          "key": "netter3-b-4",
+          "kind": "new"
+        },
+        {
+          "label": "Posterior antebrachial",
+          "key": "netter2-u-7",
+          "kind": "linked"
+        },
+        {
+          "label": "Dorsum of the hand",
+          "key": "netter3-u-1",
+          "kind": "new"
+        },
+        {
+          "label": "Gluteal",
+          "key": "vocab-1-7",
+          "kind": "linked"
+        },
+        {
+          "label": "Sacral",
+          "key": "netter3-b-5",
+          "kind": "new"
+        },
+        {
+          "label": "Anal",
+          "key": "netter3-p-0",
+          "kind": "new"
+        },
+        {
+          "label": "Posterior femoral",
+          "key": "netter3-l-0",
+          "kind": "new"
+        },
+        {
+          "label": "Posterior knee",
+          "key": "netter3-l-1",
+          "kind": "new"
+        },
+        {
+          "label": "Popliteal fossa",
+          "key": "vocab-1-11",
+          "kind": "linked"
+        },
+        {
+          "label": "Posterior leg",
+          "key": "netter2-l-5",
+          "kind": "linked"
+        },
+        {
+          "label": "Calcaneal",
+          "key": "netter2-l-6",
+          "kind": "linked"
+        },
+        {
+          "label": "Dorsum of the foot",
+          "key": "netter2-l-7",
+          "kind": "linked"
+        }
+      ],
+      "translationStatus": "draft",
+      "externalTerminologyReferences": [
+        "https://www.pref.yamagata.jp/documents/1025/08tebiki.pdf",
+        "https://hosho.ees.hokudai.ac.jp/tsuyu/top/dct/hanatomy-j.html"
+      ]
     },
     "notePolicy": "anatomy-only-v1"
   }

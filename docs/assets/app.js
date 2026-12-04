@@ -62,7 +62,7 @@ function renderClassification(){
    const own=t.groups.filter(g=>g.multilingual).flatMap(g=>g.rows.map((r,i)=>({t,g,r,key:g.id+'-'+i,c:g.classification?.[i]??{systems:[],regions:[]}})));
    const linked=t.linkedRows||[];
    const linkedGroup={id:t.id+'-linked',title:'Cấu trúc tham chiếu từ Plate khác',headers:['English','Kanji / Kana','Hiragana','Romaji','Korean (Hangul)','Korean Romanization','Chinese (Hanzi)','Pinyin','Hán Việt','Hindi (Latin)'],multilingual:true};
-   const refs=linked.flatMap(ref=>{const src=groupMap.get(ref.group);if(!src)return [];const ix=Number(ref.key.slice(src.id.length+1));return src.rows[ix]?[{t,g:linkedGroup,r:primaryColumns.map(h=>src.rows[ix][src.headers.indexOf(h)]||''),key:ref.key,c:src.classification?.[ix]??{systems:[],regions:[]}}]:[];});
+   const refs=linked.flatMap(ref=>{const src=groupMap.get(ref.group);if(!src)return [];const ix=Number(ref.key.slice(src.id.length+1));return src.rows[ix]?[{t,g:linkedGroup,r:primaryColumns.map(h=>src.rows[ix][src.headers.indexOf(h)]||''),key:ref.key,c:ref.classification??src.classification?.[ix]??{systems:[],regions:[]}}]:[];});
    return [...own,...refs];
  });
  header({title:axis==='systems'?'Hệ cơ quan':'Phân vùng',desc:'Chọn danh mục → chọn Plate. Có thể xem riêng các cấu trúc phù hợp hoặc mở toàn bộ Plate. Các bản ghi gốc được dùng chung.'});
@@ -176,7 +176,7 @@ function flashRecords(){
  const record=(t,g,r,i)=>({topic:t.id,key:g.id+'-'+i,row:primaryColumns.map(h=>r[g.headers.indexOf(h)]||''),c:g.classification?.[i]||{systems:[],regions:[]}});
  return data.flatMap(t=>{
  const own=t.groups.filter(g=>g.multilingual).flatMap(g=>g.rows.map((r,i)=>record(t,g,r,i)));
- const linked=(t.linkedRows||[]).flatMap(ref=>{const g=groupMap.get(ref.group);if(!g?.multilingual)return [];const i=Number(ref.key.slice(g.id.length+1));return g.rows[i]?[record(t,g,g.rows[i],i)]:[];});
+ const linked=(t.linkedRows||[]).flatMap(ref=>{const g=groupMap.get(ref.group);if(!g?.multilingual)return [];const i=Number(ref.key.slice(g.id.length+1));return g.rows[i]?[{...record(t,g,g.rows[i],i),c:ref.classification??g.classification?.[i]??{systems:[],regions:[]}}]:[];});
  return [...own,...linked];
  });
 }

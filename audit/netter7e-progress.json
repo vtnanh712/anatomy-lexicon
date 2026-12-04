@@ -5,7 +5,7 @@
   "plate_bonus": 117,
   "read_text_extraction_errors": 0,
   "scope": "Page-by-page inventory and incremental vocabulary import; no source PDF or illustrations published. Front matter checked for page type only, not full scholarly content review. Translation drafts require verification.",
-  "next_pdf_page": 34,
+  "next_pdf_page": 36,
   "pages": [
     {
       "pdf_page": 1,
@@ -179,12 +179,22 @@
     {
       "pdf_page": 34,
       "type": "plate",
-      "status": "pending"
+      "status": "imported_draft",
+      "plate": "2",
+      "labels": 39,
+      "rows_added": 38,
+      "linked_existing": 1,
+      "reviewed_text_and_image": true
     },
     {
       "pdf_page": 35,
       "type": "plate",
-      "status": "pending"
+      "status": "imported_draft",
+      "plate": "3",
+      "labels": 27,
+      "rows_added": 15,
+      "linked_existing": 12,
+      "reviewed_text_and_image": true
     },
     {
       "pdf_page": 36,
