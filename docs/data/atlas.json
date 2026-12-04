@@ -1,0 +1,4809 @@
+[
+  {
+    "id": "arm",
+    "label": "422 · Cánh tay sau",
+    "title": "Cơ vùng cánh tay – mặt sau",
+    "jp": "上腕の筋・後面",
+    "reading": "じょうわんのきん・こうめん · Jōwan no kin – Kōmen",
+    "desc": "Netter Plate 422 · Muscles of Arm: Posterior Views",
+    "groups": [
+      {
+        "title": "Cơ – Muscles",
+        "headers": [
+          "English",
+          "Kanji / Kana",
+          "Hiragana",
+          "Romaji",
+          "Korean (Hangul)",
+          "Korean Romanization",
+          "Chinese (Hanzi)",
+          "Pinyin"
+        ],
+        "rows": [
+          [
+            "Supraspinatus muscle",
+            "棘上筋",
+            "きょくじょうきん",
+            "Kyokujōkin",
+            "가시위근",
+            "gasiwigeun",
+            "冈上肌",
+            "gāng shàng jī"
+          ],
+          [
+            "Infraspinatus muscle",
+            "棘下筋",
+            "きょくかきん",
+            "Kyokukakin",
+            "가시아래근",
+            "gasiaeraegeun",
+            "冈下肌",
+            "gāng xià jī"
+          ],
+          [
+            "Teres minor muscle",
+            "小円筋",
+            "しょうえんきん",
+            "Shōenkin",
+            "작은원근",
+            "jageunwongeun",
+            "小圆肌",
+            "xiǎo yuán jī"
+          ],
+          [
+            "Teres major muscle",
+            "大円筋",
+            "だいえんきん",
+            "Daienkin",
+            "큰원근",
+            "keunwongeun",
+            "大圆肌",
+            "dà yuán jī"
+          ],
+          [
+            "Deltoid muscle",
+            "三角筋",
+            "さんかくきん",
+            "Sankakukin",
+            "어깨세모근",
+            "eokkaesemogeun",
+            "三角肌",
+            "sān jiǎo jī"
+          ],
+          [
+            "Triceps brachii muscle",
+            "上腕三頭筋",
+            "じょうわんさんとうきん",
+            "Jōwan santōkin",
+            "위팔세갈래근",
+            "wipalsegallaegeun",
+            "肱三头肌",
+            "gōng sān tóu jī"
+          ],
+          [
+            "Long head",
+            "長頭",
+            "ちょうとう",
+            "Chōtō",
+            "긴갈래",
+            "gingallae",
+            "长头",
+            "cháng tóu"
+          ],
+          [
+            "Lateral head",
+            "外側頭",
+            "がいそくとう",
+            "Gaisokutō",
+            "가쪽갈래",
+            "gajjokgallae",
+            "外侧头",
+            "wài cè tóu"
+          ],
+          [
+            "Medial head",
+            "内側頭",
+            "ないそくとう",
+            "Naisokutō",
+            "안쪽갈래",
+            "anjjokgallae",
+            "内侧头",
+            "nèi cè tóu"
+          ],
+          [
+            "Brachioradialis muscle",
+            "腕橈骨筋",
+            "わんとうこつきん",
+            "Wantōkotsukin",
+            "위팔노근",
+            "wipallogeun",
+            "肱桡肌",
+            "gōng ráo jī"
+          ],
+          [
+            "Anconeus muscle",
+            "肘筋",
+            "ちゅうきん",
+            "Chūkin",
+            "팔꿈치근",
+            "palkkumchigeun",
+            "肘肌",
+            "zhǒu jī"
+          ],
+          [
+            "Flexor carpi ulnaris muscle",
+            "尺側手根屈筋",
+            "しゃくそくしゅこんくっきん",
+            "Shakusoku shukon kukkin",
+            "자쪽손목굽힘근",
+            "jajjoksonmokgupimgeun",
+            "尺侧腕屈肌",
+            "chǐ cè wàn qū jī"
+          ],
+          [
+            "Extensor carpi radialis longus muscle",
+            "長橈側手根伸筋",
+            "ちょうとうそくしゅこんしんきん",
+            "Chōtōsoku shukon shinkin",
+            "긴노쪽손목폄근",
+            "ginnojjoksonmokpyeomgeun",
+            "桡侧腕长伸肌",
+            "ráo cè wàn cháng shēn jī"
+          ],
+          [
+            "Extensor carpi radialis brevis muscle",
+            "短橈側手根伸筋",
+            "たんとうそくしゅこんしんきん",
+            "Tantōsoku shukon shinkin",
+            "짧은노쪽손목폄근",
+            "jjalbeunnojjoksonmokpyeomgeun",
+            "桡侧腕短伸肌",
+            "ráo cè wàn duǎn shēn jī"
+          ],
+          [
+            "Extensor carpi ulnaris muscle",
+            "尺側手根伸筋",
+            "しゃくそくしゅこんしんきん",
+            "Shakusoku shukon shinkin",
+            "자쪽손목폄근",
+            "jajjoksonmokpyeomgeun",
+            "尺侧腕伸肌",
+            "chǐ cè wàn shēn jī"
+          ],
+          [
+            "Extensor digitorum muscle",
+            "総指伸筋",
+            "そうししんきん",
+            "Sōshi shinkin",
+            "손가락폄근",
+            "songarakpyeomgeun",
+            "指伸肌",
+            "zhǐ shēn jī"
+          ]
+        ],
+        "id": "arm-0",
+        "multilingual": true,
+        "koStatus": "draft"
+      },
+      {
+        "title": "Động mạch – Arteries",
+        "headers": [
+          "English",
+          "Kanji / Kana",
+          "Hiragana",
+          "Romaji",
+          "Korean (Hangul)",
+          "Korean Romanization",
+          "Chinese (Hanzi)",
+          "Pinyin"
+        ],
+        "rows": [
+          [
+            "Posterior circumflex humeral artery",
+            "後上腕回旋動脈",
+            "こうじょうわんかいせんどうみゃく",
+            "Kōjōwan kaisen dōmyaku",
+            "뒤위팔휘돌이동맥",
+            "dwiwipalhwidoridongmaek",
+            "旋肱后动脉",
+            "xuán gōng hòu dòng mài"
+          ],
+          [
+            "Profunda brachii artery (deep brachial artery)",
+            "上腕深動脈",
+            "じょうわんしんどうみゃく",
+            "Jōwan shin dōmyaku",
+            "깊은위팔동맥",
+            "gipeunwipaldongmaek",
+            "肱深动脉",
+            "gōng shēn dòng mài"
+          ],
+          [
+            "Middle collateral artery",
+            "中側副動脈",
+            "ちゅうそくふくどうみゃく",
+            "Chū sokufuku dōmyaku",
+            "중간곁동맥",
+            "junggangyeotdongmaek",
+            "中副动脉",
+            "zhōng fù dòng mài"
+          ],
+          [
+            "Radial collateral artery",
+            "橈側側副動脈",
+            "とうそくそくふくどうみゃく",
+            "Tōsoku sokufuku dōmyaku",
+            "노쪽곁동맥",
+            "nojjokgyeotdongmaek",
+            "桡侧副动脉",
+            "ráo cè fù dòng mài"
+          ]
+        ],
+        "id": "arm-1",
+        "multilingual": true,
+        "koStatus": "draft"
+      },
+      {
+        "title": "Thần kinh – Nerves",
+        "headers": [
+          "English",
+          "Kanji / Kana",
+          "Hiragana",
+          "Romaji",
+          "Korean (Hangul)",
+          "Korean Romanization",
+          "Chinese (Hanzi)",
+          "Pinyin"
+        ],
+        "rows": [
+          [
+            "Axillary nerve",
+            "腋窩神経",
+            "えきかしんけい",
+            "Ekika shinkei",
+            "겨드랑신경",
+            "gyeodeurangsingyeong",
+            "腋神经",
+            "yè shén jīng"
+          ],
+          [
+            "Radial nerve",
+            "橈骨神経",
+            "とうこつしんけい",
+            "Tōkotsu shinkei",
+            "노신경",
+            "nosin-gyeong",
+            "桡神经",
+            "ráo shén jīng"
+          ],
+          [
+            "Ulnar nerve",
+            "尺骨神経",
+            "しゃっこつしんけい",
+            "Shakkotsu shinkei",
+            "자신경",
+            "jasingyeong",
+            "尺神经",
+            "chǐ shén jīng"
+          ],
+          [
+            "Superior lateral brachial cutaneous nerve",
+            "上外側上腕皮神経",
+            "じょうがいそくじょうわんひしんけい",
+            "Jōgaisoku jōwan hi shinkei",
+            "위가쪽위팔피부신경",
+            "wigajjogwipalpibusingyeong",
+            "臂外侧上皮神经",
+            "bì wài cè shàng pí shén jīng"
+          ],
+          [
+            "Inferior lateral brachial cutaneous nerve",
+            "下外側上腕皮神経",
+            "かがいそくじょうわんひしんけい",
+            "Kagaisoku jōwan hi shinkei",
+            "아래가쪽위팔피부신경",
+            "araegajjogwipalpibusingyeong",
+            "臂外侧下皮神经",
+            "bì wài cè xià pí shén jīng"
+          ],
+          [
+            "Posterior brachial cutaneous nerve",
+            "後上腕皮神経",
+            "こうじょうわんひしんけい",
+            "Kōjōwan hi shinkei",
+            "뒤위팔피부신경",
+            "dwiwipalpibusingyeong",
+            "臂后皮神经",
+            "bì hòu pí shén jīng"
+          ],
+          [
+            "Posterior antebrachial cutaneous nerve",
+            "後前腕皮神経",
+            "こうぜんわんひしんけい",
+            "Kōzenwan hi shinkei",
+            "뒤아래팔피부신경",
+            "dwiaraepalpibusingyeong",
+            "前臂后皮神经",
+            "qián bì hòu pí shén jīng"
+          ],
+          [
+            "Radial nerve branch to anconeus muscle and medial head of triceps brachii muscle",
+            "肘筋および上腕三頭筋内側頭への橈骨神経枝",
+            "ちゅうきんおよびじょうわんさんとうきんないそくとうへのとうこつしんけいし",
+            "Chūkin oyobi jōwan santōkin naisokutō e no tōkotsu shinkeishi",
+            "팔꿈치근과 위팔세갈래근 안쪽갈래로 가는 노신경 가지",
+            "palkkumchigeungwa wipalsegallaegeun anjjokgallaero ganeun nosingyeong gaji",
+            "桡神经至肘肌和肱三头肌内侧头的肌支",
+            "ráo shén jīng zhì zhǒu jī hé gōng sān tóu jī nèi cè tóu de jī zhī"
+          ]
+        ],
+        "id": "arm-2",
+        "multilingual": true,
+        "koStatus": "draft"
+      },
+      {
+        "title": "Xương và mốc xương",
+        "headers": [
+          "English",
+          "Kanji / Kana",
+          "Hiragana",
+          "Romaji",
+          "Korean (Hangul)",
+          "Korean Romanization",
+          "Chinese (Hanzi)",
+          "Pinyin"
+        ],
+        "rows": [
+          [
+            "Humerus",
+            "上腕骨",
+            "じょうわんこつ",
+            "Jōwankotsu",
+            "위팔뼈",
+            "wipalppyeo",
+            "肱骨",
+            "gōng gǔ"
+          ],
+          [
+            "Ulna",
+            "尺骨",
+            "しゃっこつ",
+            "Shakkotsu",
+            "자뼈",
+            "jappyeo",
+            "尺骨",
+            "chǐ gǔ"
+          ],
+          [
+            "Medial epicondyle of humerus",
+            "上腕骨内側上顆",
+            "じょうわんこつないそくじょうか",
+            "Jōwankotsu naisoku jōka",
+            "위팔뼈 안쪽위관절융기",
+            "wipalppyeo anjjogwigwanjeoryunggi",
+            "肱骨内上髁",
+            "gōng gǔ nèi shàng kē"
+          ],
+          [
+            "Lateral epicondyle of humerus",
+            "上腕骨外側上顆",
+            "じょうわんこつがいそくじょうか",
+            "Jōwankotsu gaisoku jōka",
+            "위팔뼈 가쪽위관절융기",
+            "wipalppyeo gajjogwigwanjeoryunggi",
+            "肱骨外上髁",
+            "gōng gǔ wài shàng kē"
+          ],
+          [
+            "Olecranon of ulna",
+            "尺骨肘頭",
+            "しゃっこつちゅうとう",
+            "Shakkotsu chūtō",
+            "팔꿈치머리",
+            "palkkumchimeori",
+            "尺骨鹰嘴",
+            "chǐ gǔ yīng zuǐ"
+          ]
+        ],
+        "id": "arm-3",
+        "multilingual": true,
+        "koStatus": "draft"
+      },
+      {
+        "title": "Gân, vách gian cơ và bao khớp",
+        "headers": [
+          "English",
+          "Kanji / Kana",
+          "Hiragana",
+          "Romaji",
+          "Korean (Hangul)",
+          "Korean Romanization",
+          "Chinese (Hanzi)",
+          "Pinyin"
+        ],
+        "rows": [
+          [
+            "Tendon",
+            "腱",
+            "けん",
+            "Ken",
+            "힘줄",
+            "himjul",
+            "肌腱",
+            "jī jiàn"
+          ],
+          [
+            "Triceps brachii tendon",
+            "上腕三頭筋腱",
+            "じょうわんさんとうきんけん",
+            "Jōwan santōkinken",
+            "위팔세갈래근 힘줄",
+            "wipalsegallaegeun himjul",
+            "肱三头肌腱",
+            "gōng sān tóu jī jiàn"
+          ],
+          [
+            "Supraspinatus tendon",
+            "棘上筋腱",
+            "きょくじょうきんけん",
+            "Kyokujōkinken",
+            "가시위근 힘줄",
+            "gasiwigeun himjul",
+            "冈上肌腱",
+            "gāng shàng jī jiàn"
+          ],
+          [
+            "Infraspinatus tendon",
+            "棘下筋腱",
+            "きょくかきんけん",
+            "Kyokukakinken",
+            "가시아래근 힘줄",
+            "gasiaraegeun himjul",
+            "冈下肌腱",
+            "gāng xià jī jiàn"
+          ],
+          [
+            "Teres minor tendon",
+            "小円筋腱",
+            "しょうえんきんけん",
+            "Shōenkinken",
+            "작은원근 힘줄",
+            "jageunwongeun himjul",
+            "小圆肌腱",
+            "xiǎo yuán jī jiàn"
+          ],
+          [
+            "Teres major muscle and tendon",
+            "大円筋とその腱",
+            "だいえんきんとそのけん",
+            "Daienkin to sono ken",
+            "큰원근과 그 힘줄",
+            "keunwongeungwa geu himjul",
+            "大圆肌及其肌腱",
+            "dà yuán jī jí qí jī jiàn"
+          ],
+          [
+            "Medial intermuscular septum",
+            "内側上腕筋間中隔",
+            "ないそくじょうわんきんかんちゅうかく",
+            "Naisoku jōwan kinkan chūkaku",
+            "위팔 안쪽근육사이막",
+            "wipal anjjokgeunyuksaimak",
+            "臂内侧肌间隔",
+            "bì nèi cè jī jiān gé"
+          ],
+          [
+            "Lateral intermuscular septum",
+            "外側上腕筋間中隔",
+            "がいそくじょうわんきんかんちゅうかく",
+            "Gaisoku jōwan kinkan chūkaku",
+            "위팔 가쪽근육사이막",
+            "wipal gajjokgeunyuksaimak",
+            "臂外侧肌间隔",
+            "bì wài cè jī jiān gé"
+          ],
+          [
+            "Capsule of glenohumeral joint",
+            "肩関節包",
+            "けんかんせつほう",
+            "Ken kansetsuhō",
+            "어깨관절 관절주머니",
+            "eokkaegwanjeol gwanjeoljumeoni",
+            "肩关节囊",
+            "jiān guān jié náng"
+          ]
+        ],
+        "id": "arm-4",
+        "multilingual": true,
+        "koStatus": "draft"
+      }
+    ],
+    "notes": [
+      "Động mạch cánh tay sâu đi tùy hành với thần kinh quay; hai nhánh tận điển hình: radial collateral artery và middle collateral artery."
+    ]
+  },
+  {
+    "id": "hip",
+    "label": "485 · Mông – đùi sau",
+    "title": "Cơ vùng mông và đùi – mặt sau",
+    "jp": "殿部と大腿の筋・後面",
+    "reading": "でんぶとだいたいのきん・こうめん · Denbu to daitai no kin – Kōmen",
+    "desc": "Netter Plate 485 · Muscles of Hip and Thigh: Posterior Views",
+    "groups": [
+      {
+        "title": "Cơ vùng mông",
+        "headers": [
+          "English",
+          "Kanji / Kana",
+          "Hiragana",
+          "Romaji",
+          "Korean (Hangul)",
+          "Korean Romanization",
+          "Chinese (Hanzi)",
+          "Pinyin"
+        ],
+        "rows": [
+          [
+            "Gluteus maximus",
+            "大殿筋",
+            "だいでんきん",
+            "Daidenkin",
+            "큰볼기근",
+            "keunbolgigeun",
+            "臀大肌",
+            "tún dà jī"
+          ],
+          [
+            "Gluteus medius",
+            "中殿筋",
+            "ちゅうでんきん",
+            "Chūdenkin",
+            "중간볼기근",
+            "jungganbolgigeun",
+            "臀中肌",
+            "tún zhōng jī"
+          ],
+          [
+            "Gluteus minimus",
+            "小殿筋",
+            "しょうでんきん",
+            "Shōdenkin",
+            "작은볼기근",
+            "jageunbolgigeun",
+            "臀小肌",
+            "tún xiǎo jī"
+          ],
+          [
+            "Piriformis",
+            "梨状筋",
+            "りじょうきん",
+            "Rijōkin",
+            "궁둥구멍근",
+            "gungdunggumeonggeun",
+            "梨状肌",
+            "lí zhuàng jī"
+          ],
+          [
+            "Superior gemellus",
+            "上双子筋",
+            "じょうそうしきん",
+            "Jōsōshikin",
+            "위쌍둥이근",
+            "wissangdungigeun",
+            "上孖肌",
+            "shàng zī jī"
+          ],
+          [
+            "Obturator internus",
+            "内閉鎖筋",
+            "ないへいさきん",
+            "Naiheisakin",
+            "속폐쇄근",
+            "sokpyeswaegeun",
+            "闭孔内肌",
+            "bì kǒng nèi jī"
+          ],
+          [
+            "Inferior gemellus",
+            "下双子筋",
+            "かそうしきん",
+            "Kasōshikin",
+            "아래쌍둥이근",
+            "araessangdungigeun",
+            "下孖肌",
+            "xià zī jī"
+          ],
+          [
+            "Quadratus femoris",
+            "大腿方形筋",
+            "だいたいほうけいきん",
+            "Daitai hōkeikin",
+            "넙다리네모근",
+            "neopdarinemogeun",
+            "股方肌",
+            "gǔ fāng jī"
+          ]
+        ],
+        "id": "hip-0",
+        "multilingual": true,
+        "koStatus": "draft"
+      },
+      {
+        "title": "Cơ vùng đùi",
+        "headers": [
+          "English",
+          "Kanji / Kana",
+          "Hiragana",
+          "Romaji",
+          "Korean (Hangul)",
+          "Korean Romanization",
+          "Chinese (Hanzi)",
+          "Pinyin"
+        ],
+        "rows": [
+          [
+            "Biceps femoris",
+            "大腿二頭筋",
+            "だいたいにとうきん",
+            "Daitai nitōkin",
+            "넙다리두갈래근",
+            "neopdaridugallaegeun",
+            "股二头肌",
+            "gǔ èr tóu jī"
+          ],
+          [
+            "Long head",
+            "長頭",
+            "ちょうとう",
+            "Chōtō",
+            "긴갈래",
+            "gingallae",
+            "长头",
+            "cháng tóu"
+          ],
+          [
+            "Short head",
+            "短頭",
+            "たんとう",
+            "Tantō",
+            "짧은갈래",
+            "jjalbeungallae",
+            "短头",
+            "duǎn tóu"
+          ],
+          [
+            "Semitendinosus",
+            "半腱様筋",
+            "はんけんようきん",
+            "Hanken'yōkin",
+            "반힘줄근",
+            "banhimjulgeun",
+            "半腱肌",
+            "bàn jiàn jī"
+          ],
+          [
+            "Semimembranosus",
+            "半膜様筋",
+            "はんまくようきん",
+            "Hanmakuyōkin",
+            "반막근",
+            "banmakgeun",
+            "半膜肌",
+            "bàn mó jī"
+          ],
+          [
+            "Adductor magnus",
+            "大内転筋",
+            "だいないてんきん",
+            "Dainaitenkin",
+            "큰모음근",
+            "keunmoeumgeun",
+            "大收肌",
+            "dà shōu jī"
+          ],
+          [
+            "Adductor minimus part of adductor magnus",
+            "大内転筋の小内転筋部",
+            "だいないてんきんのしょうないてんきんぶ",
+            "Dainaitenkin no shōnaitenkinbu",
+            "큰모음근의 작은모음근 부분",
+            "keunmoeumgeunui jageunmoeumgeun bubun",
+            "大收肌小收肌部",
+            "dà shōu jī xiǎo shōu jī bù"
+          ],
+          [
+            "Gracilis",
+            "薄筋",
+            "はっきん",
+            "Hakkin",
+            "두덩정강근",
+            "dudeongjeongganggeun",
+            "股薄肌",
+            "gǔ bó jī"
+          ],
+          [
+            "Sartorius",
+            "縫工筋",
+            "ほうこうきん",
+            "Hōkōkin",
+            "넙다리빗근",
+            "neopdaribitgeun",
+            "缝匠肌",
+            "féng jiàng jī"
+          ]
+        ],
+        "id": "hip-1",
+        "multilingual": true,
+        "koStatus": "draft"
+      },
+      {
+        "title": "Cơ vùng cẳng chân",
+        "headers": [
+          "English",
+          "Kanji / Kana",
+          "Hiragana",
+          "Romaji",
+          "Korean (Hangul)",
+          "Korean Romanization",
+          "Chinese (Hanzi)",
+          "Pinyin"
+        ],
+        "rows": [
+          [
+            "Gastrocnemius",
+            "腓腹筋",
+            "ひふくきん",
+            "Hifukukin",
+            "장딴지근",
+            "jangttanjigeun",
+            "腓肠肌",
+            "féi cháng jī"
+          ],
+          [
+            "Medial head",
+            "内側頭",
+            "ないそくとう",
+            "Naisokutō",
+            "안쪽갈래",
+            "anjjokgallae",
+            "内侧头",
+            "nèi cè tóu"
+          ],
+          [
+            "Lateral head",
+            "外側頭",
+            "がいそくとう",
+            "Gaisokutō",
+            "가쪽갈래",
+            "gajjokgallae",
+            "外侧头",
+            "wài cè tóu"
+          ],
+          [
+            "Soleus",
+            "ヒラメ筋",
+            "ひらめきん",
+            "Hiramekin",
+            "가자미근",
+            "gajamigeun",
+            "比目鱼肌",
+            "bǐ mù yú jī"
+          ],
+          [
+            "Plantaris",
+            "足底筋",
+            "そくていきん",
+            "Sokuteikin",
+            "장딴지빗근",
+            "jangttanjibitgeun",
+            "跖肌",
+            "zhí jī"
+          ],
+          [
+            "Popliteus",
+            "膝窩筋",
+            "しつかきん",
+            "Shitsukakin",
+            "오금근",
+            "ogeumgeun",
+            "腘肌",
+            "guó jī"
+          ]
+        ],
+        "id": "hip-2",
+        "multilingual": true,
+        "koStatus": "draft"
+      },
+      {
+        "title": "Thần kinh",
+        "headers": [
+          "English",
+          "Kanji / Kana",
+          "Hiragana",
+          "Romaji",
+          "Korean (Hangul)",
+          "Korean Romanization",
+          "Chinese (Hanzi)",
+          "Pinyin"
+        ],
+        "rows": [
+          [
+            "Sciatic nerve",
+            "坐骨神経",
+            "ざこつしんけい",
+            "Zakotsu shinkei",
+            "궁둥신경",
+            "gungdungsingyeong",
+            "坐骨神经",
+            "zuò gǔ shén jīng"
+          ],
+          [
+            "Tibial nerve",
+            "脛骨神経",
+            "けいこつしんけい",
+            "Keikotsu shinkei",
+            "정강신경",
+            "jeonggangsingyeong",
+            "胫神经",
+            "jìng shén jīng"
+          ],
+          [
+            "Common fibular nerve",
+            "総腓骨神経",
+            "そうひこつしんけい",
+            "Sōhikotsu shinkei",
+            "온종아리신경",
+            "onjongarisingyeong",
+            "腓总神经",
+            "féi zǒng shén jīng"
+          ]
+        ],
+        "id": "hip-3",
+        "multilingual": true,
+        "koStatus": "draft"
+      },
+      {
+        "title": "Mạch máu",
+        "headers": [
+          "English",
+          "Kanji / Kana",
+          "Hiragana",
+          "Romaji",
+          "Korean (Hangul)",
+          "Korean Romanization",
+          "Chinese (Hanzi)",
+          "Pinyin"
+        ],
+        "rows": [
+          [
+            "Popliteal vessels",
+            "膝窩血管",
+            "しつかけっかん",
+            "Shitsuka kekkan",
+            "오금혈관",
+            "ogeumhyeolgwan",
+            "腘血管",
+            "guó xuè guǎn"
+          ],
+          [
+            "Popliteal artery",
+            "膝窩動脈",
+            "しつかどうみゃく",
+            "Shitsuka dōmyaku",
+            "오금동맥",
+            "ogeumdongmaek",
+            "腘动脉",
+            "guó dòng mài"
+          ],
+          [
+            "Popliteal vein",
+            "膝窩静脈",
+            "しつかじょうみゃく",
+            "Shitsuka jōmyaku",
+            "오금정맥",
+            "ogeumjeongmaek",
+            "腘静脉",
+            "guó jìng mài"
+          ],
+          [
+            "Popliteal vessels and tibial nerve",
+            "膝窩血管と脛骨神経",
+            "しつかけっかんとけいこつしんけい",
+            "Shitsuka kekkan to keikotsu shinkei",
+            "오금혈관과 정강신경",
+            "ogeumhyeolgwangwa jeonggangsingyeong",
+            "腘血管及胫神经",
+            "guó xuè guǎn jí jìng shén jīng"
+          ]
+        ],
+        "id": "hip-4",
+        "multilingual": true,
+        "koStatus": "draft"
+      },
+      {
+        "title": "Xương và mốc xương",
+        "headers": [
+          "English",
+          "Kanji / Kana",
+          "Hiragana",
+          "Romaji",
+          "Korean (Hangul)",
+          "Korean Romanization",
+          "Chinese (Hanzi)",
+          "Pinyin"
+        ],
+        "rows": [
+          [
+            "Iliac crest",
+            "腸骨稜",
+            "ちょうこつりょう",
+            "Chōkotsuryō",
+            "엉덩뼈능선",
+            "eongdeongppyeoneungseon",
+            "髂嵴",
+            "qià jǐ"
+          ],
+          [
+            "Ischial tuberosity",
+            "坐骨結節",
+            "ざこつけっせつ",
+            "Zakotsu kessetsu",
+            "궁둥뼈결절",
+            "gungdungppyeogyeoljeol",
+            "坐骨结节",
+            "zuò gǔ jié jié"
+          ],
+          [
+            "Greater trochanter",
+            "大転子",
+            "だいてんし",
+            "Daitenshi",
+            "큰돌기",
+            "keundolgi",
+            "股骨大转子",
+            "gǔ gǔ dà zhuǎn zǐ"
+          ]
+        ],
+        "id": "hip-5",
+        "multilingual": true,
+        "koStatus": "draft"
+      },
+      {
+        "title": "Dây chằng, mạc và gân",
+        "headers": [
+          "English",
+          "Kanji / Kana",
+          "Hiragana",
+          "Romaji",
+          "Korean (Hangul)",
+          "Korean Romanization",
+          "Chinese (Hanzi)",
+          "Pinyin"
+        ],
+        "rows": [
+          [
+            "Sacrospinous ligament",
+            "仙棘靱帯",
+            "せんきょくじんたい",
+            "Senkyoku jintai",
+            "엉치가시인대",
+            "eongchigasiindae",
+            "骶棘韧带",
+            "dǐ jí rèn dài"
+          ],
+          [
+            "Sacrotuberous ligament",
+            "仙結節靱帯",
+            "せんけっせつじんたい",
+            "Senkessetsu jintai",
+            "엉치결절인대",
+            "eongchigyeoljeorindae",
+            "骶结节韧带",
+            "dǐ jié jié rèn dài"
+          ],
+          [
+            "Iliotibial tract",
+            "腸脛靱帯",
+            "ちょうけいじんたい",
+            "Chōkei jintai",
+            "엉덩정강근막띠",
+            "eongdeongjeongganggeunmaktti",
+            "髂胫束",
+            "qià jìng shù"
+          ],
+          [
+            "Gluteal aponeurosis",
+            "殿筋腱膜",
+            "でんきんけんまく",
+            "Denkin kenmaku",
+            "볼기근 널힘줄",
+            "bolgigeun neolhimjul",
+            "臀肌腱膜",
+            "tún jī jiàn mó"
+          ],
+          [
+            "Gluteal aponeurosis over gluteus medius",
+            "中殿筋を覆う殿筋腱膜",
+            "ちゅうでんきんをおおうでんきんけんまく",
+            "Chūdenkin o ōu denkin kenmaku",
+            "중간볼기근을 덮는 볼기근 널힘줄",
+            "jungganbolgigeuneul deomneun bolgigeun neolhimjul",
+            "覆盖臀中肌的臀肌腱膜",
+            "fù gài tún zhōng jī de tún jī jiàn mó"
+          ],
+          [
+            "Tendinous arch of soleus",
+            "ヒラメ筋腱弓",
+            "ひらめきんけんきゅう",
+            "Hiramekin kenkyū",
+            "가자미근 힘줄활",
+            "gajamigeun himjulhwal",
+            "比目鱼肌腱弓",
+            "bǐ mù yú jī jiàn gōng"
+          ],
+          [
+            "Plantaris tendon (cut)",
+            "足底筋腱（切断）",
+            "そくていきんけん（せつだん）",
+            "Sokuteikin ken (setsudan)",
+            "장딴지빗근 힘줄（절단）",
+            "jangttanjibitgeun himjul（jeoldan）",
+            "跖肌腱（切断）",
+            "zhí jī jiàn (qiē duàn)"
+          ]
+        ],
+        "id": "hip-6",
+        "multilingual": true,
+        "koStatus": "draft"
+      }
+    ],
+    "notes": [
+      "Nhóm cơ mông: 大 (lớn), 中 (giữa), 小 (nhỏ). Nhóm hamstrings: 大腿二頭筋, 半腱様筋, 半膜様筋. Đầu ngắn cơ nhị đầu đùi không thuộc nhóm hamstrings theo định nghĩa kinh điển.",
+      "Thần kinh ngồi thường đi dưới cơ hình lê; thần kinh chày đi dưới cung gân cơ dép."
+    ]
+  },
+  {
+    "id": "axilla",
+    "label": "419 · Vai – nách",
+    "title": "Vùng vai và nách",
+    "jp": "肩・腋窩",
+    "reading": "かた・えきか · Kata – Ekika",
+    "desc": "Netter Plate 419 · Shoulder and Axilla",
+    "groups": [
+      {
+        "title": "Cơ",
+        "headers": [
+          "English",
+          "Kanji / Kana",
+          "Hiragana",
+          "Romaji",
+          "Korean (Hangul)",
+          "Korean Romanization",
+          "Chinese (Hanzi)",
+          "Pinyin"
+        ],
+        "rows": [
+          [
+            "Pectoralis major",
+            "大胸筋",
+            "だいきょうきん",
+            "Daikyōkin",
+            "큰가슴근",
+            "keungaseumgeun",
+            "胸大肌",
+            "xiōng dà jī"
+          ],
+          [
+            "Pectoralis minor",
+            "小胸筋",
+            "しょうきょうきん",
+            "Shōkyōkin",
+            "작은가슴근",
+            "jageungaseumgeun",
+            "胸小肌",
+            "xiōng xiǎo jī"
+          ],
+          [
+            "Subclavius",
+            "鎖骨下筋",
+            "さこつかきん",
+            "Sakotsukakin",
+            "빗장밑근",
+            "bitjangmitgeun",
+            "锁骨下肌",
+            "suǒ gǔ xià jī"
+          ],
+          [
+            "Deltoid",
+            "三角筋",
+            "さんかくきん",
+            "Sankakukin",
+            "어깨세모근",
+            "eokkaesemogeun",
+            "三角肌",
+            "sān jiǎo jī"
+          ],
+          [
+            "Coracobrachialis",
+            "烏口腕筋",
+            "うこうわんきん",
+            "Ukōwankin",
+            "부리위팔근",
+            "buriwipalgeun",
+            "喙肱肌",
+            "huì gōng jī"
+          ],
+          [
+            "Biceps brachii",
+            "上腕二頭筋",
+            "じょうわんにとうきん",
+            "Jōwan nitōkin",
+            "위팔두갈래근",
+            "wipaldugallaegeun",
+            "肱二头肌",
+            "gōng èr tóu jī"
+          ],
+          [
+            "Triceps brachii",
+            "上腕三頭筋",
+            "じょうわんさんとうきん",
+            "Jōwan santōkin",
+            "위팔세갈래근",
+            "wipalsegallaegeun",
+            "肱三头肌",
+            "gōng sān tóu jī"
+          ],
+          [
+            "Brachialis",
+            "上腕筋",
+            "じょうわんきん",
+            "Jōwankin",
+            "위팔근",
+            "wipalgeun",
+            "肱肌",
+            "gōng jī"
+          ],
+          [
+            "Trapezius",
+            "僧帽筋",
+            "そうぼうきん",
+            "Sōbōkin",
+            "등세모근",
+            "deungsemogeun",
+            "斜方肌",
+            "xié fāng jī"
+          ],
+          [
+            "Latissimus dorsi",
+            "広背筋",
+            "こうはいきん",
+            "Kōhaikin",
+            "넓은등근",
+            "neolbeundeunggeun",
+            "背阔肌",
+            "bèi kuò jī"
+          ],
+          [
+            "Teres major",
+            "大円筋",
+            "だいえんきん",
+            "Daienkin",
+            "큰원근",
+            "keunwongeun",
+            "大圆肌",
+            "dà yuán jī"
+          ],
+          [
+            "Serratus anterior",
+            "前鋸筋",
+            "ぜんきょきん",
+            "Zenkyokin",
+            "앞톱니근",
+            "aptomnigeun",
+            "前锯肌",
+            "qián jù jī"
+          ],
+          [
+            "Anterior scalene",
+            "前斜角筋",
+            "ぜんしゃかくきん",
+            "Zenshakakukin",
+            "앞목갈비근",
+            "ammokgalbigeun",
+            "前斜角肌",
+            "qián xié jiǎo jī"
+          ],
+          [
+            "Sternocleidomastoid",
+            "胸鎖乳突筋",
+            "きょうさにゅうとつきん",
+            "Kyōsa nyūtotsukin",
+            "목빗근",
+            "mokbitgeun",
+            "胸锁乳突肌",
+            "xiōng suǒ rǔ tū jī"
+          ],
+          [
+            "Omohyoid",
+            "肩甲舌骨筋",
+            "けんこうぜっこつきん",
+            "Kenkō zekkotsukin",
+            "어깨목뿔근",
+            "eokkaemokppulgeun",
+            "肩胛舌骨肌",
+            "jiān jiǎ shé gǔ jī"
+          ],
+          [
+            "Pectoralis minor tendon",
+            "小胸筋腱",
+            "しょうきょうきんけん",
+            "Shōkyōkin ken",
+            "작은가슴근 힘줄",
+            "jageungaseumgeun himjul",
+            "胸小肌腱",
+            "xiōng xiǎo jī jiàn"
+          ]
+        ],
+        "id": "axilla-0",
+        "multilingual": true,
+        "koStatus": "draft"
+      },
+      {
+        "title": "Động mạch",
+        "headers": [
+          "English",
+          "Kanji / Kana",
+          "Hiragana",
+          "Romaji",
+          "Korean (Hangul)",
+          "Korean Romanization",
+          "Chinese (Hanzi)",
+          "Pinyin"
+        ],
+        "rows": [
+          [
+            "Subclavian artery",
+            "鎖骨下動脈",
+            "さこつかどうみゃく",
+            "Sakotsuka dōmyaku",
+            "빗장밑동맥",
+            "bitjangmitdongmaek",
+            "锁骨下动脉",
+            "suǒ gǔ xià dòng mài"
+          ],
+          [
+            "Axillary artery",
+            "腋窩動脈",
+            "えきかどうみゃく",
+            "Ekika dōmyaku",
+            "겨드랑동맥",
+            "gyeodeurangdongmaek",
+            "腋动脉",
+            "yè dòng mài"
+          ],
+          [
+            "Brachial artery",
+            "上腕動脈",
+            "じょうわんどうみゃく",
+            "Jōwan dōmyaku",
+            "위팔동맥",
+            "wipaldongmaek",
+            "肱动脉",
+            "gōng dòng mài"
+          ],
+          [
+            "Deep brachial artery",
+            "上腕深動脈",
+            "じょうわんしんどうみゃく",
+            "Jōwan shin dōmyaku",
+            "깊은위팔동맥",
+            "gipeunwipaldongmaek",
+            "肱深动脉",
+            "gōng shēn dòng mài"
+          ],
+          [
+            "Superior thoracic artery",
+            "最上胸動脈",
+            "さいじょうきょうどうみゃく",
+            "Saijōkyō dōmyaku",
+            "위가슴동맥",
+            "wigaseumdongmaek",
+            "胸上动脉",
+            "xiōng shàng dòng mài"
+          ],
+          [
+            "Thoracoacromial artery",
+            "胸肩峰動脈",
+            "きょうけんぽうどうみゃく",
+            "Kyōkenpō dōmyaku",
+            "가슴어깨봉우리동맥",
+            "gaseumeokkaebonguridongmaek",
+            "胸肩峰动脉",
+            "xiōng jiān fēng dòng mài"
+          ],
+          [
+            "Acromial branch",
+            "肩峰枝",
+            "けんぽうし",
+            "Kenpōshi",
+            "어깨봉우리가지",
+            "eokkaebongurigaji",
+            "肩峰支",
+            "jiān fēng zhī"
+          ],
+          [
+            "Deltoid branch",
+            "三角筋枝",
+            "さんかくきんし",
+            "Sankakukinshi",
+            "어깨세모근가지",
+            "eokkaesemogeungaji",
+            "三角肌支",
+            "sān jiǎo jī zhī"
+          ],
+          [
+            "Clavicular branch",
+            "鎖骨枝",
+            "さこつし",
+            "Sakotsushi",
+            "빗장뼈가지",
+            "bitjangppyeogaji",
+            "锁骨支",
+            "suǒ gǔ zhī"
+          ],
+          [
+            "Pectoral branch",
+            "胸筋枝",
+            "きょうきんし",
+            "Kyōkinshi",
+            "가슴근가지",
+            "gaseumgeungaji",
+            "胸肌支",
+            "xiōng jī zhī"
+          ],
+          [
+            "Lateral thoracic artery",
+            "外側胸動脈",
+            "がいそくきょうどうみゃく",
+            "Gaisokukyō dōmyaku",
+            "가쪽가슴동맥",
+            "gajjokgaseumdongmaek",
+            "胸外侧动脉",
+            "xiōng wài cè dòng mài"
+          ],
+          [
+            "Subscapular artery",
+            "肩甲下動脈",
+            "けんこうかどうみゃく",
+            "Kenkōka dōmyaku",
+            "어깨밑동맥",
+            "eokkaemitdongmaek",
+            "肩胛下动脉",
+            "jiān jiǎ xià dòng mài"
+          ],
+          [
+            "Circumflex scapular artery",
+            "肩甲回旋動脈",
+            "けんこうかいせんどうみゃく",
+            "Kenkō kaisen dōmyaku",
+            "어깨휘돌이동맥",
+            "eokkaehwidoridongmaek",
+            "旋肩胛动脉",
+            "xuán jiān jiǎ dòng mài"
+          ],
+          [
+            "Thoracodorsal artery",
+            "胸背動脈",
+            "きょうはいどうみゃく",
+            "Kyōhai dōmyaku",
+            "가슴등동맥",
+            "gaseumdeungdongmaek",
+            "胸背动脉",
+            "xiōng bèi dòng mài"
+          ],
+          [
+            "Anterior circumflex humeral artery",
+            "前上腕回旋動脈",
+            "ぜんじょうわんかいせんどうみゃく",
+            "Zenjōwan kaisen dōmyaku",
+            "앞위팔휘돌이동맥",
+            "apwipalhwidoridongmaek",
+            "旋肱前动脉",
+            "xuán gōng qián dòng mài"
+          ],
+          [
+            "Posterior circumflex humeral artery",
+            "後上腕回旋動脈",
+            "こうじょうわんかいせんどうみゃく",
+            "Kōjōwan kaisen dōmyaku",
+            "뒤위팔휘돌이동맥",
+            "dwiwipalhwidoridongmaek",
+            "旋肱后动脉",
+            "xuán gōng hòu dòng mài"
+          ],
+          [
+            "Suprascapular artery",
+            "肩甲上動脈",
+            "けんこうじょうどうみゃく",
+            "Kenkōjō dōmyaku",
+            "어깨위동맥",
+            "eokkaewidongmaek",
+            "肩胛上动脉",
+            "jiān jiǎ shàng dòng mài"
+          ],
+          [
+            "Dorsal scapular artery",
+            "肩甲背動脈",
+            "けんこうはいどうみゃく",
+            "Kenkōhai dōmyaku",
+            "등쪽어깨동맥",
+            "deungjjogeokkaedongmaek",
+            "肩胛背动脉",
+            "jiān jiǎ bèi dòng mài"
+          ],
+          [
+            "Transverse cervical artery",
+            "頸横動脈",
+            "けいおうどうみゃく",
+            "Keiō dōmyaku",
+            "가로목동맥",
+            "garomokdongmaek",
+            "颈横动脉",
+            "jǐng héng dòng mài"
+          ]
+        ],
+        "id": "axilla-1",
+        "multilingual": true,
+        "koStatus": "draft"
+      },
+      {
+        "title": "Tĩnh mạch",
+        "headers": [
+          "English",
+          "Kanji / Kana",
+          "Hiragana",
+          "Romaji",
+          "Korean (Hangul)",
+          "Korean Romanization",
+          "Chinese (Hanzi)",
+          "Pinyin"
+        ],
+        "rows": [
+          [
+            "Subclavian vein",
+            "鎖骨下静脈",
+            "さこつかじょうみゃく",
+            "Sakotsuka jōmyaku",
+            "빗장밑정맥",
+            "bitjangmitjeongmaek",
+            "锁骨下静脉",
+            "suǒ gǔ xià jìng mài"
+          ],
+          [
+            "Brachial veins",
+            "上腕静脈",
+            "じょうわんじょうみゃく",
+            "Jōwan jōmyaku",
+            "위팔정맥",
+            "wipaljeongmaek",
+            "肱静脉",
+            "gōng jìng mài"
+          ],
+          [
+            "Cephalic vein",
+            "橈側皮静脈",
+            "とうそくひじょうみゃく",
+            "Tōsoku hi jōmyaku",
+            "노쪽피부정맥",
+            "nojjokpibujeongmaek",
+            "头静脉",
+            "tóu jìng mài"
+          ],
+          [
+            "Basilic vein",
+            "尺側皮静脈",
+            "しゃくそくひじょうみゃく",
+            "Shakusoku hi jōmyaku",
+            "자쪽피부정맥",
+            "jajjokpibujeongmaek",
+            "贵要静脉",
+            "guì yào jìng mài"
+          ],
+          [
+            "Axillary vein (bổ sung)",
+            "腋窩静脈",
+            "えきかじょうみゃく",
+            "Ekika jōmyaku",
+            "겨드랑정맥",
+            "gyeodeurangjeongmaek",
+            "腋静脉",
+            "yè jìng mài"
+          ]
+        ],
+        "id": "axilla-2",
+        "multilingual": true,
+        "koStatus": "draft"
+      },
+      {
+        "title": "Xương và mốc xương",
+        "headers": [
+          "English",
+          "Kanji / Kana",
+          "Hiragana",
+          "Romaji",
+          "Korean (Hangul)",
+          "Korean Romanization",
+          "Chinese (Hanzi)",
+          "Pinyin"
+        ],
+        "rows": [
+          [
+            "Clavicle",
+            "鎖骨",
+            "さこつ",
+            "Sakotsu",
+            "빗장뼈",
+            "bitjangppyeo",
+            "锁骨",
+            "suǒ gǔ"
+          ],
+          [
+            "Coracoid process",
+            "烏口突起",
+            "うこうとっき",
+            "Ukō tokki",
+            "부리돌기",
+            "buridolgi",
+            "喙突",
+            "huì tū"
+          ],
+          [
+            "Acromion",
+            "肩峰",
+            "けんぽう",
+            "Kenpō",
+            "어깨봉우리",
+            "eokkaebonguri",
+            "肩峰",
+            "jiān fēng"
+          ],
+          [
+            "First rib",
+            "第1肋骨",
+            "だいいちろっこつ",
+            "Daiichi rokkotsu",
+            "첫째갈비뼈",
+            "cheotjjaegalbippyeo",
+            "第一肋骨",
+            "dì yī lèi gǔ"
+          ]
+        ],
+        "id": "axilla-3",
+        "multilingual": true,
+        "koStatus": "draft"
+      }
+    ],
+    "notes": [
+      "Các thần kinh trong Plate 419 được gộp vào tab 420 để tránh lặp.",
+      "Động mạch nách: quy luật 1–2–3 nhánh điển hình, lấy cơ ngực bé làm mốc. Đoạn I: superior thoracic. Đoạn II: thoracoacromial, lateral thoracic. Đoạn III: subscapular, anterior và posterior circumflex humeral."
+    ]
+  },
+  {
+    "id": "plexus",
+    "label": "420 · Đám rối cánh tay",
+    "title": "Đám rối thần kinh cánh tay",
+    "jp": "腕神経叢",
+    "reading": "わんしんけいそう · Wanshinkeisō",
+    "desc": "Netter Plate 420 · Brachial Plexus: Schema (và thần kinh Plate 419)",
+    "groups": [
+      {
+        "title": "Cấu tạo",
+        "headers": [
+          "English",
+          "Kanji / Kana",
+          "Hiragana",
+          "Romaji",
+          "Korean (Hangul)",
+          "Korean Romanization",
+          "Chinese (Hanzi)",
+          "Pinyin"
+        ],
+        "rows": [
+          [
+            "Brachial plexus",
+            "腕神経叢",
+            "わんしんけいそう",
+            "Wanshinkeisō",
+            "팔신경얼기",
+            "palsingyeongeolgi",
+            "臂丛",
+            "bì cóng"
+          ],
+          [
+            "Spinal nerve",
+            "脊髄神経",
+            "せきずいしんけい",
+            "Sekizui shinkei",
+            "척수신경",
+            "cheoksusingyeong",
+            "脊神经",
+            "jǐ shén jīng"
+          ],
+          [
+            "Root",
+            "神経根",
+            "しんけいこん",
+            "Shinkeikon",
+            "신경뿌리",
+            "singyeongppuri",
+            "神经根",
+            "shén jīng gēn"
+          ],
+          [
+            "Anterior ramus",
+            "前枝",
+            "ぜんし",
+            "Zenshi",
+            "앞가지",
+            "apgaji",
+            "前支",
+            "qián zhī"
+          ],
+          [
+            "Posterior ramus",
+            "後枝",
+            "こうし",
+            "Kōshi",
+            "뒤가지",
+            "dwigaji",
+            "后支",
+            "hòu zhī"
+          ],
+          [
+            "Trunk",
+            "神経幹",
+            "しんけいかん",
+            "Shinkeikan",
+            "신경줄기",
+            "singyeongjulgi",
+            "神经干",
+            "shén jīng gàn"
+          ],
+          [
+            "Superior trunk",
+            "上神経幹",
+            "じょうしんけいかん",
+            "Jōshinkeikan",
+            "위줄기",
+            "wijulgi",
+            "上干",
+            "shàng gàn"
+          ],
+          [
+            "Middle trunk",
+            "中神経幹",
+            "ちゅうしんけいかん",
+            "Chūshinkeikan",
+            "중간줄기",
+            "jungganjulgi",
+            "中干",
+            "zhōng gàn"
+          ],
+          [
+            "Inferior trunk",
+            "下神経幹",
+            "かしんけいかん",
+            "Kashinkeikan",
+            "아래줄기",
+            "araejulgi",
+            "下干",
+            "xià gàn"
+          ],
+          [
+            "Anterior division",
+            "前方部",
+            "ぜんぽうぶ",
+            "Zenpōbu",
+            "앞갈래",
+            "apgallae",
+            "前股",
+            "qián gǔ"
+          ],
+          [
+            "Posterior division",
+            "後方部",
+            "こうほうぶ",
+            "Kōhōbu",
+            "뒤갈래",
+            "dwigallae",
+            "后股",
+            "hòu gǔ"
+          ],
+          [
+            "Cord",
+            "神経束",
+            "しんけいそく",
+            "Shinkeisoku",
+            "신경다발",
+            "singyeongdabal",
+            "神经束",
+            "shén jīng shù"
+          ],
+          [
+            "Lateral cord",
+            "外側神経束",
+            "がいそくしんけいそく",
+            "Gaisoku shinkeisoku",
+            "가쪽다발",
+            "gajjokdabal",
+            "外侧束",
+            "wài cè shù"
+          ],
+          [
+            "Medial cord",
+            "内側神経束",
+            "ないそくしんけいそく",
+            "Naisoku shinkeisoku",
+            "안쪽다발",
+            "anjjokdabal",
+            "内侧束",
+            "nèi cè shù"
+          ],
+          [
+            "Posterior cord",
+            "後神経束",
+            "こうしんけいそく",
+            "Kōshinkeisoku",
+            "뒤다발",
+            "dwidabal",
+            "后束",
+            "hòu shù"
+          ],
+          [
+            "Terminal branch",
+            "終枝",
+            "しゅうし",
+            "Shūshi",
+            "끝가지",
+            "kkeutgaji",
+            "终支",
+            "zhōng zhī"
+          ]
+        ],
+        "id": "plexus-0",
+        "multilingual": true,
+        "koStatus": "draft"
+      },
+      {
+        "title": "Nhánh từ rễ và thân",
+        "headers": [
+          "English",
+          "Kanji / Kana",
+          "Hiragana",
+          "Romaji",
+          "Korean (Hangul)",
+          "Korean Romanization",
+          "Chinese (Hanzi)",
+          "Pinyin"
+        ],
+        "rows": [
+          [
+            "Dorsal scapular nerve",
+            "肩甲背神経",
+            "けんこうはいしんけい",
+            "Kenkōhai shinkei",
+            "등쪽어깨신경",
+            "deungjjogeokkaesingyeong",
+            "肩胛背神经",
+            "jiān jiǎ bèi shén jīng"
+          ],
+          [
+            "Long thoracic nerve",
+            "長胸神経",
+            "ちょうきょうしんけい",
+            "Chōkyō shinkei",
+            "긴가슴신경",
+            "gingaseumsingyeong",
+            "胸长神经",
+            "xiōng cháng shén jīng"
+          ],
+          [
+            "Suprascapular nerve",
+            "肩甲上神経",
+            "けんこうじょうしんけい",
+            "Kenkōjō shinkei",
+            "어깨위신경",
+            "eokkaewisingyeong",
+            "肩胛上神经",
+            "jiān jiǎ shàng shén jīng"
+          ],
+          [
+            "Nerve to subclavius",
+            "鎖骨下筋神経",
+            "さこつかきんしんけい",
+            "Sakotsukakin shinkei",
+            "빗장밑근신경",
+            "bitjangmitgeunsingyeong",
+            "锁骨下肌神经",
+            "suǒ gǔ xià jī shén jīng"
+          ]
+        ],
+        "id": "plexus-1",
+        "multilingual": true,
+        "koStatus": "draft"
+      },
+      {
+        "title": "Nhánh từ bó",
+        "headers": [
+          "English",
+          "Kanji / Kana",
+          "Hiragana",
+          "Romaji",
+          "Korean (Hangul)",
+          "Korean Romanization",
+          "Chinese (Hanzi)",
+          "Pinyin"
+        ],
+        "rows": [
+          [
+            "Lateral pectoral nerve",
+            "外側胸筋神経",
+            "がいそくきょうきんしんけい",
+            "Gaisoku kyōkin shinkei",
+            "가쪽가슴근신경",
+            "gajjokgaseumgeunsingyeong",
+            "胸外侧神经",
+            "xiōng wài cè shén jīng"
+          ],
+          [
+            "Medial pectoral nerve",
+            "内側胸筋神経",
+            "ないそくきょうきんしんけい",
+            "Naisoku kyōkin shinkei",
+            "안쪽가슴근신경",
+            "anjjokgaseumgeunsingyeong",
+            "胸内侧神经",
+            "xiōng nèi cè shén jīng"
+          ],
+          [
+            "Medial brachial cutaneous nerve",
+            "内側上腕皮神経",
+            "ないそくじょうわんひしんけい",
+            "Naisoku jōwan hi shinkei",
+            "안쪽위팔피부신경",
+            "anjjogwipalpibusingyeong",
+            "臂内侧皮神经",
+            "bì nèi cè pí shén jīng"
+          ],
+          [
+            "Medial antebrachial cutaneous nerve",
+            "内側前腕皮神経",
+            "ないそくぜんわんひしんけい",
+            "Naisoku zenwan hi shinkei",
+            "안쪽아래팔피부신경",
+            "anjjogaraepalpibusingyeong",
+            "前臂内侧皮神经",
+            "qián bì nèi cè pí shén jīng"
+          ],
+          [
+            "Upper subscapular nerve",
+            "上肩甲下神経",
+            "じょうけんこうかしんけい",
+            "Jōkenkōka shinkei",
+            "위어깨밑신경",
+            "wieokkaemitsingyeong",
+            "肩胛下上神经",
+            "jiān jiǎ xià shàng shén jīng"
+          ],
+          [
+            "Lower subscapular nerve",
+            "下肩甲下神経",
+            "かけんこうかしんけい",
+            "Kakenkōka shinkei",
+            "아래어깨밑신경",
+            "araeeokkaemitsingyeong",
+            "肩胛下下神经",
+            "jiān jiǎ xià xià shén jīng"
+          ],
+          [
+            "Thoracodorsal nerve",
+            "胸背神経",
+            "きょうはいしんけい",
+            "Kyōhai shinkei",
+            "가슴등신경",
+            "gaseumdeungsingyeong",
+            "胸背神经",
+            "xiōng bèi shén jīng"
+          ],
+          [
+            "Ansa pectoralis",
+            "胸筋神経ワナ",
+            "きょうきんしんけいわな",
+            "Kyōkin shinkei wana",
+            "가슴근신경고리",
+            "gaseumgeunsingyeonggori",
+            "胸肌神经袢",
+            "xiōng jī shén jīng pàn"
+          ]
+        ],
+        "id": "plexus-2",
+        "multilingual": true,
+        "koStatus": "draft"
+      },
+      {
+        "title": "Năm nhánh tận chính",
+        "headers": [
+          "English",
+          "Kanji / Kana",
+          "Hiragana",
+          "Romaji",
+          "Korean (Hangul)",
+          "Korean Romanization",
+          "Chinese (Hanzi)",
+          "Pinyin"
+        ],
+        "rows": [
+          [
+            "Musculocutaneous nerve",
+            "筋皮神経",
+            "きんぴしんけい",
+            "Kinpi shinkei",
+            "근육피부신경",
+            "geunyukpibusingyeong",
+            "肌皮神经",
+            "jī pí shén jīng"
+          ],
+          [
+            "Axillary nerve",
+            "腋窩神経",
+            "えきかしんけい",
+            "Ekika shinkei",
+            "겨드랑신경",
+            "gyeodeurangsingyeong",
+            "腋神经",
+            "yè shén jīng"
+          ],
+          [
+            "Radial nerve",
+            "橈骨神経",
+            "とうこつしんけい",
+            "Tōkotsu shinkei",
+            "노신경",
+            "nosin-gyeong",
+            "桡神经",
+            "ráo shén jīng"
+          ],
+          [
+            "Median nerve",
+            "正中神経",
+            "せいちゅうしんけい",
+            "Seichū shinkei",
+            "정중신경",
+            "jeongjungsingyeong",
+            "正中神经",
+            "zhèng zhōng shén jīng"
+          ],
+          [
+            "Ulnar nerve",
+            "尺骨神経",
+            "しゃっこつしんけい",
+            "Shakkotsu shinkei",
+            "자신경",
+            "jasingyeong",
+            "尺神经",
+            "chǐ shén jīng"
+          ]
+        ],
+        "id": "plexus-3",
+        "multilingual": true,
+        "koStatus": "draft"
+      },
+      {
+        "title": "Thần kinh và cấu trúc liên quan",
+        "headers": [
+          "English",
+          "Kanji / Kana",
+          "Hiragana",
+          "Romaji",
+          "Korean (Hangul)",
+          "Korean Romanization",
+          "Chinese (Hanzi)",
+          "Pinyin"
+        ],
+        "rows": [
+          [
+            "Phrenic nerve",
+            "横隔神経",
+            "おうかくしんけい",
+            "Ōkaku shinkei",
+            "가로막신경",
+            "garomaksingyeong",
+            "膈神经",
+            "gé shén jīng"
+          ],
+          [
+            "Intercostobrachial nerve",
+            "肋間上腕神経",
+            "ろっかんじょうわんしんけい",
+            "Rokkan jōwan shinkei",
+            "갈비사이위팔신경",
+            "galbisaiwipalsingyeong",
+            "肋间臂神经",
+            "lèi jiān bì shén jīng"
+          ],
+          [
+            "First intercostal nerve",
+            "第1肋間神経",
+            "だいいちろっかんしんけい",
+            "Daiichi rokkan shinkei",
+            "첫째갈비사이신경",
+            "cheotjjaegalbisaisingyeong",
+            "第一肋间神经",
+            "dì yī lèi jiān shén jīng"
+          ],
+          [
+            "Longus colli muscle",
+            "頸長筋",
+            "けいちょうきん",
+            "Keichōkin",
+            "긴목근",
+            "ginmokgeun",
+            "颈长肌",
+            "jǐng cháng jī"
+          ],
+          [
+            "Scalene muscles",
+            "斜角筋群",
+            "しゃかくきんぐん",
+            "Shakakukingun",
+            "목갈비근군",
+            "mokgalbigeungun",
+            "斜角肌群",
+            "xié jiǎo jī qún"
+          ],
+          [
+            "Cervical nerve",
+            "頸神経",
+            "けいしんけい",
+            "Kei shinkei",
+            "목신경",
+            "moksingyeong",
+            "颈神经",
+            "jǐng shén jīng"
+          ],
+          [
+            "Thoracic nerve",
+            "胸神経",
+            "きょうしんけい",
+            "Kyō shinkei",
+            "가슴신경",
+            "gaseumsingyeong",
+            "胸神经",
+            "xiōng shén jīng"
+          ]
+        ],
+        "id": "plexus-4",
+        "multilingual": true,
+        "koStatus": "draft"
+      },
+      {
+        "title": "Nguyên ủy và mức tủy theo Plate 420",
+        "headers": [
+          "Nguyên ủy",
+          "English",
+          "Mức tủy"
+        ],
+        "rows": [
+          [
+            "Rễ",
+            "Dorsal scapular",
+            "C5"
+          ],
+          [
+            "Rễ",
+            "Long thoracic",
+            "C5–C7"
+          ],
+          [
+            "Thân trên",
+            "Suprascapular",
+            "C5–C6"
+          ],
+          [
+            "Thân trên",
+            "Nerve to subclavius",
+            "C5–C6"
+          ],
+          [
+            "Bó ngoài",
+            "Lateral pectoral",
+            "C5–C7"
+          ],
+          [
+            "Bó ngoài",
+            "Musculocutaneous",
+            "C5–C7"
+          ],
+          [
+            "Bó ngoài",
+            "Lateral root of median nerve",
+            "—"
+          ],
+          [
+            "Bó sau",
+            "Upper subscapular",
+            "C5–C6"
+          ],
+          [
+            "Bó sau",
+            "Thoracodorsal",
+            "C6–C8"
+          ],
+          [
+            "Bó sau",
+            "Lower subscapular",
+            "C5–C6"
+          ],
+          [
+            "Bó sau",
+            "Axillary",
+            "C5–C6"
+          ],
+          [
+            "Bó sau",
+            "Radial",
+            "C5–T1"
+          ],
+          [
+            "Bó trong",
+            "Medial pectoral",
+            "C8–T1"
+          ],
+          [
+            "Bó trong",
+            "Medial brachial cutaneous",
+            "T1"
+          ],
+          [
+            "Bó trong",
+            "Medial antebrachial cutaneous",
+            "C8–T1"
+          ],
+          [
+            "Bó trong",
+            "Ulnar",
+            "C7–T1"
+          ],
+          [
+            "Bó trong",
+            "Medial root of median nerve",
+            "—"
+          ],
+          [
+            "Bó ngoài + bó trong",
+            "Median",
+            "C6–T1"
+          ]
+        ],
+        "id": "plexus-5"
+      }
+    ],
+    "notes": [
+      "5–3–6–3–5: 5 rễ → 3 thân → 6 ngành → 3 bó → 5 nhánh tận chính. Rễ ở đây là nhánh trước thần kinh gai sống, không phải rễ trước vận động.",
+      "Ngành trước thân trên + giữa → bó ngoài; ngành trước thân dưới → bó trong; ba ngành sau → bó sau.",
+      "Theo hình Netter, các mức in đỏ là thành phần không thường xuyên (radial T1; median T1; ulnar C7; thoracodorsal C6). Mức tủy có thể khác giữa cá thể và tài liệu."
+    ]
+  },
+  {
+    "id": "tongue68",
+    "label": "68 · Lưỡi – sàn miệng",
+    "title": "Lưỡi, sàn miệng và tuyến nước bọt",
+    "jp": "舌・口腔底・唾液腺",
+    "reading": "した・こうくうてい・だえきせん · Shita – Kōkūtei – Daekisen",
+    "desc": "Netter Plate 68 · Tongue – Horizontal and coronal sections",
+    "groups": [
+      {
+        "title": "Cơ nội tại của lưỡi – Intrinsic muscles",
+        "headers": [
+          "English",
+          "Kanji / Kana",
+          "Hiragana",
+          "Romaji",
+          "Korean (Hangul)",
+          "Korean Romanization",
+          "Chinese (Hanzi)",
+          "Pinyin"
+        ],
+        "rows": [
+          [
+            "Superior longitudinal lingual muscle",
+            "上縦舌筋",
+            "じょうじゅうぜつきん",
+            "Jōjū zetsukin",
+            "위세로혀근",
+            "wiserohyeogeun",
+            "舌上纵肌",
+            "shé shàng zòng jī"
+          ],
+          [
+            "Inferior longitudinal lingual muscle",
+            "下縦舌筋",
+            "かじゅうぜつきん",
+            "Kajū zetsukin",
+            "아래세로혀근",
+            "araeserohyeogeun",
+            "舌下纵肌",
+            "shé xià zòng jī"
+          ],
+          [
+            "Vertical muscle of tongue",
+            "垂直舌筋",
+            "すいちょくぜつきん",
+            "Suichoku zetsukin",
+            "수직혀근",
+            "sujikyeogeun",
+            "舌垂直肌",
+            "shé chuí zhí jī"
+          ],
+          [
+            "Transverse muscle of tongue",
+            "横舌筋",
+            "おうぜつきん",
+            "Ōzetsukin",
+            "가로혀근",
+            "garohyeogeun",
+            "舌横肌",
+            "shé héng jī"
+          ]
+        ],
+        "id": "tongue68-1",
+        "multilingual": true,
+        "koStatus": "draft"
+      },
+      {
+        "title": "Cơ ngoại lai của lưỡi – Extrinsic muscles",
+        "headers": [
+          "English",
+          "Kanji / Kana",
+          "Hiragana",
+          "Romaji",
+          "Korean (Hangul)",
+          "Korean Romanization",
+          "Chinese (Hanzi)",
+          "Pinyin"
+        ],
+        "rows": [
+          [
+            "Genioglossus muscle",
+            "オトガイ舌筋",
+            "おとがいぜつきん",
+            "Otogai zetsukin",
+            "턱끝혀근",
+            "teokkkeutyeogeun",
+            "颏舌肌",
+            "kē shé jī"
+          ],
+          [
+            "Hyoglossus muscle",
+            "舌骨舌筋",
+            "ぜっこつぜつきん",
+            "Zekkotsu zetsukin",
+            "목뿔혀근",
+            "mokppulhyeogeun",
+            "舌骨舌肌",
+            "shé gǔ shé jī"
+          ],
+          [
+            "Styloglossus muscle",
+            "茎突舌筋",
+            "けいとつぜつきん",
+            "Keitotsu zetsukin",
+            "붓혀근",
+            "butyeogeun",
+            "茎突舌肌",
+            "jīng tū shé jī"
+          ],
+          [
+            "Palatoglossus muscle",
+            "口蓋舌筋",
+            "こうがいぜつきん",
+            "Kōgai zetsukin",
+            "입천장혀근",
+            "ipcheonjanghyeogeun",
+            "腭舌肌",
+            "è shé jī"
+          ]
+        ],
+        "id": "tongue68-2",
+        "multilingual": true,
+        "koStatus": "draft"
+      },
+      {
+        "title": "Cơ lân cận – Adjacent muscles",
+        "headers": [
+          "English",
+          "Kanji / Kana",
+          "Hiragana",
+          "Romaji",
+          "Korean (Hangul)",
+          "Korean Romanization",
+          "Chinese (Hanzi)",
+          "Pinyin"
+        ],
+        "rows": [
+          [
+            "Orbicularis oris muscle",
+            "口輪筋",
+            "こうりんきん",
+            "Kōrinkin",
+            "입둘레근",
+            "ipdullegeun",
+            "口轮匝肌",
+            "kǒu lún zā jī"
+          ],
+          [
+            "Buccinator muscle",
+            "頬筋",
+            "きょうきん",
+            "Kyōkin",
+            "볼근",
+            "bolgeun",
+            "颊肌",
+            "jiá jī"
+          ],
+          [
+            "Masseter muscle",
+            "咬筋",
+            "こうきん",
+            "Kōkin",
+            "깨물근",
+            "kkaemulgeun",
+            "咬肌",
+            "yǎo jī"
+          ],
+          [
+            "Medial pterygoid muscle",
+            "内側翼突筋",
+            "ないそくよくとつきん",
+            "Naisoku yokutotsukin",
+            "안쪽날개근",
+            "anjjongnalgaegeun",
+            "翼内肌",
+            "yì nèi jī"
+          ],
+          [
+            "Superior pharyngeal constrictor muscle",
+            "上咽頭収縮筋",
+            "じょういんとうしゅうしゅくきん",
+            "Jōintō shūshukukin",
+            "위인두수축근",
+            "wiindusuchukgeun",
+            "咽上缩肌",
+            "yān shàng suō jī"
+          ],
+          [
+            "Palatopharyngeus muscle",
+            "口蓋咽頭筋",
+            "こうがいいんとうきん",
+            "Kōgai intōkin",
+            "입천장인두근",
+            "ipcheonjangindugeun",
+            "腭咽肌",
+            "è yān jī"
+          ],
+          [
+            "Stylopharyngeus muscle",
+            "茎突咽頭筋",
+            "けいとついんとうきん",
+            "Keitotsu intōkin",
+            "붓인두근",
+            "busindugeun",
+            "茎突咽肌",
+            "jīng tū yān jī"
+          ],
+          [
+            "Stylohyoid muscle",
+            "茎突舌骨筋",
+            "けいとつぜっこつきん",
+            "Keitotsu zekkotsukin",
+            "붓목뿔근",
+            "bunmokppulgeun",
+            "茎突舌骨肌",
+            "jīng tū shé gǔ jī"
+          ],
+          [
+            "Sternocleidomastoid muscle",
+            "胸鎖乳突筋",
+            "きょうさにゅうとつきん",
+            "Kyōsa nyūtotsukin",
+            "목빗근",
+            "mokbitgeun",
+            "胸锁乳突肌",
+            "xiōng suǒ rǔ tū jī"
+          ],
+          [
+            "Digastric muscle (posterior belly)",
+            "顎二腹筋（後腹）",
+            "がくにふくきん（こうふく）",
+            "Gakunifukukin (kōfuku)",
+            "두힘살근（뒤힘살）",
+            "duhimsalgeun（dwihimsal）",
+            "二腹肌（后腹）",
+            "èr fù jī (hòu fù)"
+          ],
+          [
+            "Mylohyoid muscle",
+            "顎舌骨筋",
+            "がくぜっこつきん",
+            "Gaku zekkotsukin",
+            "턱목뿔근",
+            "teongmokppulgeun",
+            "下颌舌骨肌",
+            "xià hé shé gǔ jī"
+          ],
+          [
+            "Longus capitis muscle",
+            "頭長筋",
+            "とうちょうきん",
+            "Tōchōkin",
+            "긴머리근",
+            "ginmeorigeun",
+            "头长肌",
+            "tóu cháng jī"
+          ],
+          [
+            "Intermediate tendon of digastric muscle",
+            "顎二腹筋中間腱",
+            "がくにふくきんちゅうかんけん",
+            "Gakunifukukin chūkan ken",
+            "두힘살근 중간힘줄",
+            "duhimsalgeun jungganhimjul",
+            "二腹肌中间腱",
+            "èr fù jī zhōng jiān jiàn"
+          ]
+        ],
+        "id": "tongue68-3",
+        "multilingual": true,
+        "koStatus": "draft"
+      },
+      {
+        "title": "Tuyến nước bọt và mô lympho – Glands and lymphoid structures",
+        "headers": [
+          "English",
+          "Kanji / Kana",
+          "Hiragana",
+          "Romaji",
+          "Korean (Hangul)",
+          "Korean Romanization",
+          "Chinese (Hanzi)",
+          "Pinyin"
+        ],
+        "rows": [
+          [
+            "Parotid gland",
+            "耳下腺",
+            "じかせん",
+            "Jikasen",
+            "귀밑샘",
+            "gwimitsaem",
+            "腮腺",
+            "sāi xiàn"
+          ],
+          [
+            "Sublingual salivary gland",
+            "舌下腺",
+            "ぜっかせん",
+            "Zekkasen",
+            "혀밑샘",
+            "hyeomitsaem",
+            "舌下腺",
+            "shé xià xiàn"
+          ],
+          [
+            "Submandibular salivary gland",
+            "顎下腺",
+            "がくかせん",
+            "Gakukasen",
+            "턱밑샘",
+            "teongmitsaem",
+            "下颌下腺",
+            "xià hé xià xiàn"
+          ],
+          [
+            "Submandibular duct",
+            "顎下腺管",
+            "がくかせんかん",
+            "Gakukasenkan",
+            "턱밑샘관",
+            "teongmitsaemgwan",
+            "下颌下腺管",
+            "xià hé xià xiàn guǎn"
+          ],
+          [
+            "Palatine tonsil",
+            "口蓋扁桃",
+            "こうがいへんとう",
+            "Kōgai hentō",
+            "입천장편도",
+            "ipcheonjangpyeondo",
+            "腭扁桃体",
+            "è biǎn táo tǐ"
+          ],
+          [
+            "Submandibular lymph node",
+            "顎下リンパ節",
+            "がくかりんぱせつ",
+            "Gakuka rinpasetsu",
+            "턱밑림프절",
+            "teongminnimpeujeol",
+            "下颌下淋巴结",
+            "xià hé xià lín bā jié"
+          ]
+        ],
+        "id": "tongue68-4",
+        "multilingual": true,
+        "koStatus": "draft"
+      },
+      {
+        "title": "Động mạch – Arteries",
+        "headers": [
+          "English",
+          "Kanji / Kana",
+          "Hiragana",
+          "Romaji",
+          "Korean (Hangul)",
+          "Korean Romanization",
+          "Chinese (Hanzi)",
+          "Pinyin"
+        ],
+        "rows": [
+          [
+            "Facial artery",
+            "顔面動脈",
+            "がんめんどうみゃく",
+            "Ganmen dōmyaku",
+            "얼굴동맥",
+            "eolguldongmaek",
+            "面动脉",
+            "miàn dòng mài"
+          ],
+          [
+            "Inferior alveolar artery",
+            "下歯槽動脈",
+            "かしそうどうみゃく",
+            "Kashisō dōmyaku",
+            "아래이틀동맥",
+            "araeiteuldongmaek",
+            "下牙槽动脉",
+            "xià yá cáo dòng mài"
+          ],
+          [
+            "External carotid artery",
+            "外頸動脈",
+            "がいけいどうみゃく",
+            "Gaikei dōmyaku",
+            "바깥목동맥",
+            "bakkanmokdongmaek",
+            "颈外动脉",
+            "jǐng wài dòng mài"
+          ],
+          [
+            "Internal carotid artery",
+            "内頸動脈",
+            "ないけいどうみゃく",
+            "Naikei dōmyaku",
+            "속목동맥",
+            "songmokdongmaek",
+            "颈内动脉",
+            "jǐng nèi dòng mài"
+          ],
+          [
+            "Lingual artery",
+            "舌動脈",
+            "ぜつどうみゃく",
+            "Zetsu dōmyaku",
+            "혀동맥",
+            "hyeodongmaek",
+            "舌动脉",
+            "shé dòng mài"
+          ]
+        ],
+        "id": "tongue68-5",
+        "multilingual": true,
+        "koStatus": "draft"
+      },
+      {
+        "title": "Tĩnh mạch – Veins",
+        "headers": [
+          "English",
+          "Kanji / Kana",
+          "Hiragana",
+          "Romaji",
+          "Korean (Hangul)",
+          "Korean Romanization",
+          "Chinese (Hanzi)",
+          "Pinyin"
+        ],
+        "rows": [
+          [
+            "Facial vein",
+            "顔面静脈",
+            "がんめんじょうみゃく",
+            "Ganmen jōmyaku",
+            "얼굴정맥",
+            "eolguljeongmaek",
+            "面静脉",
+            "miàn jìng mài"
+          ],
+          [
+            "Inferior alveolar vein",
+            "下歯槽静脈",
+            "かしそうじょうみゃく",
+            "Kashisō jōmyaku",
+            "아래이틀정맥",
+            "araeiteuljeongmaek",
+            "下牙槽静脉",
+            "xià yá cáo jìng mài"
+          ],
+          [
+            "Retromandibular vein",
+            "下顎後静脈",
+            "かがくこうじょうみゃく",
+            "Kagakukō jōmyaku",
+            "아래턱뒤정맥",
+            "araeteokdwijeongmaek",
+            "下颌后静脉",
+            "xià hé hòu jìng mài"
+          ],
+          [
+            "Internal jugular vein",
+            "内頸静脈",
+            "ないけいじょうみゃく",
+            "Naikei jōmyaku",
+            "속목정맥",
+            "songmokjeongmaek",
+            "颈内静脉",
+            "jǐng nèi jìng mài"
+          ],
+          [
+            "Vena comitans of hypoglossal nerve",
+            "舌下神経伴行静脈",
+            "ぜっかしんけいはんこうじょうみゃく",
+            "Zekka shinkei hankō jōmyaku",
+            "혀밑신경 동반정맥",
+            "hyeomitsingyeong dongbanjeongmaek",
+            "舌下神经伴行静脉",
+            "shé xià shén jīng bàn xíng jìng mài"
+          ],
+          [
+            "Lingual vein",
+            "舌静脈",
+            "ぜつじょうみゃく",
+            "Zetsu jōmyaku",
+            "혀정맥",
+            "hyeojeongmaek",
+            "舌静脉",
+            "shé jìng mài"
+          ]
+        ],
+        "id": "tongue68-6",
+        "multilingual": true,
+        "koStatus": "draft"
+      },
+      {
+        "title": "Thần kinh và hạch – Nerves and ganglion",
+        "headers": [
+          "English",
+          "Kanji / Kana",
+          "Hiragana",
+          "Romaji",
+          "Korean (Hangul)",
+          "Korean Romanization",
+          "Chinese (Hanzi)",
+          "Pinyin"
+        ],
+        "rows": [
+          [
+            "Lingual nerve",
+            "舌神経",
+            "ぜつしんけい",
+            "Zetsu shinkei",
+            "혀신경",
+            "hyeosingyeong",
+            "舌神经",
+            "shé shén jīng"
+          ],
+          [
+            "Buccal nerve and branches",
+            "頬神経とその枝",
+            "きょうしんけいとそのえだ",
+            "Kyō shinkei to sono eda",
+            "볼신경과 그 가지",
+            "bolsingyeonggwa geu gaji",
+            "颊神经及其分支",
+            "jiá shén jīng jí qí fēn zhī"
+          ],
+          [
+            "Inferior alveolar nerve",
+            "下歯槽神経",
+            "かしそうしんけい",
+            "Kashisō shinkei",
+            "아래이틀신경",
+            "araeiteulsingyeong",
+            "下牙槽神经",
+            "xià yá cáo shén jīng"
+          ],
+          [
+            "Nerve to mylohyoid muscle",
+            "顎舌骨筋神経",
+            "がくぜっこつきんしんけい",
+            "Gaku zekkotsukin shinkei",
+            "턱목뿔근신경",
+            "teongmokppulgeunsingyeong",
+            "下颌舌骨肌神经",
+            "xià hé shé gǔ jī shén jīng"
+          ],
+          [
+            "Facial nerve (CN VII)",
+            "顔面神経",
+            "がんめんしんけい",
+            "Ganmen shinkei",
+            "얼굴신경",
+            "eolgulsingyeong",
+            "面神经",
+            "miàn shén jīng"
+          ],
+          [
+            "Glossopharyngeal nerve (CN IX)",
+            "舌咽神経",
+            "ぜついんしんけい",
+            "Zetsuin shinkei",
+            "혀인두신경",
+            "hyeoindusingyeong",
+            "舌咽神经",
+            "shé yān shén jīng"
+          ],
+          [
+            "Vagus nerve (CN X)",
+            "迷走神経",
+            "めいそうしんけい",
+            "Meisō shinkei",
+            "미주신경",
+            "mijusingyeong",
+            "迷走神经",
+            "mí zǒu shén jīng"
+          ],
+          [
+            "Hypoglossal nerve (CN XII)",
+            "舌下神経",
+            "ぜっかしんけい",
+            "Zekka shinkei",
+            "혀밑신경",
+            "hyeomitsingyeong",
+            "舌下神经",
+            "shé xià shén jīng"
+          ],
+          [
+            "Superior cervical ganglion",
+            "上頸神経節",
+            "じょうけいしんけいせつ",
+            "Jōkei shinkeisetsu",
+            "위목신경절",
+            "wimoksingyeongjeol",
+            "颈上神经节",
+            "jǐng shàng shén jīng jié"
+          ]
+        ],
+        "id": "tongue68-7",
+        "multilingual": true,
+        "koStatus": "draft"
+      },
+      {
+        "title": "Mạc, khoang và cung khẩu cái – Fascia, spaces and arches",
+        "headers": [
+          "English",
+          "Kanji / Kana",
+          "Hiragana",
+          "Romaji",
+          "Korean (Hangul)",
+          "Korean Romanization",
+          "Chinese (Hanzi)",
+          "Pinyin"
+        ],
+        "rows": [
+          [
+            "Buccopharyngeal fascia",
+            "頬咽頭筋膜",
+            "きょういんとうきんまく",
+            "Kyōintō kinmaku",
+            "볼인두근막",
+            "borindugeunmak",
+            "颊咽筋膜",
+            "jiá yān jīn mó"
+          ],
+          [
+            "Pterygomandibular raphe",
+            "翼突下顎縫線",
+            "よくとつかがくほうせん",
+            "Yokutotsu kagaku hōsen",
+            "날개아래턱솔기",
+            "nalgaearaeteoksolgi",
+            "翼下颌缝",
+            "yì xià hé féng"
+          ],
+          [
+            "Prevertebral fascia",
+            "椎前筋膜",
+            "ついぜんきんまく",
+            "Tsuizen kinmaku",
+            "척주앞근막",
+            "cheokjuapgeunmak",
+            "椎前筋膜",
+            "zhuī qián jīn mó"
+          ],
+          [
+            "Retropharyngeal space",
+            "咽頭後隙",
+            "いんとうこうげき",
+            "Intō kōgeki",
+            "인두뒤공간",
+            "indudwigonggan",
+            "咽后间隙",
+            "yān hòu jiān xì"
+          ],
+          [
+            "Carotid sheath",
+            "頸動脈鞘",
+            "けいどうみゃくしょう",
+            "Kei dōmyakushō",
+            "목동맥집",
+            "mokdongmaekjip",
+            "颈动脉鞘",
+            "jǐng dòng mài qiào"
+          ],
+          [
+            "Palatoglossal arch",
+            "口蓋舌弓",
+            "こうがいぜっきゅう",
+            "Kōgai zekkyū",
+            "입천장혀활",
+            "ipcheonjanghyeohwal",
+            "腭舌弓",
+            "è shé gōng"
+          ],
+          [
+            "Palatopharyngeal arch",
+            "口蓋咽頭弓",
+            "こうがいいんとうきゅう",
+            "Kōgai intōkyū",
+            "입천장인두활",
+            "ipcheonjanginduhwal",
+            "腭咽弓",
+            "è yān gōng"
+          ]
+        ],
+        "id": "tongue68-8",
+        "multilingual": true,
+        "koStatus": "draft"
+      },
+      {
+        "title": "Xương và mốc giải phẫu – Bones and landmarks",
+        "headers": [
+          "English",
+          "Kanji / Kana",
+          "Hiragana",
+          "Romaji",
+          "Korean (Hangul)",
+          "Korean Romanization",
+          "Chinese (Hanzi)",
+          "Pinyin"
+        ],
+        "rows": [
+          [
+            "Ramus of mandible",
+            "下顎枝",
+            "かがくし",
+            "Kagakushi",
+            "아래턱뼈가지",
+            "araeteokppyeogaji",
+            "下颌支",
+            "xià hé zhī"
+          ],
+          [
+            "Lingula of mandible",
+            "下顎小舌",
+            "かがくしょうぜつ",
+            "Kagaku shōzetsu",
+            "아래턱뼈혀",
+            "araeteokppyeohyeo",
+            "下颌小舌",
+            "xià hé xiǎo shé"
+          ],
+          [
+            "Mandibular canal",
+            "下顎管",
+            "かがくかん",
+            "Kagakukan",
+            "아래턱뼈관",
+            "araeteokppyeogwan",
+            "下颌管",
+            "xià hé guǎn"
+          ],
+          [
+            "Axis (C2)",
+            "軸椎",
+            "じくつい",
+            "Jikutsui",
+            "중쇠뼈",
+            "jungsoeppyeo",
+            "枢椎",
+            "shū zhuī"
+          ],
+          [
+            "Hyoid bone",
+            "舌骨",
+            "ぜっこつ",
+            "Zekkotsu",
+            "목뿔뼈",
+            "mokppulppyeo",
+            "舌骨",
+            "shé gǔ"
+          ],
+          [
+            "First molar tooth",
+            "第一大臼歯",
+            "だいいちだいきゅうし",
+            "Daiichi daikyūshi",
+            "첫째큰어금니",
+            "cheotjjaekeuneogeumni",
+            "第一磨牙",
+            "dì yī mó yá"
+          ]
+        ],
+        "id": "tongue68-9",
+        "multilingual": true,
+        "koStatus": "draft"
+      },
+      {
+        "title": "Mặt cắt và vùng – Sections and regions",
+        "headers": [
+          "English",
+          "Kanji / Kana",
+          "Hiragana",
+          "Romaji",
+          "Korean (Hangul)",
+          "Korean Romanization",
+          "Chinese (Hanzi)",
+          "Pinyin"
+        ],
+        "rows": [
+          [
+            "Tongue",
+            "舌",
+            "した",
+            "Shita",
+            "혀",
+            "hyeo",
+            "舌",
+            "shé"
+          ],
+          [
+            "Horizontal section",
+            "水平断",
+            "すいへいだん",
+            "Suiheidan",
+            "수평단면",
+            "supyeongdanmyeon",
+            "水平切面",
+            "shuǐ píng qiē miàn"
+          ],
+          [
+            "Coronal section",
+            "冠状断",
+            "かんじょうだん",
+            "Kanjōdan",
+            "관상단면",
+            "gwansangdanmyeon",
+            "冠状切面",
+            "guān zhuàng qiē miàn"
+          ],
+          [
+            "Superior view",
+            "上面観",
+            "じょうめんかん",
+            "Jōmenkan",
+            "위에서 본 모습",
+            "wieseo bon moseup",
+            "上面观",
+            "shàng miàn guān"
+          ],
+          [
+            "Anterior view",
+            "前面観",
+            "ぜんめんかん",
+            "Zenmenkan",
+            "앞에서 본 모습",
+            "apeseo bon moseup",
+            "前面观",
+            "qián miàn guān"
+          ]
+        ],
+        "id": "tongue68-10",
+        "multilingual": true,
+        "koStatus": "draft"
+      }
+    ],
+    "notes": [
+      "Hình trên: mặt cắt ngang dưới lưỡi xương hàm dưới, nhìn từ trên, thể hiện giường tuyến mang tai. Hình dưới: mặt cắt trán phía sau răng cối lớn thứ nhất, nhìn từ trước, thể hiện tuyến dưới lưỡi và tuyến dưới hàm.",
+      "Bốn cơ nội tại và bốn cơ ngoại lai của lưỡi được tách thành từng mục để ôn tập. Các chú thích ghép mạch–thần kinh được tách riêng; một số tên mặt cắt và vùng lấy từ chú thích mô tả.",
+      "Lưu ý khi đọc hình: chú thích bao cảnh liệt kê CN IX, X, XII; không nên suy ra cả IX và XII luôn nằm trong bao cảnh. Theo mô tả giải phẫu kinh điển, thành phần chính là động mạch cảnh, tĩnh mạch cảnh trong và thần kinh lang thang.",
+      "Đối chiếu một số thuật ngữ: 日本解剖学会 (anatomy.or.jp/file/pdf/yougo/kaibo5.pdf); MEDO (medo.jp/anatomy_j.htm); 日本耳鼻咽喉科学会 Web用語集 (glossary.jibika.or.jp). Chưa kiểm chứng riêng từng cách đọc."
+    ]
+  },
+  {
+    "id": "vocab",
+    "label": "Từ vựng nền",
+    "title": "Từ vựng nền tảng và phẫu tích",
+    "jp": "解剖学の基本用語",
+    "reading": "かいぼうがくのきほんようご · Kaibōgaku no kihon yōgo",
+    "desc": "Tổng hợp các thành tố và thuật ngữ bổ sung từ các bảng trước",
+    "groups": [
+      {
+        "title": "Cấu trúc và hệ cơ quan",
+        "headers": [
+          "English",
+          "Kanji / Kana",
+          "Hiragana",
+          "Romaji",
+          "Korean (Hangul)",
+          "Korean Romanization",
+          "Chinese (Hanzi)",
+          "Pinyin"
+        ],
+        "rows": [
+          [
+            "Muscle",
+            "筋",
+            "きん",
+            "Kin",
+            "근육",
+            "geunyuk",
+            "肌",
+            "jī"
+          ],
+          [
+            "Artery",
+            "動脈",
+            "どうみゃく",
+            "Dōmyaku",
+            "동맥",
+            "dongmaek",
+            "动脉",
+            "dòng mài"
+          ],
+          [
+            "Vein",
+            "静脈",
+            "じょうみゃく",
+            "Jōmyaku",
+            "정맥",
+            "jeongmaek",
+            "静脉",
+            "jìng mài"
+          ],
+          [
+            "Nerve",
+            "神経",
+            "しんけい",
+            "Shinkei",
+            "신경",
+            "singyeong",
+            "神经",
+            "shén jīng"
+          ],
+          [
+            "Bone",
+            "骨",
+            "こつ",
+            "Kotsu",
+            "뼈",
+            "ppyeo",
+            "骨",
+            "gǔ"
+          ],
+          [
+            "Joint",
+            "関節",
+            "かんせつ",
+            "Kansetsu",
+            "관절",
+            "gwanjeol",
+            "关节",
+            "guān jié"
+          ],
+          [
+            "Ligament",
+            "靱帯",
+            "じんたい",
+            "Jintai",
+            "인대",
+            "indae",
+            "韧带",
+            "rèn dài"
+          ],
+          [
+            "Tendon",
+            "腱",
+            "けん",
+            "Ken",
+            "힘줄",
+            "himjul",
+            "肌腱",
+            "jī jiàn"
+          ],
+          [
+            "Aponeurosis",
+            "腱膜",
+            "けんまく",
+            "Kenmaku",
+            "널힘줄",
+            "neolhimjul",
+            "腱膜",
+            "jiàn mó"
+          ],
+          [
+            "Fascia",
+            "筋膜",
+            "きんまく",
+            "Kinmaku",
+            "근막",
+            "geunmak",
+            "筋膜",
+            "jīn mó"
+          ],
+          [
+            "Skin",
+            "皮膚",
+            "ひふ",
+            "Hifu",
+            "피부",
+            "pibu",
+            "皮肤",
+            "pí fū"
+          ],
+          [
+            "Cutaneous nerve",
+            "皮神経",
+            "ひしんけい",
+            "Hi shinkei",
+            "피부신경",
+            "pibusingyeong",
+            "皮神经",
+            "pí shén jīng"
+          ],
+          [
+            "Flexor muscle",
+            "屈筋",
+            "くっきん",
+            "Kukkin",
+            "굽힘근",
+            "gupimgeun",
+            "屈肌",
+            "qū jī"
+          ],
+          [
+            "Extensor muscle",
+            "伸筋",
+            "しんきん",
+            "Shinkin",
+            "폄근",
+            "pyeomgeun",
+            "伸肌",
+            "shēn jī"
+          ],
+          [
+            "Plexus",
+            "神経叢",
+            "しんけいそう",
+            "Shinkeisō",
+            "신경얼기",
+            "singyeongeolgi",
+            "神经丛",
+            "shén jīng cóng"
+          ],
+          [
+            "Carpus",
+            "手根",
+            "しゅこん",
+            "Shukon",
+            "손목",
+            "sonmok",
+            "腕",
+            "wàn"
+          ],
+          [
+            "Branch",
+            "枝",
+            "し",
+            "Shi",
+            "가지",
+            "gaji",
+            "支",
+            "zhī"
+          ],
+          [
+            "Root",
+            "根",
+            "こん",
+            "Kon",
+            "뿌리",
+            "ppuri",
+            "根",
+            "gēn"
+          ],
+          [
+            "Trunk",
+            "幹",
+            "かん",
+            "Kan",
+            "줄기",
+            "julgi",
+            "干",
+            "gàn"
+          ],
+          [
+            "Cord",
+            "束",
+            "そく",
+            "Soku",
+            "다발",
+            "dabal",
+            "束",
+            "shù"
+          ]
+        ],
+        "id": "vocab-0",
+        "multilingual": true,
+        "koStatus": "draft"
+      },
+      {
+        "title": "Vùng cơ thể",
+        "headers": [
+          "English",
+          "Kanji / Kana",
+          "Hiragana",
+          "Romaji",
+          "Korean (Hangul)",
+          "Korean Romanization",
+          "Chinese (Hanzi)",
+          "Pinyin"
+        ],
+        "rows": [
+          [
+            "Shoulder",
+            "肩",
+            "かた",
+            "Kata",
+            "어깨",
+            "eokkae",
+            "肩",
+            "jiān"
+          ],
+          [
+            "Axilla",
+            "腋窩",
+            "えきか",
+            "Ekika",
+            "겨드랑",
+            "gyeodeurang",
+            "腋窝",
+            "yè wō"
+          ],
+          [
+            "Scapula",
+            "肩甲骨",
+            "けんこうこつ",
+            "Kenkōkotsu",
+            "어깨뼈",
+            "eokkaeppyeo",
+            "肩胛骨",
+            "jiān jiǎ gǔ"
+          ],
+          [
+            "Clavicle",
+            "鎖骨",
+            "さこつ",
+            "Sakotsu",
+            "빗장뼈",
+            "bitjangppyeo",
+            "锁骨",
+            "suǒ gǔ"
+          ],
+          [
+            "Thorax",
+            "胸郭",
+            "きょうかく",
+            "Kyōkaku",
+            "가슴우리",
+            "gaseumuri",
+            "胸廓",
+            "xiōng kuò"
+          ],
+          [
+            "Arm",
+            "上腕",
+            "じょうわん",
+            "Jōwan",
+            "위팔",
+            "wipal",
+            "臂",
+            "bì"
+          ],
+          [
+            "Forearm",
+            "前腕",
+            "ぜんわん",
+            "Zenwan",
+            "아래팔",
+            "araepal",
+            "前臂",
+            "qián bì"
+          ],
+          [
+            "Gluteal region",
+            "殿部",
+            "でんぶ",
+            "Denbu",
+            "볼기부위",
+            "bolgibuwi",
+            "臀部",
+            "tún bù"
+          ],
+          [
+            "Hip joint",
+            "股関節",
+            "こかんせつ",
+            "Kokansetsu",
+            "엉덩관절",
+            "eongdeonggwanjeol",
+            "髋关节",
+            "kuān guān jié"
+          ],
+          [
+            "Thigh",
+            "大腿",
+            "だいたい",
+            "Daitai",
+            "넙다리",
+            "neopdari",
+            "大腿",
+            "dà tuǐ"
+          ],
+          [
+            "Leg",
+            "下腿",
+            "かたい",
+            "Katai",
+            "종아리",
+            "jongari",
+            "小腿",
+            "xiǎo tuǐ"
+          ],
+          [
+            "Popliteal fossa",
+            "膝窩",
+            "しつか",
+            "Shitsuka",
+            "오금",
+            "ogeum",
+            "腘窝",
+            "guó wō"
+          ]
+        ],
+        "id": "vocab-1",
+        "multilingual": true,
+        "koStatus": "draft"
+      },
+      {
+        "title": "Vị trí và hình thái",
+        "headers": [
+          "English",
+          "Kanji / Kana",
+          "Hiragana",
+          "Romaji",
+          "Korean (Hangul)",
+          "Korean Romanization",
+          "Chinese (Hanzi)",
+          "Pinyin"
+        ],
+        "rows": [
+          [
+            "Radial",
+            "橈側",
+            "とうそく",
+            "Tōsoku",
+            "노쪽",
+            "nojjok",
+            "桡侧",
+            "ráo cè"
+          ],
+          [
+            "Ulnar",
+            "尺側",
+            "しゃくそく",
+            "Shakusoku",
+            "자쪽",
+            "jajjok",
+            "尺侧",
+            "chǐ cè"
+          ],
+          [
+            "Medial",
+            "内側",
+            "ないそく",
+            "Naisoku",
+            "안쪽",
+            "anjjok",
+            "内侧",
+            "nèi cè"
+          ],
+          [
+            "Lateral",
+            "外側",
+            "がいそく",
+            "Gaisoku",
+            "가쪽",
+            "gajjok",
+            "外侧",
+            "wài cè"
+          ],
+          [
+            "Superior (prefix)",
+            "上",
+            "じょう",
+            "Jō",
+            "위",
+            "wi",
+            "上",
+            "shàng"
+          ],
+          [
+            "Inferior (prefix)",
+            "下",
+            "か",
+            "Ka",
+            "아래",
+            "arae",
+            "下",
+            "xià"
+          ],
+          [
+            "Anterior (prefix)",
+            "前",
+            "ぜん",
+            "Zen",
+            "앞",
+            "ap",
+            "前",
+            "qián"
+          ],
+          [
+            "Posterior (prefix)",
+            "後",
+            "こう",
+            "Kō",
+            "뒤",
+            "dwi",
+            "后",
+            "hòu"
+          ],
+          [
+            "Deep (prefix)",
+            "深",
+            "しん",
+            "Shin",
+            "깊은",
+            "gipeun",
+            "深",
+            "shēn"
+          ],
+          [
+            "Collateral",
+            "側副",
+            "そくふく",
+            "Sokufuku",
+            "곁",
+            "gyeot",
+            "侧副",
+            "cè fù"
+          ],
+          [
+            "Circumflex",
+            "回旋",
+            "かいせん",
+            "Kaisen",
+            "휘돌이",
+            "hwidori",
+            "旋",
+            "xuán"
+          ],
+          [
+            "Large",
+            "大",
+            "だい",
+            "Dai",
+            "큰",
+            "keun",
+            "大",
+            "dà"
+          ],
+          [
+            "Middle",
+            "中",
+            "ちゅう",
+            "Chū",
+            "중간",
+            "junggan",
+            "中",
+            "zhōng"
+          ],
+          [
+            "Small",
+            "小",
+            "しょう",
+            "Shō",
+            "작은",
+            "jageun",
+            "小",
+            "xiǎo"
+          ],
+          [
+            "Half",
+            "半",
+            "はん",
+            "Han",
+            "반",
+            "ban",
+            "半",
+            "bàn"
+          ],
+          [
+            "Membrane",
+            "膜",
+            "まく",
+            "Maku",
+            "막",
+            "mak",
+            "膜",
+            "mó"
+          ],
+          [
+            "-like",
+            "様",
+            "よう",
+            "Yō",
+            "모양",
+            "moyang",
+            "样",
+            "yàng"
+          ],
+          [
+            "Two heads",
+            "二頭",
+            "にとう",
+            "Nitō",
+            "두갈래",
+            "dugallae",
+            "二头",
+            "èr tóu"
+          ],
+          [
+            "Twin",
+            "双子",
+            "そうし",
+            "Sōshi",
+            "쌍둥이",
+            "ssangdungi",
+            "孖",
+            "zī"
+          ],
+          [
+            "Quadrate",
+            "方形",
+            "ほうけい",
+            "Hōkei",
+            "네모",
+            "nemo",
+            "方形",
+            "fāng xíng"
+          ],
+          [
+            "Adduction",
+            "内転",
+            "ないてん",
+            "Naiten",
+            "모음",
+            "moeum",
+            "内收",
+            "nèi shōu"
+          ],
+          [
+            "Tubercle / tuberosity",
+            "結節",
+            "けっせつ",
+            "Kessetsu",
+            "결절",
+            "gyeoljeol",
+            "结节",
+            "jié jié"
+          ]
+        ],
+        "id": "vocab-2",
+        "multilingual": true,
+        "koStatus": "draft"
+      },
+      {
+        "title": "Phẫu tích và mô tả",
+        "headers": [
+          "English",
+          "Kanji / Kana",
+          "Hiragana",
+          "Romaji",
+          "Korean (Hangul)",
+          "Korean Romanization",
+          "Chinese (Hanzi)",
+          "Pinyin"
+        ],
+        "rows": [
+          [
+            "Anatomy",
+            "解剖学",
+            "かいぼうがく",
+            "Kaibōgaku",
+            "해부학",
+            "haebuhak",
+            "解剖学",
+            "jiě pōu xué"
+          ],
+          [
+            "Dissection",
+            "解剖",
+            "かいぼう",
+            "Kaibō",
+            "해부",
+            "haebu",
+            "解剖",
+            "jiě pōu"
+          ],
+          [
+            "Superficial layer",
+            "浅層",
+            "せんそう",
+            "Sensō",
+            "얕은층",
+            "yateuncheung",
+            "浅层",
+            "qiǎn céng"
+          ],
+          [
+            "Deep layer",
+            "深層",
+            "しんそう",
+            "Shinsō",
+            "깊은층",
+            "gipeuncheung",
+            "深层",
+            "shēn céng"
+          ],
+          [
+            "Superficial dissection",
+            "浅層の解剖",
+            "せんそうのかいぼう",
+            "Sensō no kaibō",
+            "얕은층 해부",
+            "yateuncheung haebu",
+            "浅层解剖",
+            "qiǎn céng jiě pōu"
+          ],
+          [
+            "Deep dissection",
+            "深層の解剖",
+            "しんそうのかいぼう",
+            "Shinsō no kaibō",
+            "깊은층 해부",
+            "gipeuncheung haebu",
+            "深层解剖",
+            "shēn céng jiě pōu"
+          ],
+          [
+            "Posterior view",
+            "後面",
+            "こうめん",
+            "Kōmen",
+            "뒤에서 본 모습",
+            "dwieseo bon moseup",
+            "后面观",
+            "hòu miàn guān"
+          ],
+          [
+            "Anterior view",
+            "前面",
+            "ぜんめん",
+            "Zenmen",
+            "앞에서 본 모습",
+            "apeseo bon moseup",
+            "前面观",
+            "qián miàn guān"
+          ],
+          [
+            "Cut",
+            "切断",
+            "せつだん",
+            "Setsudan",
+            "절단",
+            "jeoldan",
+            "切断",
+            "qiē duàn"
+          ],
+          [
+            "Reflected",
+            "翻転",
+            "ほんてん",
+            "Honten",
+            "젖힘",
+            "jeotim",
+            "翻转",
+            "fān zhuǎn"
+          ],
+          [
+            "Cut and reflected",
+            "切断・翻転",
+            "せつだん・ほんてん",
+            "Setsudan · Honten",
+            "절단하고 젖힘",
+            "jeoldanhago jeotim",
+            "切断及翻转",
+            "qiē duàn jí fān zhuǎn"
+          ],
+          [
+            "Anatomical variation",
+            "解剖学的変異",
+            "かいぼうがくてきへんい",
+            "Kaibōgakuteki hen'i",
+            "해부학적 변이",
+            "haebuhakjeok byeoni",
+            "解剖变异",
+            "jiě pōu biàn yì"
+          ],
+          [
+            "Anastomosis",
+            "吻合",
+            "ふんごう",
+            "Fungō",
+            "문합",
+            "munhap",
+            "吻合",
+            "wěn hé"
+          ],
+          [
+            "Origin (muscle)",
+            "起始",
+            "きし",
+            "Kishi",
+            "이는곳",
+            "ineungot",
+            "起点",
+            "qǐ diǎn"
+          ],
+          [
+            "Insertion (muscle)",
+            "停止",
+            "ていし",
+            "Teishi",
+            "닿는곳",
+            "danneungot",
+            "止点",
+            "zhǐ diǎn"
+          ],
+          [
+            "Innervation",
+            "神経支配",
+            "しんけいしはい",
+            "Shinkei shihai",
+            "신경지배",
+            "singyeongjibae",
+            "神经支配",
+            "shén jīng zhī pèi"
+          ],
+          [
+            "Blood supply",
+            "血液供給",
+            "けつえききょうきゅう",
+            "Ketsueki kyōkyū",
+            "혈액공급",
+            "hyeoraekgonggeup",
+            "血液供应",
+            "xuè yè gōng yìng"
+          ],
+          [
+            "Branching",
+            "分岐",
+            "ぶんき",
+            "Bunki",
+            "분지",
+            "bunji",
+            "分支",
+            "fēn zhī"
+          ],
+          [
+            "Communication",
+            "交通",
+            "こうつう",
+            "Kōtsū",
+            "교통",
+            "gyotong",
+            "交通",
+            "jiāo tōng"
+          ],
+          [
+            "Accompany",
+            "伴行",
+            "はんこう",
+            "Hankō",
+            "동반",
+            "dongban",
+            "伴行",
+            "bàn xíng"
+          ]
+        ],
+        "id": "vocab-3",
+        "multilingual": true,
+        "koStatus": "draft"
+      }
+    ],
+    "notes": [
+      "Cách đọc thành tố có thể thay đổi tùy từ ghép; các cách đọc trong bảng là theo ngữ cảnh thuật ngữ đang học."
+    ]
+  },
+  {
+    "id": "kanji",
+    "label": "Gốc Kanji",
+    "title": "Gốc từ Kanji: 神経",
+    "jp": "神経",
+    "reading": "しんけい · Shinkei · Thần kinh",
+    "desc": "Từ nguyên, thành tố Hán tự và mở rộng từ vựng",
+    "intro": [
+      [
+        "神",
+        "しん · Shin · Thần",
+        "礻 (bộ Thị) + 申 (Thân, thành phần biểu âm). Nghĩa: thần linh, tinh thần."
+      ],
+      [
+        "経",
+        "けい · Kei · Kinh",
+        "Dạng giản hóa của 經 (糸 + 巠). Nghĩa gốc: sợi dọc của khung dệt; mở rộng thành đường đi, đường dẫn."
+      ]
+    ],
+    "groups": [
+      {
+        "title": "Mở rộng từ cùng gốc Kanji",
+        "headers": [
+          "English",
+          "Kanji / Kana",
+          "Hiragana",
+          "Romaji",
+          "Korean (Hangul)",
+          "Korean Romanization",
+          "Chinese (Hanzi)",
+          "Pinyin",
+          "Hán Việt"
+        ],
+        "rows": [
+          [
+            "Nerve",
+            "神経",
+            "しんけい",
+            "Shinkei",
+            "신경",
+            "singyeong",
+            "神经",
+            "shén jīng",
+            "Thần kinh"
+          ],
+          [
+            "Nervous system",
+            "神経系",
+            "しんけいけい",
+            "Shinkeikei",
+            "신경계통",
+            "singyeonggyetong",
+            "神经系统",
+            "shén jīng xì tǒng",
+            "Thần kinh hệ"
+          ],
+          [
+            "Mind / spirit",
+            "精神",
+            "せいしん",
+            "Seishin",
+            "정신",
+            "jeongsin",
+            "精神",
+            "jīng shén",
+            "Tinh thần"
+          ],
+          [
+            "Ganglion",
+            "神経節",
+            "しんけいせつ",
+            "Shinkeisetsu",
+            "신경절",
+            "singyeongjeol",
+            "神经节",
+            "shén jīng jié",
+            "Thần kinh tiết"
+          ],
+          [
+            "Nerve plexus",
+            "神経叢",
+            "しんけいそう",
+            "Shinkeisō",
+            "신경얼기",
+            "singyeongeolgi",
+            "神经丛",
+            "shén jīng cóng",
+            "Thần kinh tùng"
+          ],
+          [
+            "Pathway",
+            "経路",
+            "けいろ",
+            "Keiro",
+            "경로",
+            "gyeongno",
+            "通路",
+            "tōng lù",
+            "Kinh lộ"
+          ],
+          [
+            "Meridian",
+            "経脈",
+            "けいみゃく",
+            "Keimyaku",
+            "경맥",
+            "gyeongmaek",
+            "经脉",
+            "jīng mài",
+            "Kinh mạch"
+          ],
+          [
+            "Course / progress",
+            "経過",
+            "けいか",
+            "Keika",
+            "경과",
+            "gyeonggwa",
+            "经过",
+            "jīng guò",
+            "Kinh quá"
+          ],
+          [
+            "Experience",
+            "経験",
+            "けいけん",
+            "Keiken",
+            "경험",
+            "gyeongheom",
+            "经验",
+            "jīng yàn",
+            "Kinh nghiệm"
+          ],
+          [
+            "Longitude",
+            "経度",
+            "けいど",
+            "Keido",
+            "경도",
+            "gyeongdo",
+            "经度",
+            "jīng dù",
+            "Kinh độ"
+          ]
+        ],
+        "id": "kanji-0",
+        "multilingual": true,
+        "koStatus": "draft"
+      },
+      {
+        "title": "Thuật ngữ thần kinh thường gặp",
+        "headers": [
+          "English",
+          "Kanji / Kana",
+          "Hiragana",
+          "Romaji",
+          "Korean (Hangul)",
+          "Korean Romanization",
+          "Chinese (Hanzi)",
+          "Pinyin"
+        ],
+        "rows": [
+          [
+            "Nerve root",
+            "神経根",
+            "しんけいこん",
+            "Shinkeikon",
+            "신경뿌리",
+            "singyeongppuri",
+            "神经根",
+            "shén jīng gēn"
+          ],
+          [
+            "Nerve fiber",
+            "神経線維",
+            "しんけいせんい",
+            "Shinkei sen'i",
+            "신경섬유",
+            "singyeongseomyu",
+            "神经纤维",
+            "shén jīng xiān wéi"
+          ],
+          [
+            "Innervation",
+            "神経支配",
+            "しんけいしはい",
+            "Shinkei shihai",
+            "신경지배",
+            "singyeongjibae",
+            "神经支配",
+            "shén jīng zhī pèi"
+          ],
+          [
+            "Neurosurgery",
+            "脳神経外科",
+            "のうしんけいげか",
+            "Nōshinkei geka",
+            "신경외과",
+            "singyeongoegwa",
+            "神经外科",
+            "shén jīng wài kē"
+          ],
+          [
+            "Neurology",
+            "神経内科",
+            "しんけいないか",
+            "Shinkei naika",
+            "신경과",
+            "singyeonggwa",
+            "神经内科",
+            "shén jīng nèi kē"
+          ]
+        ],
+        "id": "kanji-1",
+        "multilingual": true,
+        "koStatus": "draft"
+      },
+      {
+        "title": "So sánh từ nguyên Đông – Tây",
+        "headers": [
+          "Đặc điểm",
+          "神経 – Shinkei",
+          "Nerve – Nervus"
+        ],
+        "rows": [
+          [
+            "Nguồn gốc",
+            "Hán tự ghép tại Nhật Bản",
+            "Latin"
+          ],
+          [
+            "Nghĩa gốc (cách giải thích)",
+            "Đường dẫn truyền thần khí",
+            "Dây, gân"
+          ],
+          [
+            "Cơ sở đặt tên",
+            "Quan niệm chức năng",
+            "Đặc điểm hình thái"
+          ],
+          [
+            "Hình ảnh ghi nhớ",
+            "Đường dẫn",
+            "Sợi dây"
+          ]
+        ],
+        "id": "kanji-2"
+      }
+    ],
+    "notes": [
+      "Cách giải thích từ nguyên thường gặp: 神気 (しんき, shinki) + 経脈 (けいみゃく, keimyaku) → 神経. Thuật ngữ gắn với bản dịch y học 解体新書 (Kaitai Shinsho, 1774) của Sugita Genpaku và cộng sự. Chi tiết lịch sử này được tổng hợp từ câu trả lời trước, chưa kiểm chứng trực tiếp văn bản gốc.",
+      "Đây là mẹo ghi nhớ từ nguyên, không phải định nghĩa sinh lý học hiện đại."
+    ]
+  },
+  {
+    "id": "phrases",
+    "label": "Mẫu câu",
+    "title": "Mẫu câu thực tập và phẫu tích",
+    "jp": "解剖実習",
+    "reading": "かいぼうじっしゅう · Kaibō jisshū",
+    "desc": "10 mẫu câu Anh – Nhật – Hiragana – Romaji – Việt",
+    "groups": [],
+    "phrases": [
+      [
+        "Cánh tay sau",
+        "The deep brachial artery accompanies the radial nerve.",
+        "上腕深動脈は橈骨神経と伴行する。",
+        "じょうわんしんどうみゃくはとうこつしんけいとはんこうする。",
+        "Jōwan shin dōmyaku wa tōkotsu shinkei to hankō suru.",
+        "Động mạch cánh tay sâu đi tùy hành với thần kinh quay."
+      ],
+      [
+        "Cánh tay sau",
+        "The deep brachial artery divides into the radial collateral and middle collateral arteries.",
+        "上腕深動脈は橈側側副動脈と中側副動脈に分岐する。",
+        "じょうわんしんどうみゃくはとうそくそくふくどうみゃくとちゅうそくふくどうみゃくにぶんきする。",
+        "Jōwan shin dōmyaku wa tōsoku sokufuku dōmyaku to chū sokufuku dōmyaku ni bunki suru.",
+        "Động mạch cánh tay sâu chia thành động mạch bên quay và động mạch bên giữa."
+      ],
+      [
+        "Mông – đùi sau",
+        "The sciatic nerve passes inferior to the piriformis muscle.",
+        "坐骨神経は梨状筋の下を通る。",
+        "ざこつしんけいはりじょうきんのしたをとおる。",
+        "Zakotsu shinkei wa rijōkin no shita o tōru.",
+        "Thần kinh ngồi đi phía dưới cơ hình lê (dạng điển hình)."
+      ],
+      [
+        "Mông – đùi sau",
+        "The sciatic nerve divides into the tibial nerve and the common fibular nerve.",
+        "坐骨神経は脛骨神経と総腓骨神経に分岐する。",
+        "ざこつしんけいはけいこつしんけいとそうひこつしんけいにぶんきする。",
+        "Zakotsu shinkei wa keikotsu shinkei to sōhikotsu shinkei ni bunki suru.",
+        "Thần kinh ngồi chia thành thần kinh chày và thần kinh mác chung."
+      ],
+      [
+        "Mông – đùi sau",
+        "The tibial nerve passes beneath the tendinous arch of the soleus muscle.",
+        "脛骨神経はヒラメ筋腱弓の下を通る。",
+        "けいこつしんけいはひらめきんけんきゅうのしたをとおる。",
+        "Keikotsu shinkei wa hiramekin kenkyū no shita o tōru.",
+        "Thần kinh chày đi dưới cung gân cơ dép."
+      ],
+      [
+        "Đám rối cánh tay",
+        "The brachial plexus is formed by the anterior rami of C5–T1 spinal nerves.",
+        "腕神経叢は第5頸神経から第1胸神経までの前枝によって形成される。",
+        "わんしんけいそうはだいごけいしんけいからだいいちきょうしんけいまでのぜんしによってけいせいされる。",
+        "Wanshinkeisō wa daigo kei shinkei kara daiichi kyō shinkei made no zenshi ni yotte keisei sareru.",
+        "Đám rối thần kinh cánh tay được hình thành từ các nhánh trước thần kinh gai sống C5–T1."
+      ],
+      [
+        "Vai – nách",
+        "The musculocutaneous nerve pierces the coracobrachialis muscle.",
+        "筋皮神経は烏口腕筋を貫通する。",
+        "きんぴしんけいはうこうわんきんをかんつうする。",
+        "Kinpi shinkei wa ukōwankin o kantsū suru.",
+        "Thần kinh cơ bì xuyên qua cơ quạ cánh tay (dạng điển hình)."
+      ],
+      [
+        "Vai – nách",
+        "The thoracodorsal nerve innervates the latissimus dorsi muscle.",
+        "胸背神経は広背筋を支配する。",
+        "きょうはいしんけいはこうはいきんをしはいする。",
+        "Kyōhai shinkei wa kōhaikin o shihai suru.",
+        "Thần kinh ngực lưng chi phối cơ lưng rộng."
+      ],
+      [
+        "Vai – nách",
+        "The axillary nerve accompanies the posterior circumflex humeral artery.",
+        "腋窩神経は後上腕回旋動脈と伴行する。",
+        "えきかしんけいはこうじょうわんかいせんどうみゃくとはんこうする。",
+        "Ekika shinkei wa kōjōwan kaisen dōmyaku to hankō suru.",
+        "Thần kinh nách đi tùy hành với động mạch mũ cánh tay sau."
+      ],
+      [
+        "Vai – nách",
+        "The long thoracic nerve innervates the serratus anterior muscle.",
+        "長胸神経は前鋸筋を支配する。",
+        "ちょうきょうしんけいはぜんきょきんをしはいする。",
+        "Chōkyō shinkei wa zenkyokin o shihai suru.",
+        "Thần kinh ngực dài chi phối cơ răng trước."
+      ]
+    ]
+  },
+  {
+    "id": "brain149",
+    "label": "149 · Động mạch não",
+    "title": "Động mạch cấp máu cho não – sơ đồ",
+    "jp": "脳の動脈",
+    "reading": "のうのどうみゃく",
+    "desc": "Netter Plate 149 · Arteries to Brain: Schema · Đầu – mặt – cổ / Hệ tuần hoàn",
+    "groups": [
+      {
+        "id": "brain149-0",
+        "title": "Động mạch chủ và các thân động mạch lớn",
+        "headers": [
+          "English",
+          "Kanji / Kana",
+          "Hiragana",
+          "Romaji",
+          "Korean (Hangul)",
+          "Korean Romanization",
+          "Chinese (Hanzi)",
+          "Pinyin"
+        ],
+        "rows": [
+          [
+            "Aorta",
+            "大動脈",
+            "だいどうみゃく",
+            "Dai dōmyaku",
+            "대동맥",
+            "daedongmaek",
+            "主动脉",
+            "zhǔ dòng mài"
+          ],
+          [
+            "Ascending aorta",
+            "上行大動脈",
+            "じょうこうだいどうみゃく",
+            "Jōkō dai dōmyaku",
+            "오름대동맥",
+            "oreum daedongmaek",
+            "升主动脉",
+            "shēng zhǔ dòng mài"
+          ],
+          [
+            "Arch of aorta",
+            "大動脈弓",
+            "だいどうみゃくきゅう",
+            "Dai dōmyakukyū",
+            "대동맥활",
+            "daedongmaekhwal",
+            "主动脉弓",
+            "zhǔ dòng mài gōng"
+          ],
+          [
+            "Descending aorta",
+            "下行大動脈",
+            "かこうだいどうみゃく",
+            "Kakō dai dōmyaku",
+            "내림대동맥",
+            "naerim daedongmaek",
+            "降主动脉",
+            "jiàng zhǔ dòng mài"
+          ],
+          [
+            "Brachiocephalic trunk",
+            "腕頭動脈",
+            "わんとうどうみゃく",
+            "Wantō dōmyaku",
+            "팔머리동맥",
+            "palmeori dongmaek",
+            "头臂干",
+            "tóu bì gàn"
+          ],
+          [
+            "Common carotid artery",
+            "総頸動脈",
+            "そうけいどうみゃく",
+            "Sōkei dōmyaku",
+            "온목동맥",
+            "onmok dongmaek",
+            "颈总动脉",
+            "jǐng zǒng dòng mài"
+          ],
+          [
+            "Vertebral artery",
+            "椎骨動脈",
+            "ついこつどうみゃく",
+            "Tsuikotsu dōmyaku",
+            "척추동맥",
+            "cheokchu dongmaek",
+            "椎动脉",
+            "zhuī dòng mài"
+          ],
+          [
+            "Thyrocervical trunk",
+            "甲状頸動脈幹",
+            "こうじょうけいどうみゃくかん",
+            "Kōjōkei dōmyakukan",
+            "갑상목동맥줄기",
+            "gapsangmok dongmaekjulgi",
+            "甲状颈干",
+            "jiǎ zhuàng jǐng gàn"
+          ],
+          [
+            "Costocervical trunk",
+            "肋頸動脈幹",
+            "ろっけいどうみゃくかん",
+            "Rokkei dōmyakukan",
+            "갈비목동맥줄기",
+            "galbimok dongmaekjulgi",
+            "肋颈干",
+            "lèi jǐng gàn"
+          ]
+        ],
+        "multilingual": true,
+        "koStatus": "draft"
+      },
+      {
+        "id": "brain149-1",
+        "title": "Các động mạch não và động mạch thông",
+        "headers": [
+          "English",
+          "Kanji / Kana",
+          "Hiragana",
+          "Romaji",
+          "Korean (Hangul)",
+          "Korean Romanization",
+          "Chinese (Hanzi)",
+          "Pinyin"
+        ],
+        "rows": [
+          [
+            "Anterior cerebral artery",
+            "前大脳動脈",
+            "ぜんだいのうどうみゃく",
+            "Zendainō dōmyaku",
+            "앞대뇌동맥",
+            "apdaenoe dongmaek",
+            "大脑前动脉",
+            "dà nǎo qián dòng mài"
+          ],
+          [
+            "Middle cerebral artery",
+            "中大脳動脈",
+            "ちゅうだいのうどうみゃく",
+            "Chūdainō dōmyaku",
+            "중간대뇌동맥",
+            "junggan daenoe dongmaek",
+            "大脑中动脉",
+            "dà nǎo zhōng dòng mài"
+          ],
+          [
+            "Posterior cerebral artery",
+            "後大脳動脈",
+            "こうだいのうどうみゃく",
+            "Kōdainō dōmyaku",
+            "뒤대뇌동맥",
+            "dwi daenoe dongmaek",
+            "大脑后动脉",
+            "dà nǎo hòu dòng mài"
+          ],
+          [
+            "Anterior communicating artery",
+            "前交通動脈",
+            "ぜんこうつうどうみゃく",
+            "Zenkōtsū dōmyaku",
+            "앞교통동맥",
+            "apgyotong dongmaek",
+            "前交通动脉",
+            "qián jiāo tōng dòng mài"
+          ],
+          [
+            "Posterior communicating artery",
+            "後交通動脈",
+            "こうこうつうどうみゃく",
+            "Kōkōtsū dōmyaku",
+            "뒤교통동맥",
+            "dwi gyotong dongmaek",
+            "后交通动脉",
+            "hòu jiāo tōng dòng mài"
+          ]
+        ],
+        "multilingual": true,
+        "koStatus": "draft"
+      },
+      {
+        "id": "brain149-2",
+        "title": "Hệ đốt sống – thân nền và tủy sống",
+        "headers": [
+          "English",
+          "Kanji / Kana",
+          "Hiragana",
+          "Romaji",
+          "Korean (Hangul)",
+          "Korean Romanization",
+          "Chinese (Hanzi)",
+          "Pinyin"
+        ],
+        "rows": [
+          [
+            "Basilar artery",
+            "脳底動脈",
+            "のうていどうみゃく",
+            "Nōtei dōmyaku",
+            "뇌바닥동맥",
+            "noebadak dongmaek",
+            "基底动脉",
+            "jī dǐ dòng mài"
+          ],
+          [
+            "Superior cerebellar artery",
+            "上小脳動脈",
+            "じょうしょうのうどうみゃく",
+            "Jōshōnō dōmyaku",
+            "위소뇌동맥",
+            "wisonoe dongmaek",
+            "小脑上动脉",
+            "xiǎo nǎo shàng dòng mài"
+          ],
+          [
+            "Anterior inferior cerebellar artery",
+            "前下小脳動脈",
+            "ぜんかしょうのうどうみゃく",
+            "Zenkashōnō dōmyaku",
+            "앞아래소뇌동맥",
+            "aparae sonoe dongmaek",
+            "小脑前下动脉",
+            "xiǎo nǎo qián xià dòng mài"
+          ],
+          [
+            "Posterior inferior cerebellar artery",
+            "後下小脳動脈",
+            "こうかしょうのうどうみゃく",
+            "Kōkashōnō dōmyaku",
+            "뒤아래소뇌동맥",
+            "dwiarae sonoe dongmaek",
+            "小脑后下动脉",
+            "xiǎo nǎo hòu xià dòng mài"
+          ],
+          [
+            "Anterior spinal artery",
+            "前脊髄動脈",
+            "ぜんせきずいどうみゃく",
+            "Zensekizui dōmyaku",
+            "앞척수동맥",
+            "apcheoksu dongmaek",
+            "脊髓前动脉",
+            "jǐ suǐ qián dòng mài"
+          ],
+          [
+            "Segmental medullary arteries",
+            "分節性脊髄動脈",
+            "ぶんせつせいせきずいどうみゃく",
+            "Bunsetsusei sekizui dōmyaku",
+            "분절척수동맥",
+            "bunjeol cheoksu dongmaek",
+            "节段性脊髓动脉",
+            "jié duàn xìng jǐ suǐ dòng mài"
+          ]
+        ],
+        "multilingual": true,
+        "koStatus": "draft"
+      },
+      {
+        "id": "brain149-3",
+        "title": "Nhánh động mạch cảnh trong và động mạch mắt",
+        "headers": [
+          "English",
+          "Kanji / Kana",
+          "Hiragana",
+          "Romaji",
+          "Korean (Hangul)",
+          "Korean Romanization",
+          "Chinese (Hanzi)",
+          "Pinyin"
+        ],
+        "rows": [
+          [
+            "Caroticotympanic artery",
+            "頸鼓動脈",
+            "けいこどうみゃく",
+            "Keiko dōmyaku",
+            "목고실동맥",
+            "mokgosil dongmaek",
+            "颈鼓动脉",
+            "jǐng gǔ dòng mài"
+          ],
+          [
+            "Ophthalmic artery",
+            "眼動脈",
+            "がんどうみゃく",
+            "Gan dōmyaku",
+            "눈동맥",
+            "nun dongmaek",
+            "眼动脉",
+            "yǎn dòng mài"
+          ],
+          [
+            "Supraorbital artery",
+            "眼窩上動脈",
+            "がんかじょうどうみゃく",
+            "Gankajō dōmyaku",
+            "눈확위동맥",
+            "nunhwagwi dongmaek",
+            "眶上动脉",
+            "kuàng shàng dòng mài"
+          ],
+          [
+            "Supratrochlear artery",
+            "滑車上動脈",
+            "かっしゃじょうどうみゃく",
+            "Kasshajō dōmyaku",
+            "도르래위동맥",
+            "doraerae-wi dongmaek",
+            "滑车上动脉",
+            "huá chē shàng dòng mài"
+          ],
+          [
+            "Lacrimal artery",
+            "涙腺動脈",
+            "るいせんどうみゃく",
+            "Ruisen dōmyaku",
+            "눈물샘동맥",
+            "nunmulsaem dongmaek",
+            "泪腺动脉",
+            "lèi xiàn dòng mài"
+          ],
+          [
+            "External nasal artery",
+            "外鼻動脈",
+            "がいびどうみゃく",
+            "Gaibi dōmyaku",
+            "바깥코동맥",
+            "bakkan ko dongmaek",
+            "鼻外动脉",
+            "bí wài dòng mài"
+          ]
+        ],
+        "multilingual": true,
+        "koStatus": "draft"
+      },
+      {
+        "id": "brain149-4",
+        "title": "Nhánh động mạch cảnh ngoài",
+        "headers": [
+          "English",
+          "Kanji / Kana",
+          "Hiragana",
+          "Romaji",
+          "Korean (Hangul)",
+          "Korean Romanization",
+          "Chinese (Hanzi)",
+          "Pinyin"
+        ],
+        "rows": [
+          [
+            "Superior thyroid artery",
+            "上甲状腺動脈",
+            "じょうこうじょうせんどうみゃく",
+            "Jōkōjōsen dōmyaku",
+            "위갑상동맥",
+            "wigapsang dongmaek",
+            "甲状腺上动脉",
+            "jiǎ zhuàng xiàn shàng dòng mài"
+          ],
+          [
+            "Maxillary artery",
+            "顎動脈",
+            "がくどうみゃく",
+            "Gaku dōmyaku",
+            "위턱동맥",
+            "witeok dongmaek",
+            "上颌动脉",
+            "shàng hé dòng mài"
+          ],
+          [
+            "Anterior tympanic artery",
+            "前鼓室動脈",
+            "ぜんこしつどうみゃく",
+            "Zenkoshitsu dōmyaku",
+            "앞고실동맥",
+            "apgosil dongmaek",
+            "鼓室前动脉",
+            "gǔ shì qián dòng mài"
+          ],
+          [
+            "Middle meningeal artery",
+            "中硬膜動脈",
+            "ちゅうこうまくどうみゃく",
+            "Chūkōmaku dōmyaku",
+            "중간뇌막동맥",
+            "junggan noemak dongmaek",
+            "脑膜中动脉",
+            "nǎo mó zhōng dòng mài"
+          ],
+          [
+            "Angular artery",
+            "眼角動脈",
+            "がんかくどうみゃく",
+            "Gankaku dōmyaku",
+            "눈구석동맥",
+            "nunguseok dongmaek",
+            "内眦动脉",
+            "nèi zì dòng mài"
+          ],
+          [
+            "Superficial temporal artery",
+            "浅側頭動脈",
+            "せんそくとうどうみゃく",
+            "Sensokutō dōmyaku",
+            "얕은관자동맥",
+            "yateun gwanja dongmaek",
+            "颞浅动脉",
+            "niè qiǎn dòng mài"
+          ],
+          [
+            "Posterior auricular artery",
+            "後耳介動脈",
+            "こうじかいどうみゃく",
+            "Kōjikai dōmyaku",
+            "뒤귓바퀴동맥",
+            "dwitguitbakwi dongmaek",
+            "耳后动脉",
+            "ěr hòu dòng mài"
+          ],
+          [
+            "Occipital artery",
+            "後頭動脈",
+            "こうとうどうみゃく",
+            "Kōtō dōmyaku",
+            "뒤통수동맥",
+            "dwitongsu dongmaek",
+            "枕动脉",
+            "zhěn dòng mài"
+          ],
+          [
+            "Ascending pharyngeal artery",
+            "上行咽頭動脈",
+            "じょうこういんとうどうみゃく",
+            "Jōkō intō dōmyaku",
+            "오름인두동맥",
+            "oreum indu dongmaek",
+            "咽升动脉",
+            "yān shēng dòng mài"
+          ]
+        ],
+        "multilingual": true,
+        "koStatus": "draft"
+      },
+      {
+        "id": "brain149-5",
+        "title": "Nhánh động mạch dưới đòn",
+        "headers": [
+          "English",
+          "Kanji / Kana",
+          "Hiragana",
+          "Romaji",
+          "Korean (Hangul)",
+          "Korean Romanization",
+          "Chinese (Hanzi)",
+          "Pinyin"
+        ],
+        "rows": [
+          [
+            "Inferior thyroid artery",
+            "下甲状腺動脈",
+            "かこうじょうせんどうみゃく",
+            "Kakōjōsen dōmyaku",
+            "아래갑상동맥",
+            "arae gapsang dongmaek",
+            "甲状腺下动脉",
+            "jiǎ zhuàng xiàn xià dòng mài"
+          ],
+          [
+            "Ascending cervical artery",
+            "上行頸動脈",
+            "じょうこうけいどうみゃく",
+            "Jōkōkei dōmyaku",
+            "오름목동맥",
+            "oreum mok dongmaek",
+            "颈升动脉",
+            "jǐng shēng dòng mài"
+          ],
+          [
+            "Deep cervical artery",
+            "深頸動脈",
+            "しんけいどうみゃく",
+            "Shinkei dōmyaku",
+            "깊은목동맥",
+            "gipeun mok dongmaek",
+            "颈深动脉",
+            "jǐng shēn dòng mài"
+          ],
+          [
+            "Supreme intercostal artery",
+            "最上肋間動脈",
+            "さいじょうろっかんどうみゃく",
+            "Saijō rokkan dōmyaku",
+            "최상갈비사이동맥",
+            "choesang galbisai dongmaek",
+            "最上肋间动脉",
+            "zuì shàng lèi jiān dòng mài"
+          ],
+          [
+            "Internal thoracic artery",
+            "内胸動脈",
+            "ないきょうどうみゃく",
+            "Naikyō dōmyaku",
+            "속가슴동맥",
+            "sokgaseum dongmaek",
+            "胸廓内动脉",
+            "xiōng kuò nèi dòng mài"
+          ]
+        ],
+        "multilingual": true,
+        "koStatus": "draft"
+      },
+      {
+        "id": "brain149-anastomoses",
+        "title": "5 nhóm nối thông trên sơ đồ (Anastomoses)",
+        "headers": [
+          "Số",
+          "English (Netter)",
+          "Tiếng Việt"
+        ],
+        "rows": [
+          [
+            "1",
+            "Right–Left",
+            "Phải – trái"
+          ],
+          [
+            "2",
+            "Carotid–Vertebral",
+            "Hệ cảnh – hệ đốt sống"
+          ],
+          [
+            "3",
+            "Internal carotid–External carotid",
+            "Cảnh trong – cảnh ngoài"
+          ],
+          [
+            "4",
+            "Subclavian–Carotid",
+            "Dưới đòn – cảnh"
+          ],
+          [
+            "5",
+            "Subclavian–Vertebral",
+            "Dưới đòn – đốt sống"
+          ]
+        ]
+      }
+    ],
+    "linkedRows": [
+      {
+        "key": "tongue68-5-3",
+        "group": "tongue68-5"
+      },
+      {
+        "key": "tongue68-5-2",
+        "group": "tongue68-5"
+      },
+      {
+        "key": "tongue68-5-0",
+        "group": "tongue68-5"
+      },
+      {
+        "key": "tongue68-5-4",
+        "group": "tongue68-5"
+      },
+      {
+        "key": "axilla-1-0",
+        "group": "axilla-1"
+      },
+      {
+        "key": "axilla-1-18",
+        "group": "axilla-1"
+      },
+      {
+        "key": "axilla-1-16",
+        "group": "axilla-1"
+      }
+    ],
+    "notes": [
+      "Nguồn: ảnh Netter Plate 149 do người dùng cung cấp; không lưu ảnh trong website.",
+      "47 nhãn cấu trúc mạch máu khác nhau (40 mục mới, 7 mục đã có). Middle meningeal artery xuất hiện hai lần trên hình, chỉ nhập một mục. Từ Anastomosis đã có trong từ vựng nền tảng.",
+      "Bảy động mạch đã có: internal carotid, external carotid, facial, lingual, subclavian, transverse cervical, suprascapular; được hiển thị lại từ bản ghi gốc dưới đây, không nhân bản dữ liệu.",
+      "Những nhãn External nasal artery và Segmental medullary arteries giữ nguyên tiếng Anh của hình; các tên tiếng Nhật, Hàn và Trung là bản dịch mô tả, cần xác minh danh pháp trước khi sử dụng chính thức. Các mục khác cũng chưa được thẩm định từng ngôn ngữ.",
+      "Đối chiếu một phần danh pháp Nhật với MEDO (https://www.medo.jp/anatomy.htm); danh pháp Hàn tham khảo KMLE (https://www.kmle.co.kr/). Các bản dịch và phiên âm mới là bản nháp.",
+      "Vòng động mạch não nối hệ cảnh trong và hệ đốt sống – thân nền qua động mạch thông sau; động mạch thông trước nối hai động mạch não trước. Động mạch não giữa không thuộc vòng động mạch não.",
+      "Kiểm chứng bổ sung: Caroticotympanic arteries (頚鼓動脈 / 頚動脈鼓室枝) – danh pháp Nhật theo bảng TA: https://funatoya.com/funatoka/anatomy/spalteholz/J565.html. Middle cerebral artery: 중간대뇌동맥, thuật ngữ cũ 중대뇌동맥 theo KMLE: https://m.kmle.co.kr/search.php?Search=cerebral.",
+      "External nasal artery là nhánh của động mạch sàng trước theo StatPearls (https://www.ncbi.nlm.nih.gov/books/NBK546681/); phân biệt với dorsal nasal artery và lateral nasal artery. Tên đa ngôn ngữ trong bảng còn ở mức mô tả.",
+      "Gốc từ: 動脈 = động mạch; 大脳 = đại não; 小脳 = tiểu não; 頸 = cổ; 交通 = giao thông/nối thông; 椎骨 = đốt sống; 脊髄 = tủy sống. Đọc tiếng Nhật theo Hiragana, không dùng âm Hán Việt thay cho cách đọc tiếng Nhật.",
+      "Ứng dụng: ACA cấp máu phần lớn mặt trong thùy trán–đỉnh; MCA phần lớn mặt ngoài bán cầu; PCA chủ yếu thùy chẩm và mặt dưới-trong thùy thái dương. Đường nối thông giải phẫu không bảo đảm đủ tuần hoàn bàng hệ ở mọi cá thể."
+    ]
+  }
+]
