@@ -183,7 +183,137 @@
         ],
         "id": "arm-0",
         "multilingual": true,
-        "koStatus": "draft"
+        "koStatus": "draft",
+        "classification": [
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": [
+              "upper"
+            ]
+          },
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": [
+              "upper"
+            ]
+          },
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": [
+              "upper"
+            ]
+          },
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": [
+              "upper"
+            ]
+          },
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": [
+              "upper"
+            ]
+          },
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": [
+              "upper"
+            ]
+          },
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": [
+              "upper"
+            ]
+          },
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": [
+              "upper"
+            ]
+          },
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": [
+              "upper"
+            ]
+          },
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": [
+              "upper"
+            ]
+          },
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": [
+              "upper"
+            ]
+          },
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": [
+              "upper"
+            ]
+          },
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": [
+              "upper"
+            ]
+          },
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": [
+              "upper"
+            ]
+          },
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": [
+              "upper"
+            ]
+          },
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": [
+              "upper"
+            ]
+          }
+        ]
       },
       {
         "title": "Động mạch – Arteries",
@@ -241,7 +371,41 @@
         ],
         "id": "arm-1",
         "multilingual": true,
-        "koStatus": "draft"
+        "koStatus": "draft",
+        "classification": [
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "upper"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "upper"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "upper"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "upper"
+            ]
+          }
+        ]
       },
       {
         "title": "Thần kinh – Nerves",
@@ -339,7 +503,73 @@
         ],
         "id": "arm-2",
         "multilingual": true,
-        "koStatus": "draft"
+        "koStatus": "draft",
+        "classification": [
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": [
+              "upper"
+            ]
+          },
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": [
+              "upper"
+            ]
+          },
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": [
+              "upper"
+            ]
+          },
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": [
+              "upper"
+            ]
+          },
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": [
+              "upper"
+            ]
+          },
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": [
+              "upper"
+            ]
+          },
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": [
+              "upper"
+            ]
+          },
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": [
+              "upper"
+            ]
+          }
+        ]
       },
       {
         "title": "Xương và mốc xương",
@@ -407,7 +637,49 @@
         ],
         "id": "arm-3",
         "multilingual": true,
-        "koStatus": "draft"
+        "koStatus": "draft",
+        "classification": [
+          {
+            "systems": [
+              "skeletal"
+            ],
+            "regions": [
+              "upper"
+            ]
+          },
+          {
+            "systems": [
+              "skeletal"
+            ],
+            "regions": [
+              "upper"
+            ]
+          },
+          {
+            "systems": [
+              "skeletal"
+            ],
+            "regions": [
+              "upper"
+            ]
+          },
+          {
+            "systems": [
+              "skeletal"
+            ],
+            "regions": [
+              "upper"
+            ]
+          },
+          {
+            "systems": [
+              "skeletal"
+            ],
+            "regions": [
+              "upper"
+            ]
+          }
+        ]
       },
       {
         "title": "Gân, vách gian cơ và bao khớp",
@@ -515,7 +787,79 @@
         ],
         "id": "arm-4",
         "multilingual": true,
-        "koStatus": "draft"
+        "koStatus": "draft",
+        "classification": [
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": [
+              "upper"
+            ]
+          },
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": [
+              "upper"
+            ]
+          },
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": [
+              "upper"
+            ]
+          },
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": [
+              "upper"
+            ]
+          },
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": [
+              "upper"
+            ]
+          },
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": [
+              "upper"
+            ]
+          },
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": [
+              "upper"
+            ]
+          },
+          {
+            "systems": [
+              "skeletal"
+            ],
+            "regions": [
+              "upper"
+            ]
+          }
+        ]
       }
     ],
     "notes": [
@@ -627,7 +971,73 @@
         ],
         "id": "hip-0",
         "multilingual": true,
-        "koStatus": "draft"
+        "koStatus": "draft",
+        "classification": [
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": [
+              "lower"
+            ]
+          },
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": [
+              "lower"
+            ]
+          },
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": [
+              "lower"
+            ]
+          },
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": [
+              "lower"
+            ]
+          },
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": [
+              "lower"
+            ]
+          },
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": [
+              "lower"
+            ]
+          },
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": [
+              "lower"
+            ]
+          },
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": [
+              "lower"
+            ]
+          }
+        ]
       },
       {
         "title": "Cơ vùng đùi",
@@ -735,7 +1145,81 @@
         ],
         "id": "hip-1",
         "multilingual": true,
-        "koStatus": "draft"
+        "koStatus": "draft",
+        "classification": [
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": [
+              "lower"
+            ]
+          },
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": [
+              "lower"
+            ]
+          },
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": [
+              "lower"
+            ]
+          },
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": [
+              "lower"
+            ]
+          },
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": [
+              "lower"
+            ]
+          },
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": [
+              "lower"
+            ]
+          },
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": [
+              "lower"
+            ]
+          },
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": [
+              "lower"
+            ]
+          },
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": [
+              "lower"
+            ]
+          }
+        ]
       },
       {
         "title": "Cơ vùng cẳng chân",
@@ -813,7 +1297,57 @@
         ],
         "id": "hip-2",
         "multilingual": true,
-        "koStatus": "draft"
+        "koStatus": "draft",
+        "classification": [
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": [
+              "lower"
+            ]
+          },
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": [
+              "lower"
+            ]
+          },
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": [
+              "lower"
+            ]
+          },
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": [
+              "lower"
+            ]
+          },
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": [
+              "lower"
+            ]
+          },
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": [
+              "lower"
+            ]
+          }
+        ]
       },
       {
         "title": "Thần kinh",
@@ -861,7 +1395,33 @@
         ],
         "id": "hip-3",
         "multilingual": true,
-        "koStatus": "draft"
+        "koStatus": "draft",
+        "classification": [
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": [
+              "lower"
+            ]
+          },
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": [
+              "lower"
+            ]
+          },
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": [
+              "lower"
+            ]
+          }
+        ]
       },
       {
         "title": "Mạch máu",
@@ -919,7 +1479,42 @@
         ],
         "id": "hip-4",
         "multilingual": true,
-        "koStatus": "draft"
+        "koStatus": "draft",
+        "classification": [
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "lower"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "lower"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "lower"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory",
+              "nervous"
+            ],
+            "regions": [
+              "lower"
+            ]
+          }
+        ]
       },
       {
         "title": "Xương và mốc xương",
@@ -967,7 +1562,33 @@
         ],
         "id": "hip-5",
         "multilingual": true,
-        "koStatus": "draft"
+        "koStatus": "draft",
+        "classification": [
+          {
+            "systems": [
+              "skeletal"
+            ],
+            "regions": [
+              "lower"
+            ]
+          },
+          {
+            "systems": [
+              "skeletal"
+            ],
+            "regions": [
+              "lower"
+            ]
+          },
+          {
+            "systems": [
+              "skeletal"
+            ],
+            "regions": [
+              "lower"
+            ]
+          }
+        ]
       },
       {
         "title": "Dây chằng, mạc và gân",
@@ -1055,7 +1676,65 @@
         ],
         "id": "hip-6",
         "multilingual": true,
-        "koStatus": "draft"
+        "koStatus": "draft",
+        "classification": [
+          {
+            "systems": [
+              "skeletal"
+            ],
+            "regions": [
+              "lower"
+            ]
+          },
+          {
+            "systems": [
+              "skeletal"
+            ],
+            "regions": [
+              "lower"
+            ]
+          },
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": [
+              "lower"
+            ]
+          },
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": [
+              "lower"
+            ]
+          },
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": [
+              "lower"
+            ]
+          },
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": [
+              "lower"
+            ]
+          },
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": [
+              "lower"
+            ]
+          }
+        ]
       }
     ],
     "notes": [
@@ -1251,7 +1930,145 @@
         ],
         "id": "axilla-0",
         "multilingual": true,
-        "koStatus": "draft"
+        "koStatus": "draft",
+        "classification": [
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": [
+              "upper",
+              "thorax"
+            ]
+          },
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": [
+              "upper",
+              "thorax"
+            ]
+          },
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": [
+              "upper",
+              "thorax"
+            ]
+          },
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": [
+              "upper"
+            ]
+          },
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": [
+              "upper"
+            ]
+          },
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": [
+              "upper"
+            ]
+          },
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": [
+              "upper"
+            ]
+          },
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": [
+              "upper"
+            ]
+          },
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": [
+              "upper",
+              "back",
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": [
+              "upper",
+              "back"
+            ]
+          },
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": [
+              "upper"
+            ]
+          },
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": [
+              "upper",
+              "thorax"
+            ]
+          },
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": [
+              "upper",
+              "thorax"
+            ]
+          }
+        ]
       },
       {
         "title": "Động mạch",
@@ -1459,7 +2276,170 @@
         ],
         "id": "axilla-1",
         "multilingual": true,
-        "koStatus": "draft"
+        "koStatus": "draft",
+        "classification": [
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "head",
+              "upper"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "upper"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "upper"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "upper"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "upper",
+              "thorax"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "upper",
+              "thorax"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "upper"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "upper"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "upper"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "upper",
+              "thorax"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "upper",
+              "thorax"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "upper"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "upper"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "upper",
+              "back"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "upper"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "upper"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "head",
+              "upper"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "upper",
+              "back"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "head",
+              "upper"
+            ]
+          }
+        ]
       },
       {
         "title": "Tĩnh mạch",
@@ -1527,7 +2507,50 @@
         ],
         "id": "axilla-2",
         "multilingual": true,
-        "koStatus": "draft"
+        "koStatus": "draft",
+        "classification": [
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "head",
+              "upper"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "upper"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "upper"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "upper"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "upper"
+            ]
+          }
+        ]
       },
       {
         "title": "Xương và mốc xương",
@@ -1585,7 +2608,42 @@
         ],
         "id": "axilla-3",
         "multilingual": true,
-        "koStatus": "draft"
+        "koStatus": "draft",
+        "classification": [
+          {
+            "systems": [
+              "skeletal"
+            ],
+            "regions": [
+              "upper",
+              "thorax"
+            ]
+          },
+          {
+            "systems": [
+              "skeletal"
+            ],
+            "regions": [
+              "upper"
+            ]
+          },
+          {
+            "systems": [
+              "skeletal"
+            ],
+            "regions": [
+              "upper"
+            ]
+          },
+          {
+            "systems": [
+              "skeletal"
+            ],
+            "regions": [
+              "thorax"
+            ]
+          }
+        ]
       }
     ],
     "notes": [
@@ -1780,7 +2838,144 @@
         ],
         "id": "plexus-0",
         "multilingual": true,
-        "koStatus": "draft"
+        "koStatus": "draft",
+        "classification": [
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": [
+              "head",
+              "upper"
+            ]
+          },
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": [
+              "head",
+              "upper"
+            ]
+          },
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": [
+              "head",
+              "upper"
+            ]
+          },
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": [
+              "back"
+            ]
+          },
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": [
+              "head",
+              "upper"
+            ]
+          },
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": [
+              "head",
+              "upper"
+            ]
+          },
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": [
+              "head",
+              "upper"
+            ]
+          },
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": [
+              "head",
+              "upper"
+            ]
+          },
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": [
+              "head",
+              "upper"
+            ]
+          },
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": [
+              "head",
+              "upper"
+            ]
+          },
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": [
+              "upper"
+            ]
+          },
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": [
+              "upper"
+            ]
+          },
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": [
+              "upper"
+            ]
+          },
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": [
+              "upper"
+            ]
+          },
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": [
+              "upper"
+            ]
+          }
+        ]
       },
       {
         "title": "Nhánh từ rễ và thân",
@@ -1838,7 +3033,47 @@
         ],
         "id": "plexus-1",
         "multilingual": true,
-        "koStatus": "draft"
+        "koStatus": "draft",
+        "classification": [
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": [
+              "head",
+              "upper",
+              "back"
+            ]
+          },
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": [
+              "head",
+              "thorax",
+              "upper"
+            ]
+          },
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": [
+              "head",
+              "upper"
+            ]
+          },
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": [
+              "head",
+              "upper"
+            ]
+          }
+        ]
       },
       {
         "title": "Nhánh từ bó",
@@ -1936,7 +3171,73 @@
         ],
         "id": "plexus-2",
         "multilingual": true,
-        "koStatus": "draft"
+        "koStatus": "draft",
+        "classification": [
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": [
+              "upper"
+            ]
+          },
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": [
+              "upper"
+            ]
+          },
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": [
+              "upper"
+            ]
+          },
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": [
+              "upper"
+            ]
+          },
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": [
+              "upper"
+            ]
+          },
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": [
+              "upper"
+            ]
+          },
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": [
+              "upper"
+            ]
+          },
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": [
+              "upper"
+            ]
+          }
+        ]
       },
       {
         "title": "Năm nhánh tận chính",
@@ -2004,7 +3305,49 @@
         ],
         "id": "plexus-3",
         "multilingual": true,
-        "koStatus": "draft"
+        "koStatus": "draft",
+        "classification": [
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": [
+              "upper"
+            ]
+          },
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": [
+              "upper"
+            ]
+          },
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": [
+              "upper"
+            ]
+          },
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": [
+              "upper"
+            ]
+          },
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": [
+              "upper"
+            ]
+          }
+        ]
       },
       {
         "title": "Thần kinh và cấu trúc liên quan",
@@ -2092,7 +3435,67 @@
         ],
         "id": "plexus-4",
         "multilingual": true,
-        "koStatus": "draft"
+        "koStatus": "draft",
+        "classification": [
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": [
+              "head",
+              "thorax"
+            ]
+          },
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": [
+              "thorax",
+              "upper"
+            ]
+          },
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": [
+              "thorax"
+            ]
+          },
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": [
+              "thorax"
+            ]
+          }
+        ]
       },
       {
         "title": "Nguyên ủy và mức tủy theo Plate 420",
@@ -2267,7 +3670,45 @@
         ],
         "id": "tongue68-1",
         "multilingual": true,
-        "koStatus": "draft"
+        "koStatus": "draft",
+        "classification": [
+          {
+            "systems": [
+              "muscular",
+              "digestive"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "muscular",
+              "digestive"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "muscular",
+              "digestive"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "muscular",
+              "digestive"
+            ],
+            "regions": [
+              "head"
+            ]
+          }
+        ]
       },
       {
         "title": "Cơ ngoại lai của lưỡi – Extrinsic muscles",
@@ -2325,7 +3766,45 @@
         ],
         "id": "tongue68-2",
         "multilingual": true,
-        "koStatus": "draft"
+        "koStatus": "draft",
+        "classification": [
+          {
+            "systems": [
+              "muscular",
+              "digestive"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "muscular",
+              "digestive"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "muscular",
+              "digestive"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "muscular",
+              "digestive"
+            ],
+            "regions": [
+              "head"
+            ]
+          }
+        ]
       },
       {
         "title": "Cơ lân cận – Adjacent muscles",
@@ -2473,7 +3952,113 @@
         ],
         "id": "tongue68-3",
         "multilingual": true,
-        "koStatus": "draft"
+        "koStatus": "draft",
+        "classification": [
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": [
+              "head"
+            ]
+          }
+        ]
       },
       {
         "title": "Tuyến nước bọt và mô lympho – Glands and lymphoid structures",
@@ -2551,7 +4136,57 @@
         ],
         "id": "tongue68-4",
         "multilingual": true,
-        "koStatus": "draft"
+        "koStatus": "draft",
+        "classification": [
+          {
+            "systems": [
+              "digestive"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "digestive"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "digestive"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "digestive"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "head"
+            ]
+          }
+        ]
       },
       {
         "title": "Động mạch – Arteries",
@@ -2619,7 +4254,49 @@
         ],
         "id": "tongue68-5",
         "multilingual": true,
-        "koStatus": "draft"
+        "koStatus": "draft",
+        "classification": [
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "head"
+            ]
+          }
+        ]
       },
       {
         "title": "Tĩnh mạch – Veins",
@@ -2697,7 +4374,57 @@
         ],
         "id": "tongue68-6",
         "multilingual": true,
-        "koStatus": "draft"
+        "koStatus": "draft",
+        "classification": [
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "head"
+            ]
+          }
+        ]
       },
       {
         "title": "Thần kinh và hạch – Nerves and ganglion",
@@ -2805,7 +4532,81 @@
         ],
         "id": "tongue68-7",
         "multilingual": true,
-        "koStatus": "draft"
+        "koStatus": "draft",
+        "classification": [
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": [
+              "head"
+            ]
+          }
+        ]
       },
       {
         "title": "Mạc, khoang và cung khẩu cái – Fascia, spaces and arches",
@@ -2893,7 +4694,66 @@
         ],
         "id": "tongue68-8",
         "multilingual": true,
-        "koStatus": "draft"
+        "koStatus": "draft",
+        "classification": [
+          {
+            "systems": [
+              "muscular",
+              "digestive"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "muscular",
+              "digestive"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory",
+              "nervous"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "digestive"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "digestive"
+            ],
+            "regions": [
+              "head"
+            ]
+          }
+        ]
       },
       {
         "title": "Xương và mốc giải phẫu – Bones and landmarks",
@@ -2971,7 +4831,57 @@
         ],
         "id": "tongue68-9",
         "multilingual": true,
-        "koStatus": "draft"
+        "koStatus": "draft",
+        "classification": [
+          {
+            "systems": [
+              "skeletal"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "skeletal"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "skeletal"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "skeletal"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "skeletal"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "digestive"
+            ],
+            "regions": [
+              "head"
+            ]
+          }
+        ]
       },
       {
         "title": "Mặt cắt và vùng – Sections and regions",
@@ -3039,7 +4949,34 @@
         ],
         "id": "tongue68-10",
         "multilingual": true,
-        "koStatus": "draft"
+        "koStatus": "draft",
+        "classification": [
+          {
+            "systems": [
+              "digestive",
+              "muscular"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [],
+            "regions": []
+          },
+          {
+            "systems": [],
+            "regions": []
+          },
+          {
+            "systems": [],
+            "regions": []
+          },
+          {
+            "systems": [],
+            "regions": []
+          }
+        ]
       }
     ],
     "notes": [
@@ -3276,7 +5213,124 @@
         ],
         "id": "vocab-0",
         "multilingual": true,
-        "koStatus": "draft"
+        "koStatus": "draft",
+        "classification": [
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "skeletal"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "skeletal"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "skeletal"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "sensory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "nervous",
+              "sensory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "skeletal"
+            ],
+            "regions": [
+              "upper"
+            ]
+          },
+          {
+            "systems": [],
+            "regions": []
+          },
+          {
+            "systems": [],
+            "regions": []
+          },
+          {
+            "systems": [],
+            "regions": []
+          },
+          {
+            "systems": [],
+            "regions": []
+          }
+        ]
       },
       {
         "title": "Vùng cơ thể",
@@ -3414,7 +5468,87 @@
         ],
         "id": "vocab-1",
         "multilingual": true,
-        "koStatus": "draft"
+        "koStatus": "draft",
+        "classification": [
+          {
+            "systems": [],
+            "regions": [
+              "upper"
+            ]
+          },
+          {
+            "systems": [],
+            "regions": [
+              "upper"
+            ]
+          },
+          {
+            "systems": [
+              "skeletal"
+            ],
+            "regions": [
+              "upper"
+            ]
+          },
+          {
+            "systems": [
+              "skeletal"
+            ],
+            "regions": [
+              "upper"
+            ]
+          },
+          {
+            "systems": [],
+            "regions": [
+              "thorax"
+            ]
+          },
+          {
+            "systems": [],
+            "regions": [
+              "upper"
+            ]
+          },
+          {
+            "systems": [],
+            "regions": [
+              "upper"
+            ]
+          },
+          {
+            "systems": [],
+            "regions": [
+              "lower"
+            ]
+          },
+          {
+            "systems": [
+              "skeletal"
+            ],
+            "regions": [
+              "lower"
+            ]
+          },
+          {
+            "systems": [],
+            "regions": [
+              "lower"
+            ]
+          },
+          {
+            "systems": [],
+            "regions": [
+              "lower"
+            ]
+          },
+          {
+            "systems": [],
+            "regions": [
+              "lower"
+            ]
+          }
+        ]
       },
       {
         "title": "Vị trí và hình thái",
@@ -3652,7 +5786,101 @@
         ],
         "id": "vocab-2",
         "multilingual": true,
-        "koStatus": "draft"
+        "koStatus": "draft",
+        "classification": [
+          {
+            "systems": [],
+            "regions": []
+          },
+          {
+            "systems": [],
+            "regions": []
+          },
+          {
+            "systems": [],
+            "regions": []
+          },
+          {
+            "systems": [],
+            "regions": []
+          },
+          {
+            "systems": [],
+            "regions": []
+          },
+          {
+            "systems": [],
+            "regions": []
+          },
+          {
+            "systems": [],
+            "regions": []
+          },
+          {
+            "systems": [],
+            "regions": []
+          },
+          {
+            "systems": [],
+            "regions": []
+          },
+          {
+            "systems": [],
+            "regions": []
+          },
+          {
+            "systems": [],
+            "regions": []
+          },
+          {
+            "systems": [],
+            "regions": []
+          },
+          {
+            "systems": [],
+            "regions": []
+          },
+          {
+            "systems": [],
+            "regions": []
+          },
+          {
+            "systems": [],
+            "regions": []
+          },
+          {
+            "systems": [],
+            "regions": []
+          },
+          {
+            "systems": [],
+            "regions": []
+          },
+          {
+            "systems": [],
+            "regions": []
+          },
+          {
+            "systems": [],
+            "regions": []
+          },
+          {
+            "systems": [],
+            "regions": []
+          },
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "skeletal"
+            ],
+            "regions": []
+          }
+        ]
       },
       {
         "title": "Phẫu tích và mô tả",
@@ -3870,7 +6098,99 @@
         ],
         "id": "vocab-3",
         "multilingual": true,
-        "koStatus": "draft"
+        "koStatus": "draft",
+        "classification": [
+          {
+            "systems": [],
+            "regions": []
+          },
+          {
+            "systems": [],
+            "regions": []
+          },
+          {
+            "systems": [],
+            "regions": []
+          },
+          {
+            "systems": [],
+            "regions": []
+          },
+          {
+            "systems": [],
+            "regions": []
+          },
+          {
+            "systems": [],
+            "regions": []
+          },
+          {
+            "systems": [],
+            "regions": []
+          },
+          {
+            "systems": [],
+            "regions": []
+          },
+          {
+            "systems": [],
+            "regions": []
+          },
+          {
+            "systems": [],
+            "regions": []
+          },
+          {
+            "systems": [],
+            "regions": []
+          },
+          {
+            "systems": [],
+            "regions": []
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [],
+            "regions": []
+          },
+          {
+            "systems": [],
+            "regions": []
+          },
+          {
+            "systems": [],
+            "regions": []
+          }
+        ]
       }
     ],
     "notes": [],
@@ -4026,7 +6346,57 @@
         ],
         "id": "kanji-0",
         "multilingual": true,
-        "koStatus": "draft"
+        "koStatus": "draft",
+        "classification": [
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [],
+            "regions": []
+          },
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [],
+            "regions": []
+          },
+          {
+            "systems": [],
+            "regions": []
+          },
+          {
+            "systems": [],
+            "regions": []
+          },
+          {
+            "systems": [],
+            "regions": []
+          },
+          {
+            "systems": [],
+            "regions": []
+          }
+        ]
       },
       {
         "title": "Thuật ngữ thần kinh thường gặp",
@@ -4094,7 +6464,35 @@
         ],
         "id": "kanji-1",
         "multilingual": true,
-        "koStatus": "draft"
+        "koStatus": "draft",
+        "classification": [
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [],
+            "regions": []
+          },
+          {
+            "systems": [],
+            "regions": []
+          }
+        ]
       },
       {
         "title": "So sánh từ nguyên Đông – Tây",
@@ -4342,7 +6740,84 @@
           ]
         ],
         "multilingual": true,
-        "koStatus": "draft"
+        "koStatus": "draft",
+        "classification": [
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "thorax",
+              "abdomen"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "thorax"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "thorax"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "thorax",
+              "abdomen"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "thorax",
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "head"
+            ]
+          }
+        ]
       },
       {
         "id": "brain149-1",
@@ -4410,7 +6885,49 @@
           ]
         ],
         "multilingual": true,
-        "koStatus": "draft"
+        "koStatus": "draft",
+        "classification": [
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "head"
+            ]
+          }
+        ]
       },
       {
         "id": "brain149-2",
@@ -4488,7 +7005,58 @@
           ]
         ],
         "multilingual": true,
-        "koStatus": "draft"
+        "koStatus": "draft",
+        "classification": [
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "head",
+              "back"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "back"
+            ]
+          }
+        ]
       },
       {
         "id": "brain149-3",
@@ -4566,7 +7134,57 @@
           ]
         ],
         "multilingual": true,
-        "koStatus": "draft"
+        "koStatus": "draft",
+        "classification": [
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "head"
+            ]
+          }
+        ]
       },
       {
         "id": "brain149-4",
@@ -4674,7 +7292,81 @@
           ]
         ],
         "multilingual": true,
-        "koStatus": "draft"
+        "koStatus": "draft",
+        "classification": [
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "head"
+            ]
+          }
+        ]
       },
       {
         "id": "brain149-5",
@@ -4742,7 +7434,49 @@
           ]
         ],
         "multilingual": true,
-        "koStatus": "draft"
+        "koStatus": "draft",
+        "classification": [
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "thorax"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "thorax"
+            ]
+          }
+        ]
       },
       {
         "id": "brain149-anastomoses",

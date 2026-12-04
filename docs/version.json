@@ -1,9 +1,10 @@
 {
   "schema": 1,
-  "revision": "2026-12-04-anatomy-notes",
+  "revision": "2026-12-04-taxonomy",
   "status": "learning_draft_unreviewed",
   "term_rows": 360,
   "specialized_rows": 27,
   "phrase_rows": 10,
-  "note_policy": "anatomy-only-v1"
+  "note_policy": "anatomy-only-v1",
+  "taxonomy_version": 1
 }
