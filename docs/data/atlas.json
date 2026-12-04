@@ -6449,6 +6449,306 @@
             "hóng xì bāo",
             "hồng tế bào",
             "laal rakt koshika"
+          ],
+          [
+            "Periosteum",
+            "骨膜",
+            "こつまく",
+            "Kotsumaku",
+            "뼈막",
+            "ppyeomak",
+            "骨膜",
+            "gǔ mó",
+            "cốt mạc",
+            "asthi avaran"
+          ],
+          [
+            "Osteocytes",
+            "骨細胞",
+            "こつさいぼう",
+            "Kotsu saibō",
+            "뼈세포",
+            "ppyeosepo",
+            "骨细胞",
+            "gǔ xì bāo",
+            "cốt tế bào",
+            "ostiyosait"
+          ],
+          [
+            "Muscle fiber",
+            "筋線維",
+            "きんせんい",
+            "Kin sen'i",
+            "근육섬유",
+            "geunyukseomyu",
+            "肌纤维",
+            "jī xiān wéi",
+            "cơ tiêm duy",
+            "peshi tantu"
+          ],
+          [
+            "Muscle fascicles",
+            "筋束",
+            "きんそく",
+            "Kinsoku",
+            "근육다발",
+            "geunyukdabal",
+            "肌束",
+            "jī shù",
+            "cơ thúc",
+            "peshi ke guchchhe"
+          ],
+          [
+            "Sarcomere",
+            "筋節",
+            "きんせつ",
+            "Kinsetsu",
+            "근육분절",
+            "geunyukbunjeol",
+            "肌节",
+            "jī jié",
+            "cơ tiết",
+            "sarkomiyar"
+          ],
+          [
+            "Pharynx",
+            "咽頭",
+            "いんとう",
+            "Intō",
+            "인두",
+            "indu",
+            "咽",
+            "yān",
+            "yết",
+            "grasani"
+          ],
+          [
+            "Oral cavity",
+            "口腔",
+            "こうくう",
+            "Kōkū",
+            "입안",
+            "iban",
+            "口腔",
+            "kǒu qiāng",
+            "khẩu khang",
+            "mukh guha"
+          ],
+          [
+            "Liver",
+            "肝臓",
+            "かんぞう",
+            "Kanzō",
+            "간",
+            "gan",
+            "肝",
+            "gān",
+            "can",
+            "yakrit"
+          ],
+          [
+            "Pancreas",
+            "膵臓",
+            "すいぞう",
+            "Suizō",
+            "이자",
+            "ija",
+            "胰",
+            "yí",
+            "di",
+            "agnyashaya"
+          ],
+          [
+            "Esophagus",
+            "食道",
+            "しょくどう",
+            "Shokudō",
+            "식도",
+            "sikdo",
+            "食管",
+            "shí guǎn",
+            "thực quản",
+            "annanalika"
+          ],
+          [
+            "Gallbladder",
+            "胆嚢",
+            "たんのう",
+            "Tannō",
+            "쓸개",
+            "sseulgae",
+            "胆囊",
+            "dǎn náng",
+            "đảm nang",
+            "pittashay"
+          ],
+          [
+            "Stomach",
+            "胃",
+            "い",
+            "I",
+            "위",
+            "wi",
+            "胃",
+            "wèi",
+            "vị",
+            "aamashay"
+          ],
+          [
+            "Small intestine",
+            "小腸",
+            "しょうちょう",
+            "Shōchō",
+            "작은창자",
+            "jageunchangja",
+            "小肠",
+            "xiǎo cháng",
+            "tiểu trường",
+            "chhoti aantr"
+          ],
+          [
+            "Large intestine",
+            "大腸",
+            "だいちょう",
+            "Daichō",
+            "큰창자",
+            "keunchangja",
+            "大肠",
+            "dà cháng",
+            "đại trường",
+            "badi aantr"
+          ],
+          [
+            "Hypothalamus",
+            "視床下部",
+            "ししょうかぶ",
+            "Shishōkabu",
+            "시상하부",
+            "sisanghabu",
+            "下丘脑",
+            "xià qiū nǎo",
+            "hạ khâu não",
+            "haipothailamas"
+          ],
+          [
+            "Pituitary gland",
+            "下垂体",
+            "かすいたい",
+            "Kasuitai",
+            "뇌하수체",
+            "noehasuche",
+            "垂体",
+            "chuí tǐ",
+            "thùy thể",
+            "pityutari granthi"
+          ],
+          [
+            "Thyroid gland",
+            "甲状腺",
+            "こうじょうせん",
+            "Kōjōsen",
+            "갑상샘",
+            "gapsangsaem",
+            "甲状腺",
+            "jiǎ zhuàng xiàn",
+            "giáp trạng tuyến",
+            "avatu granthi"
+          ],
+          [
+            "Parathyroid glands",
+            "副甲状腺",
+            "ふくこうじょうせん",
+            "Fukukōjōsen",
+            "부갑상샘",
+            "bugapsangsaem",
+            "甲状旁腺",
+            "jiǎ zhuàng páng xiàn",
+            "giáp trạng bàng tuyến",
+            "parathayroid granthiyan"
+          ],
+          [
+            "Suprarenal (adrenal) glands",
+            "副腎",
+            "ふくじん",
+            "Fukujin",
+            "부신",
+            "busin",
+            "肾上腺",
+            "shèn shàng xiàn",
+            "thận thượng tuyến",
+            "adhivrikk granthiyan"
+          ],
+          [
+            "Kidney",
+            "腎臓",
+            "じんぞう",
+            "Jinzō",
+            "콩팥",
+            "kongpat",
+            "肾",
+            "shèn",
+            "thận",
+            "vrikka"
+          ],
+          [
+            "Heart",
+            "心臓",
+            "しんぞう",
+            "Shinzō",
+            "심장",
+            "simjang",
+            "心脏",
+            "xīn zàng",
+            "tâm tạng",
+            "hriday"
+          ],
+          [
+            "Axon",
+            "軸索",
+            "じくさく",
+            "Jikusaku",
+            "축삭",
+            "chuksak",
+            "轴突",
+            "zhóu tū",
+            "trục đột",
+            "akson"
+          ],
+          [
+            "Dendrite",
+            "樹状突起",
+            "じゅじょうとっき",
+            "Jujō tokki",
+            "가지돌기",
+            "gajidolgi",
+            "树突",
+            "shù tū",
+            "thụ đột",
+            "dendrait"
+          ],
+          [
+            "Myelin sheath",
+            "髄鞘",
+            "ずいしょう",
+            "Zuishō",
+            "말이집",
+            "marijip",
+            "髓鞘",
+            "suǐ qiào",
+            "tủy sao",
+            "maiyelin avaran"
+          ],
+          [
+            "Synaptic cleft",
+            "シナプス間隙",
+            "しなぷすかんげき",
+            "Shinapusu kangeki",
+            "시냅스틈새",
+            "sinaepseuteumsae",
+            "突触间隙",
+            "tū chù jiān xì",
+            "đột xúc gian khích",
+            "sinaptik darar"
           ]
         ],
         "id": "vocab-0",
@@ -6908,6 +7208,193 @@
           {
             "systems": [
               "circulatory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "skeletal"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "skeletal"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "digestive",
+              "respiratory"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "digestive"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "digestive"
+            ],
+            "regions": [
+              "abdomen"
+            ]
+          },
+          {
+            "systems": [
+              "digestive",
+              "endocrine"
+            ],
+            "regions": [
+              "abdomen"
+            ]
+          },
+          {
+            "systems": [
+              "digestive"
+            ],
+            "regions": [
+              "head",
+              "thorax",
+              "abdomen"
+            ]
+          },
+          {
+            "systems": [
+              "digestive"
+            ],
+            "regions": [
+              "abdomen"
+            ]
+          },
+          {
+            "systems": [
+              "digestive"
+            ],
+            "regions": [
+              "abdomen"
+            ]
+          },
+          {
+            "systems": [
+              "digestive"
+            ],
+            "regions": [
+              "abdomen"
+            ]
+          },
+          {
+            "systems": [
+              "digestive"
+            ],
+            "regions": [
+              "abdomen"
+            ]
+          },
+          {
+            "systems": [
+              "nervous",
+              "endocrine"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "endocrine"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "endocrine"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "endocrine"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "endocrine"
+            ],
+            "regions": [
+              "abdomen"
+            ]
+          },
+          {
+            "systems": [
+              "urinary"
+            ],
+            "regions": [
+              "abdomen"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "thorax"
+            ]
+          },
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "nervous"
             ],
             "regions": []
           }
@@ -9293,6 +9780,90 @@
       "体": {
         "hv": "thể",
         "meaning": "cơ thể"
+      },
+      "咽": {
+        "hv": "yết",
+        "meaning": "hầu"
+      },
+      "口": {
+        "hv": "khẩu",
+        "meaning": "miệng"
+      },
+      "肝": {
+        "hv": "can",
+        "meaning": "gan"
+      },
+      "膵": {
+        "hv": "tụy",
+        "meaning": "tụy"
+      },
+      "食": {
+        "hv": "thực",
+        "meaning": "ăn"
+      },
+      "道": {
+        "hv": "đạo",
+        "meaning": "đường"
+      },
+      "胆": {
+        "hv": "đảm",
+        "meaning": "mật"
+      },
+      "嚢": {
+        "hv": "nang",
+        "meaning": "túi"
+      },
+      "胃": {
+        "hv": "vị",
+        "meaning": "dạ dày"
+      },
+      "腸": {
+        "hv": "trường",
+        "meaning": "ruột"
+      },
+      "視": {
+        "hv": "thị",
+        "meaning": "nhìn"
+      },
+      "床": {
+        "hv": "sàng",
+        "meaning": "giường, nền"
+      },
+      "垂": {
+        "hv": "thùy",
+        "meaning": "rủ xuống"
+      },
+      "腎": {
+        "hv": "thận",
+        "meaning": "thận"
+      },
+      "索": {
+        "hv": "sách",
+        "meaning": "dây"
+      },
+      "樹": {
+        "hv": "thụ",
+        "meaning": "cây"
+      },
+      "突": {
+        "hv": "đột",
+        "meaning": "nhô lên"
+      },
+      "鞘": {
+        "hv": "sao",
+        "meaning": "bao"
+      },
+      "間": {
+        "hv": "gian",
+        "meaning": "khoảng"
+      },
+      "隙": {
+        "hv": "khích",
+        "meaning": "khe"
+      },
+      "胞": {
+        "hv": "bào",
+        "meaning": "tế bào, bọc"
       }
     },
     "rootGlossaryStatus": "learning_components_draft",
@@ -9753,6 +10324,141 @@
         "Nankotsukakotsu wa kansetsu nankotsu no shita ni aru.",
         "Xương dưới sụn nằm dưới sụn khớp.",
         "Upasthi ke neeche ki asthi sandhi upasthi ke neeche hoti hai."
+      ],
+      [
+        "Xương",
+        "The periosteum covers the outer surface of bone.",
+        "骨膜は骨の外表面を覆う。",
+        "こつまくはほねのがいひょうめんをおおう。",
+        "Kotsumaku wa hone no gaihyōmen o ōu.",
+        "Màng xương phủ bề mặt ngoài của xương (trừ các vùng không có màng xương như mặt khớp).",
+        "Asthi avaran asthi ki bahari satah ko dhakta hai."
+      ],
+      [
+        "Xương",
+        "Osteoblasts produce osteoid.",
+        "骨芽細胞は類骨を産生する。",
+        "こつがさいぼうはるいこつをさんせいする。",
+        "Kotsuga saibō wa ruikotsu o sansei suru.",
+        "Nguyên bào xương tạo chất dạng xương.",
+        "Ostiyoblast ostiyoid banate hain."
+      ],
+      [
+        "Xương",
+        "Trabecular bone contains trabeculae and marrow spaces.",
+        "海綿骨には骨梁と骨髄腔がある。",
+        "かいめんこつにはこつりょうとこつずいくうがある。",
+        "Kaimenkotsu ni wa kotsuryō to kotsuzuikū ga aru.",
+        "Xương xốp có các bè xương và khoang tủy.",
+        "Spongy asthi mein trabekula aur majja avakash hote hain."
+      ],
+      [
+        "Cơ vân",
+        "A muscle fascicle contains muscle fibers.",
+        "筋束は筋線維からなる。",
+        "きんそくはきんせんいからなる。",
+        "Kinsoku wa kin sen'i kara naru.",
+        "Bó cơ gồm các sợi cơ.",
+        "Peshi ka guchchha peshi tantuon se bana hai."
+      ],
+      [
+        "Cơ vân",
+        "A sarcomere lies between two Z lines.",
+        "筋節は二つのZ線の間にある。",
+        "きんせつはふたつのぜっとせんのあいだにある。",
+        "Kinsetsu wa futatsu no zetto sen no aida ni aru.",
+        "Sarcomere nằm giữa hai vạch Z.",
+        "Sarkomiyar do Z rekhaon ke beech hota hai."
+      ],
+      [
+        "Cơ vân",
+        "The I band becomes shorter during contraction.",
+        "収縮時にはI帯が短くなる。",
+        "しゅうしゅくじにはあいたいがみじかくなる。",
+        "Shūshukuji ni wa ai tai ga mijikaku naru.",
+        "Dải I ngắn lại khi cơ co.",
+        "Sankuchan ke samay I patti chhoti hoti hai."
+      ],
+      [
+        "Tiêu hóa",
+        "The liver produces bile.",
+        "肝臓は胆汁を産生する。",
+        "かんぞうはたんじゅうをさんせいする。",
+        "Kanzō wa tanjū o sansei suru.",
+        "Gan tạo mật.",
+        "Yakrit pitta banata hai."
+      ],
+      [
+        "Tiêu hóa",
+        "The gallbladder stores and concentrates bile.",
+        "胆嚢は胆汁を貯蔵し濃縮する。",
+        "たんのうはたんじゅうをちょぞうしのうしゅくする。",
+        "Tannō wa tanjū o chozō shi nōshuku suru.",
+        "Túi mật dự trữ và cô đặc mật.",
+        "Pittashay pitta ko sangrahit aur sandrit karta hai."
+      ],
+      [
+        "Tiêu hóa",
+        "The esophagus carries food to the stomach.",
+        "食道は食物を胃へ運ぶ。",
+        "しょくどうはしょくもつをいへはこぶ。",
+        "Shokudō wa shokumotsu o i e hakobu.",
+        "Thực quản vận chuyển thức ăn đến dạ dày.",
+        "Annanalika bhojan ko aamashay tak pahunchati hai."
+      ],
+      [
+        "Nội tiết",
+        "The adrenal gland has a cortex and a medulla.",
+        "副腎には皮質と髄質がある。",
+        "ふくじんにはひしつとずいしつがある。",
+        "Fukujin ni wa hishitsu to zuishitsu ga aru.",
+        "Tuyến thượng thận có vỏ và tủy.",
+        "Adhivrikk granthi mein cortex aur medulla hote hain."
+      ],
+      [
+        "Nội tiết",
+        "The parathyroid glands are usually on the posterior surface of the thyroid gland.",
+        "副甲状腺は通常、甲状腺の後面にある。",
+        "ふくこうじょうせんはつうじょう、こうじょうせんのこうめんにある。",
+        "Fukukōjōsen wa tsūjō, kōjōsen no kōmen ni aru.",
+        "Tuyến cận giáp thường nằm ở mặt sau tuyến giáp.",
+        "Parathayroid granthiyan aam taur par thayroid ki pichhli satah par hoti hain."
+      ],
+      [
+        "Nội tiết",
+        "Pancreatic islets secrete insulin and glucagon.",
+        "膵島はインスリンとグルカゴンを分泌する。",
+        "すいとうはいんすりんとぐるかごんをぶんぴつする。",
+        "Suitō wa insurin to gurukagon o bunpitsu suru.",
+        "Các đảo tụy tiết insulin và glucagon.",
+        "Agnyashaya ke islet insulin aur glucagon sraavit karte hain."
+      ],
+      [
+        "Neuron",
+        "A typical neuron has dendrites and an axon.",
+        "典型的なニューロンには樹状突起と軸索がある。",
+        "てんけいてきなにゅーろんにはじゅじょうとっきとじくさくがある。",
+        "Tenkeiteki na nyūron ni wa jujō tokki to jikusaku ga aru.",
+        "Neuron điển hình có sợi nhánh và sợi trục.",
+        "Ek samanya nyuron mein dendrait aur akson hote hain."
+      ],
+      [
+        "Synapse",
+        "Synaptic vesicles are located in the presynaptic bouton.",
+        "シナプス小胞はシナプス前終末にある。",
+        "しなぷすしょうほうはしなぷすぜんしゅうまつにある。",
+        "Shinapusu shōhō wa shinapusu zen shūmatsu ni aru.",
+        "Túi synapse nằm trong cúc tận cùng trước synapse.",
+        "Sinaptik vesikal presinaptik bouton mein hote hain."
+      ],
+      [
+        "Synapse",
+        "The synaptic cleft separates the pre- and postsynaptic membranes.",
+        "シナプス間隙はシナプス前膜と後膜の間にある。",
+        "しなぷすかんげきはしなぷすぜんまくとこうまくのあいだにある。",
+        "Shinapusu kangeki wa shinapusu zenmaku to kōmaku no aida ni aru.",
+        "Khe synapse nằm giữa màng trước và màng sau synapse.",
+        "Sinaptik darar presinaptik aur postsinaptik jhilli ke beech hoti hai."
       ]
     ],
     "notes": [],
@@ -10167,6 +10873,125 @@
         ],
         "regions": [],
         "plate": "BP 6"
+      },
+      {
+        "systems": [
+          "skeletal"
+        ],
+        "regions": [],
+        "plate": "BP 7"
+      },
+      {
+        "systems": [
+          "skeletal"
+        ],
+        "regions": [],
+        "plate": "BP 7"
+      },
+      {
+        "systems": [
+          "skeletal"
+        ],
+        "regions": [],
+        "plate": "BP 7"
+      },
+      {
+        "systems": [
+          "muscular"
+        ],
+        "regions": [],
+        "plate": "BP 8"
+      },
+      {
+        "systems": [
+          "muscular"
+        ],
+        "regions": [],
+        "plate": "BP 8"
+      },
+      {
+        "systems": [
+          "muscular"
+        ],
+        "regions": [],
+        "plate": "BP 8"
+      },
+      {
+        "systems": [
+          "digestive"
+        ],
+        "regions": [
+          "abdomen"
+        ],
+        "plate": "BP 9"
+      },
+      {
+        "systems": [
+          "digestive"
+        ],
+        "regions": [
+          "abdomen"
+        ],
+        "plate": "BP 9"
+      },
+      {
+        "systems": [
+          "digestive"
+        ],
+        "regions": [
+          "head",
+          "thorax",
+          "abdomen"
+        ],
+        "plate": "BP 9"
+      },
+      {
+        "systems": [
+          "endocrine"
+        ],
+        "regions": [
+          "abdomen"
+        ],
+        "plate": "BP 10"
+      },
+      {
+        "systems": [
+          "endocrine"
+        ],
+        "regions": [
+          "head"
+        ],
+        "plate": "BP 10"
+      },
+      {
+        "systems": [
+          "endocrine"
+        ],
+        "regions": [
+          "abdomen"
+        ],
+        "plate": "BP 10"
+      },
+      {
+        "systems": [
+          "nervous"
+        ],
+        "regions": [],
+        "plate": "BP 11"
+      },
+      {
+        "systems": [
+          "nervous"
+        ],
+        "regions": [],
+        "plate": "BP 11"
+      },
+      {
+        "systems": [
+          "nervous"
+        ],
+        "regions": [],
+        "plate": "BP 11"
       }
     ]
   },
@@ -19854,6 +20679,2651 @@
       "translationStatus": "draft",
       "issues": [
         "Thuật ngữ vi thể cần thẩm định; chú thích tổng hợp được giữ ở ánh xạ nguồn."
+      ]
+    },
+    "notePolicy": "anatomy-only-v1"
+  },
+  {
+    "id": "netterbp7",
+    "label": "BP 7 · Cấu trúc xương",
+    "title": "Cấu trúc xương",
+    "desc": "Bonus Plate BP 7 · PDF 46",
+    "groups": [
+      {
+        "id": "netterbp7-0",
+        "title": "Xương đặc, xương xốp và tế bào xương",
+        "headers": [
+          "English",
+          "Kanji / Kana",
+          "Hiragana",
+          "Romaji",
+          "Korean (Hangul)",
+          "Korean Romanization",
+          "Chinese (Hanzi)",
+          "Pinyin",
+          "Hán Việt",
+          "Hindi (Latin)"
+        ],
+        "rows": [
+          [
+            "Osteoid",
+            "類骨",
+            "るいこつ",
+            "Ruikotsu",
+            "유골",
+            "yugol",
+            "类骨质",
+            "lèi gǔ zhì",
+            "loại cốt chất",
+            "ostiyoid"
+          ],
+          [
+            "Osteoblasts",
+            "骨芽細胞",
+            "こつがさいぼう",
+            "Kotsuga saibō",
+            "뼈모세포",
+            "ppyeomosepo",
+            "成骨细胞",
+            "chéng gǔ xì bāo",
+            "thành cốt tế bào",
+            "ostiyoblast"
+          ],
+          [
+            "Osteocytes",
+            "骨細胞",
+            "こつさいぼう",
+            "Kotsu saibō",
+            "뼈세포",
+            "ppyeosepo",
+            "骨细胞",
+            "gǔ xì bāo",
+            "cốt tế bào",
+            "ostiyosait"
+          ],
+          [
+            "Trabecular (cancellous) bone",
+            "海綿骨",
+            "かいめんこつ",
+            "Kaimenkotsu",
+            "해면뼈",
+            "haemyeonppyeo",
+            "松质骨",
+            "sōng zhì gǔ",
+            "tùng chất cốt",
+            "spongy asthi"
+          ],
+          [
+            "Trabeculae",
+            "骨梁",
+            "こつりょう",
+            "Kotsuryō",
+            "뼈잔기둥",
+            "ppyeojangidung",
+            "骨小梁",
+            "gǔ xiǎo liáng",
+            "cốt tiểu lương",
+            "asthi trabekula"
+          ],
+          [
+            "Marrow spaces",
+            "骨髄腔",
+            "こつずいくう",
+            "Kotsuzuikū",
+            "골수공간",
+            "golsugonggan",
+            "骨髓腔",
+            "gǔ suǐ qiāng",
+            "cốt tủy khang",
+            "majja avakash"
+          ],
+          [
+            "Cortical (compact) bone",
+            "緻密骨",
+            "ちみつこつ",
+            "Chimitsukotsu",
+            "치밀뼈",
+            "chimilppyeo",
+            "密质骨",
+            "mì zhì gǔ",
+            "mật chất cốt",
+            "compact asthi"
+          ],
+          [
+            "Subperiosteal circumferential lamellae",
+            "骨膜下の外基礎層板",
+            "こつまくかのがいきそそうばん",
+            "Kotsumakuka no gaikisō sōban",
+            "뼈막밑 바깥둘레층판",
+            "ppyeomangmit bakkatdullecheungpan",
+            "骨膜下外环骨板",
+            "gǔ mó xià wài huán gǔ bǎn",
+            "cốt mạc hạ ngoại hoàn cốt bản",
+            "asthi avaran ke neeche ki paraten"
+          ],
+          [
+            "Endosteal surface",
+            "骨内膜面",
+            "こつないまくめん",
+            "Kotsunaimakumen",
+            "뼈속막면",
+            "ppyeosongmangmyeon",
+            "骨内膜面",
+            "gǔ nèi mó miàn",
+            "cốt nội mạc diện",
+            "endostiyal satah"
+          ],
+          [
+            "Periosteum",
+            "骨膜",
+            "こつまく",
+            "Kotsumaku",
+            "뼈막",
+            "ppyeomak",
+            "骨膜",
+            "gǔ mó",
+            "cốt mạc",
+            "asthi avaran"
+          ],
+          [
+            "Capillaries in haversian canals",
+            "ハバース管内の毛細血管",
+            "はばーすかんないのもうさいけっかん",
+            "Habāsu kannai no mōsai kekkan",
+            "하버스관 속 모세혈관",
+            "habeoseugwan sok mosehyeolgwan",
+            "哈弗斯管内毛细血管",
+            "hā fú sī guǎn nèi máo xì xuè guǎn",
+            "ha phất tư quản nội mao tế huyết quản",
+            "Havers nahar ki keshikayen"
+          ],
+          [
+            "Periosteal vessels",
+            "骨膜血管",
+            "こつまくけっかん",
+            "Kotsumaku kekkan",
+            "뼈막혈관",
+            "ppyeomakhyeolgwan",
+            "骨膜血管",
+            "gǔ mó xuè guǎn",
+            "cốt mạc huyết quản",
+            "asthi avaran ki rakt vahikayen"
+          ]
+        ],
+        "classification": [
+          {
+            "systems": [
+              "skeletal"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "skeletal"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "skeletal"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "skeletal"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "skeletal"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "skeletal"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "skeletal"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "skeletal"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "skeletal"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "skeletal"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "skeletal",
+              "circulatory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "skeletal",
+              "circulatory"
+            ],
+            "regions": []
+          }
+        ],
+        "multilingual": true,
+        "koStatus": "draft",
+        "hiStatus": "draft_mixed_loanwords",
+        "hvStatus": "draft_reading_from_hanzi"
+      }
+    ],
+    "linkedRows": [],
+    "notes": [
+      "Hình phân biệt xương đặc và xương xốp.",
+      "Nguyên bào xương tạo chất dạng xương; tế bào xương nằm trong mô xương.",
+      "Màng xương, các lá xương và mạch máu trong ống Havers được minh họa."
+    ],
+    "source": {
+      "edition": "Netter 7e (2019)",
+      "pdfPage": 46,
+      "plate": "BP 7",
+      "sourceLabels": 13,
+      "labelOccurrences": 14,
+      "uniqueMappedTerms": 12,
+      "importedRows": 12,
+      "linkedRows": 0,
+      "labelMap": [
+        {
+          "label": "Osteoid",
+          "key": "netterbp7-0-0",
+          "kind": "new"
+        },
+        {
+          "label": "Active osteoblasts produce osteoid",
+          "key": "netterbp7-0-1",
+          "kind": "new"
+        },
+        {
+          "label": "Osteocytes",
+          "key": "netterbp7-0-2",
+          "kind": "new"
+        },
+        {
+          "label": "Trabecular bone",
+          "key": "netterbp7-0-3",
+          "kind": "new"
+        },
+        {
+          "label": "Trabeculae",
+          "key": "netterbp7-0-4",
+          "kind": "new"
+        },
+        {
+          "label": "Marrow spaces contain hematopoietic cells and fat",
+          "key": "netterbp7-0-5",
+          "kind": "new"
+        },
+        {
+          "label": "Trabecular (cancellous) bone",
+          "key": "netterbp7-0-3",
+          "kind": "repeated_or_contextual"
+        },
+        {
+          "label": "Cortical (compact) bone",
+          "key": "netterbp7-0-6",
+          "kind": "new"
+        },
+        {
+          "label": "Subperiosteal circumferential lamellae",
+          "key": "netterbp7-0-7",
+          "kind": "new"
+        },
+        {
+          "label": "Endosteal surface",
+          "key": "netterbp7-0-8",
+          "kind": "new"
+        },
+        {
+          "label": "Periosteum",
+          "key": "netterbp7-0-9",
+          "kind": "new"
+        },
+        {
+          "label": "Capillaries in haversian canals",
+          "key": "netterbp7-0-10",
+          "kind": "new"
+        },
+        {
+          "label": "Periosteal vessels",
+          "key": "netterbp7-0-11",
+          "kind": "new"
+        },
+        {
+          "label": "Cortical (compact) bone",
+          "key": "netterbp7-0-6",
+          "kind": "repeated_or_contextual"
+        }
+      ],
+      "translationStatus": "draft",
+      "issues": [
+        "Các cụm mô tả hoạt động tế bào và thành phần khoang tủy giữ ở ánh xạ nguồn."
+      ]
+    },
+    "notePolicy": "anatomy-only-v1"
+  },
+  {
+    "id": "netterbp8",
+    "label": "BP 8 · Hệ cơ – cấu trúc cơ vân",
+    "title": "Hệ cơ – cấu trúc cơ vân",
+    "desc": "Bonus Plate BP 8 · PDF 47",
+    "groups": [
+      {
+        "id": "netterbp8-0",
+        "title": "Cơ vân và đơn vị co cơ",
+        "headers": [
+          "English",
+          "Kanji / Kana",
+          "Hiragana",
+          "Romaji",
+          "Korean (Hangul)",
+          "Korean Romanization",
+          "Chinese (Hanzi)",
+          "Pinyin",
+          "Hán Việt",
+          "Hindi (Latin)"
+        ],
+        "rows": [
+          [
+            "Nuclei",
+            "核",
+            "かく",
+            "Kaku",
+            "핵",
+            "haek",
+            "细胞核",
+            "xì bāo hé",
+            "tế bào hạch",
+            "koshika kendra"
+          ],
+          [
+            "Satellite cell (muscle)",
+            "筋衛星細胞",
+            "きんえいせいさいぼう",
+            "Kin eisei saibō",
+            "근육위성세포",
+            "geunyugwiseongsepo",
+            "肌卫星细胞",
+            "jī wèi xīng xì bāo",
+            "cơ vệ tinh tế bào",
+            "peshi upagrah koshika"
+          ],
+          [
+            "Basement membrane",
+            "基底膜",
+            "きていまく",
+            "Kiteimaku",
+            "바닥막",
+            "badangmak",
+            "基底膜",
+            "jī dǐ mó",
+            "cơ để mạc",
+            "aadhaar jhilli"
+          ],
+          [
+            "Sarcolemma",
+            "筋細胞膜",
+            "きんさいぼうまく",
+            "Kin saibōmaku",
+            "근육세포막",
+            "geunyuksepomak",
+            "肌膜",
+            "jī mó",
+            "cơ mạc",
+            "sarkolema"
+          ],
+          [
+            "Sarcoplasm",
+            "筋形質",
+            "きんけいしつ",
+            "Kinkeishitsu",
+            "근육세포질",
+            "geunyuksepojil",
+            "肌浆",
+            "jī jiāng",
+            "cơ tương",
+            "sarkoplazm"
+          ],
+          [
+            "Muscle fiber",
+            "筋線維",
+            "きんせんい",
+            "Kin sen'i",
+            "근육섬유",
+            "geunyukseomyu",
+            "肌纤维",
+            "jī xiān wéi",
+            "cơ tiêm duy",
+            "peshi tantu"
+          ],
+          [
+            "Muscle fascicles",
+            "筋束",
+            "きんそく",
+            "Kinsoku",
+            "근육다발",
+            "geunyukdabal",
+            "肌束",
+            "jī shù",
+            "cơ thúc",
+            "peshi ke guchchhe"
+          ],
+          [
+            "Perimysium",
+            "筋周膜",
+            "きんしゅうまく",
+            "Kinshūmaku",
+            "근육다발막",
+            "geunyukdabalmak",
+            "肌束膜",
+            "jī shù mó",
+            "cơ thúc mạc",
+            "perimysiyam"
+          ],
+          [
+            "Epimysium",
+            "筋上膜",
+            "きんじょうまく",
+            "Kinjōmaku",
+            "근육바깥막",
+            "geunyukbakkatmak",
+            "肌外膜",
+            "jī wài mó",
+            "cơ ngoại mạc",
+            "epimysiyam"
+          ],
+          [
+            "I band",
+            "I帯",
+            "あいたい",
+            "Ai tai",
+            "I띠",
+            "I tti",
+            "I带",
+            "I dài",
+            "I đới",
+            "I patti"
+          ],
+          [
+            "Z line",
+            "Z線",
+            "ぜっとせん",
+            "Zetto sen",
+            "Z선",
+            "Z seon",
+            "Z线",
+            "Z xiàn",
+            "Z tuyến",
+            "Z rekha"
+          ],
+          [
+            "H band",
+            "H帯",
+            "えいちたい",
+            "Eichi tai",
+            "H띠",
+            "H tti",
+            "H带",
+            "H dài",
+            "H đới",
+            "H patti"
+          ],
+          [
+            "M line",
+            "M線",
+            "えむせん",
+            "Emu sen",
+            "M선",
+            "M seon",
+            "M线",
+            "M xiàn",
+            "M tuyến",
+            "M rekha"
+          ],
+          [
+            "Myofibril",
+            "筋原線維",
+            "きんげんせんい",
+            "Kingen sen'i",
+            "근육원섬유",
+            "geunyugwonseomyu",
+            "肌原纤维",
+            "jī yuán xiān wéi",
+            "cơ nguyên tiêm duy",
+            "maiyofaibril"
+          ],
+          [
+            "Myofilaments",
+            "筋フィラメント",
+            "きんふぃらめんと",
+            "Kin firamento",
+            "근육잔섬유",
+            "geunyukjanseomyu",
+            "肌丝",
+            "jī sī",
+            "cơ ty",
+            "maiyofilaments"
+          ],
+          [
+            "Sarcomere",
+            "筋節",
+            "きんせつ",
+            "Kinsetsu",
+            "근육분절",
+            "geunyukbunjeol",
+            "肌节",
+            "jī jié",
+            "cơ tiết",
+            "sarkomiyar"
+          ],
+          [
+            "A band",
+            "A帯",
+            "えーたい",
+            "Ē tai",
+            "A띠",
+            "A tti",
+            "A带",
+            "A dài",
+            "A đới",
+            "A patti"
+          ],
+          [
+            "Muscle relaxed",
+            "筋弛緩",
+            "きんしかん",
+            "Kin shikan",
+            "근육이완",
+            "geunyugiwan",
+            "肌肉舒张",
+            "jī ròu shū zhāng",
+            "cơ nhục thư trương",
+            "peshi shithil"
+          ],
+          [
+            "Muscle contracted",
+            "筋収縮",
+            "きんしゅうしゅく",
+            "Kin shūshuku",
+            "근육수축",
+            "geunyuksuchuk",
+            "肌肉收缩",
+            "jī ròu shōu suō",
+            "cơ nhục thu súc",
+            "peshi sankuchit"
+          ]
+        ],
+        "classification": [
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "muscular"
+            ],
+            "regions": []
+          }
+        ],
+        "multilingual": true,
+        "koStatus": "draft",
+        "hiStatus": "draft_mixed_loanwords",
+        "hvStatus": "draft_reading_from_hanzi"
+      }
+    ],
+    "linkedRows": [
+      {
+        "group": "vocab-0",
+        "key": "vocab-0-0",
+        "classification": {
+          "systems": [
+            "muscular"
+          ],
+          "regions": []
+        },
+        "sourceLabel": "Muscle"
+      },
+      {
+        "group": "arm-4",
+        "key": "arm-4-0",
+        "classification": {
+          "systems": [
+            "muscular"
+          ],
+          "regions": []
+        },
+        "sourceLabel": "Tendon"
+      }
+    ],
+    "notes": [
+      "Hình thể hiện cơ, bó cơ, sợi cơ, tơ cơ và các sợi protein co cơ.",
+      "Các vạch Z giới hạn một sarcomere; hình so sánh cơ co và cơ giãn.",
+      "Mô liên kết bao cơ gồm các lớp quanh cơ, quanh bó cơ và quanh sợi cơ."
+    ],
+    "source": {
+      "edition": "Netter 7e (2019)",
+      "pdfPage": 47,
+      "plate": "BP 8",
+      "sourceLabels": 24,
+      "labelOccurrences": 39,
+      "uniqueMappedTerms": 21,
+      "importedRows": 19,
+      "linkedRows": 2,
+      "labelMap": [
+        {
+          "label": "Muscle",
+          "key": "vocab-0-0",
+          "kind": "linked"
+        },
+        {
+          "label": "Nuclei (ghosted through endomysium)",
+          "key": "netterbp8-0-0",
+          "kind": "new"
+        },
+        {
+          "label": "Satellite cell",
+          "key": "netterbp8-0-1",
+          "kind": "new"
+        },
+        {
+          "label": "Basement membrane",
+          "key": "netterbp8-0-2",
+          "kind": "new"
+        },
+        {
+          "label": "Sarcolemma",
+          "key": "netterbp8-0-3",
+          "kind": "new"
+        },
+        {
+          "label": "Sarcoplasm",
+          "key": "netterbp8-0-4",
+          "kind": "new"
+        },
+        {
+          "label": "Tendon",
+          "key": "arm-4-0",
+          "kind": "linked"
+        },
+        {
+          "label": "Muscle fiber",
+          "key": "netterbp8-0-5",
+          "kind": "new"
+        },
+        {
+          "label": "Muscle fascicles",
+          "key": "netterbp8-0-6",
+          "kind": "new"
+        },
+        {
+          "label": "Perimysium",
+          "key": "netterbp8-0-7",
+          "kind": "new"
+        },
+        {
+          "label": "Epimysium",
+          "key": "netterbp8-0-8",
+          "kind": "new"
+        },
+        {
+          "label": "I",
+          "key": "netterbp8-0-9",
+          "kind": "new"
+        },
+        {
+          "label": "I",
+          "key": "netterbp8-0-9",
+          "kind": "repeated_or_contextual"
+        },
+        {
+          "label": "Z",
+          "key": "netterbp8-0-10",
+          "kind": "new"
+        },
+        {
+          "label": "H",
+          "key": "netterbp8-0-11",
+          "kind": "new"
+        },
+        {
+          "label": "M",
+          "key": "netterbp8-0-12",
+          "kind": "new"
+        },
+        {
+          "label": "Myofibril",
+          "key": "netterbp8-0-13",
+          "kind": "new"
+        },
+        {
+          "label": "Z",
+          "key": "netterbp8-0-10",
+          "kind": "repeated_or_contextual"
+        },
+        {
+          "label": "Myofilaments",
+          "key": "netterbp8-0-14",
+          "kind": "new"
+        },
+        {
+          "label": "Sarcomere",
+          "key": "netterbp8-0-15",
+          "kind": "new"
+        },
+        {
+          "label": "Z line",
+          "key": "netterbp8-0-10",
+          "kind": "repeated_or_contextual"
+        },
+        {
+          "label": "Z line",
+          "key": "netterbp8-0-10",
+          "kind": "repeated_or_contextual"
+        },
+        {
+          "label": "Sarcomere",
+          "key": "netterbp8-0-15",
+          "kind": "repeated_or_contextual"
+        },
+        {
+          "label": "Z line",
+          "key": "netterbp8-0-10",
+          "kind": "repeated_or_contextual"
+        },
+        {
+          "label": "Z line",
+          "key": "netterbp8-0-10",
+          "kind": "repeated_or_contextual"
+        },
+        {
+          "label": "I band",
+          "key": "netterbp8-0-9",
+          "kind": "repeated_or_contextual"
+        },
+        {
+          "label": "A band",
+          "key": "netterbp8-0-16",
+          "kind": "new"
+        },
+        {
+          "label": "I band",
+          "key": "netterbp8-0-9",
+          "kind": "repeated_or_contextual"
+        },
+        {
+          "label": "H band",
+          "key": "netterbp8-0-11",
+          "kind": "repeated_or_contextual"
+        },
+        {
+          "label": "A band",
+          "key": "netterbp8-0-16",
+          "kind": "repeated_or_contextual"
+        },
+        {
+          "label": "A band",
+          "key": "netterbp8-0-16",
+          "kind": "repeated_or_contextual"
+        },
+        {
+          "label": "A band",
+          "key": "netterbp8-0-16",
+          "kind": "repeated_or_contextual"
+        },
+        {
+          "label": "I band",
+          "key": "netterbp8-0-9",
+          "kind": "repeated_or_contextual"
+        },
+        {
+          "label": "I band",
+          "key": "netterbp8-0-9",
+          "kind": "repeated_or_contextual"
+        },
+        {
+          "label": "H band",
+          "key": "netterbp8-0-11",
+          "kind": "repeated_or_contextual"
+        },
+        {
+          "label": "H band",
+          "key": "netterbp8-0-11",
+          "kind": "repeated_or_contextual"
+        },
+        {
+          "label": "H band",
+          "key": "netterbp8-0-11",
+          "kind": "repeated_or_contextual"
+        },
+        {
+          "label": "Muscle relaxed",
+          "key": "netterbp8-0-17",
+          "kind": "new"
+        },
+        {
+          "label": "Muscle contracted",
+          "key": "netterbp8-0-18",
+          "kind": "new"
+        }
+      ],
+      "translationStatus": "draft",
+      "issues": [
+        "Ký hiệu I, Z, H và M được ánh xạ với dải/vạch tương ứng. Endomysium xuất hiện trong chú thích nhân tế bào; giữ nguyên chú thích."
+      ]
+    },
+    "notePolicy": "anatomy-only-v1"
+  },
+  {
+    "id": "netterbp9",
+    "label": "BP 9 · Tổng quan hệ tiêu hóa",
+    "title": "Tổng quan hệ tiêu hóa",
+    "desc": "Bonus Plate BP 9 · PDF 48",
+    "groups": [
+      {
+        "id": "netterbp9-0",
+        "title": "Các cơ quan tiêu hóa",
+        "headers": [
+          "English",
+          "Kanji / Kana",
+          "Hiragana",
+          "Romaji",
+          "Korean (Hangul)",
+          "Korean Romanization",
+          "Chinese (Hanzi)",
+          "Pinyin",
+          "Hán Việt",
+          "Hindi (Latin)"
+        ],
+        "rows": [
+          [
+            "Pharynx",
+            "咽頭",
+            "いんとう",
+            "Intō",
+            "인두",
+            "indu",
+            "咽",
+            "yān",
+            "yết",
+            "grasani"
+          ],
+          [
+            "Oral cavity",
+            "口腔",
+            "こうくう",
+            "Kōkū",
+            "입안",
+            "iban",
+            "口腔",
+            "kǒu qiāng",
+            "khẩu khang",
+            "mukh guha"
+          ],
+          [
+            "Teeth",
+            "歯",
+            "は",
+            "Ha",
+            "치아",
+            "chia",
+            "牙",
+            "yá",
+            "nha",
+            "daant"
+          ],
+          [
+            "Liver",
+            "肝臓",
+            "かんぞう",
+            "Kanzō",
+            "간",
+            "gan",
+            "肝",
+            "gān",
+            "can",
+            "yakrit"
+          ],
+          [
+            "Salivary glands",
+            "唾液腺",
+            "だえきせん",
+            "Daekisen",
+            "침샘",
+            "chimsaem",
+            "唾液腺",
+            "tuò yè xiàn",
+            "thóa dịch tuyến",
+            "lala granthiyan"
+          ],
+          [
+            "Lingual salivary glands",
+            "舌腺",
+            "ぜつせん",
+            "Zetsusen",
+            "혀샘",
+            "hyeosaem",
+            "舌腺",
+            "shé xiàn",
+            "thiệt tuyến",
+            "jihva ki lala granthiyan"
+          ],
+          [
+            "Pancreas",
+            "膵臓",
+            "すいぞう",
+            "Suizō",
+            "이자",
+            "ija",
+            "胰",
+            "yí",
+            "di",
+            "agnyashaya"
+          ],
+          [
+            "Esophagus",
+            "食道",
+            "しょくどう",
+            "Shokudō",
+            "식도",
+            "sikdo",
+            "食管",
+            "shí guǎn",
+            "thực quản",
+            "annanalika"
+          ],
+          [
+            "Gallbladder",
+            "胆嚢",
+            "たんのう",
+            "Tannō",
+            "쓸개",
+            "sseulgae",
+            "胆囊",
+            "dǎn náng",
+            "đảm nang",
+            "pittashay"
+          ],
+          [
+            "Stomach",
+            "胃",
+            "い",
+            "I",
+            "위",
+            "wi",
+            "胃",
+            "wèi",
+            "vị",
+            "aamashay"
+          ],
+          [
+            "Large intestine",
+            "大腸",
+            "だいちょう",
+            "Daichō",
+            "큰창자",
+            "keunchangja",
+            "大肠",
+            "dà cháng",
+            "đại trường",
+            "badi aantr"
+          ],
+          [
+            "Small intestine",
+            "小腸",
+            "しょうちょう",
+            "Shōchō",
+            "작은창자",
+            "jageunchangja",
+            "小肠",
+            "xiǎo cháng",
+            "tiểu trường",
+            "chhoti aantr"
+          ]
+        ],
+        "classification": [
+          {
+            "systems": [
+              "digestive",
+              "respiratory"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "digestive"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "digestive"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "digestive"
+            ],
+            "regions": [
+              "abdomen"
+            ]
+          },
+          {
+            "systems": [
+              "digestive"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "digestive"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "digestive",
+              "endocrine"
+            ],
+            "regions": [
+              "abdomen"
+            ]
+          },
+          {
+            "systems": [
+              "digestive"
+            ],
+            "regions": [
+              "head",
+              "thorax",
+              "abdomen"
+            ]
+          },
+          {
+            "systems": [
+              "digestive"
+            ],
+            "regions": [
+              "abdomen"
+            ]
+          },
+          {
+            "systems": [
+              "digestive"
+            ],
+            "regions": [
+              "abdomen"
+            ]
+          },
+          {
+            "systems": [
+              "digestive"
+            ],
+            "regions": [
+              "abdomen"
+            ]
+          },
+          {
+            "systems": [
+              "digestive"
+            ],
+            "regions": [
+              "abdomen"
+            ]
+          }
+        ],
+        "multilingual": true,
+        "koStatus": "draft",
+        "hiStatus": "draft_mixed_loanwords",
+        "hvStatus": "draft_reading_from_hanzi"
+      }
+    ],
+    "linkedRows": [
+      {
+        "group": "tongue68-10",
+        "key": "tongue68-10-0",
+        "classification": {
+          "systems": [
+            "digestive",
+            "muscular"
+          ],
+          "regions": [
+            "head"
+          ]
+        },
+        "sourceLabel": "Oral cavity, teeth, tongue"
+      },
+      {
+        "group": "tongue68-4",
+        "key": "tongue68-4-2",
+        "classification": {
+          "systems": [
+            "digestive"
+          ],
+          "regions": [
+            "head"
+          ]
+        },
+        "sourceLabel": "submandibular"
+      },
+      {
+        "group": "tongue68-4",
+        "key": "tongue68-4-0",
+        "classification": {
+          "systems": [
+            "digestive"
+          ],
+          "regions": [
+            "head"
+          ]
+        },
+        "sourceLabel": "parotid"
+      }
+    ],
+    "notes": [
+      "Hình trình bày ống tiêu hóa và các cơ quan phụ.",
+      "Gan tiết mật; túi mật cô đặc và dự trữ mật.",
+      "Tụy có thành phần ngoại tiết và nội tiết; ruột non là nơi tiêu hóa và hấp thu quan trọng."
+    ],
+    "source": {
+      "edition": "Netter 7e (2019)",
+      "pdfPage": 48,
+      "plate": "BP 9",
+      "sourceLabels": 13,
+      "labelOccurrences": 15,
+      "uniqueMappedTerms": 15,
+      "importedRows": 12,
+      "linkedRows": 3,
+      "labelMap": [
+        {
+          "label": "Pharynx",
+          "key": "netterbp9-0-0",
+          "kind": "new"
+        },
+        {
+          "label": "Oral cavity, teeth, tongue",
+          "key": "netterbp9-0-1",
+          "kind": "new"
+        },
+        {
+          "label": "Oral cavity, teeth, tongue",
+          "key": "netterbp9-0-2",
+          "kind": "new"
+        },
+        {
+          "label": "Oral cavity, teeth, tongue",
+          "key": "tongue68-10-0",
+          "kind": "linked"
+        },
+        {
+          "label": "Liver",
+          "key": "netterbp9-0-3",
+          "kind": "new"
+        },
+        {
+          "label": "Salivary glands (lingual, submandibular, parotid)",
+          "key": "netterbp9-0-4",
+          "kind": "new"
+        },
+        {
+          "label": "lingual",
+          "key": "netterbp9-0-5",
+          "kind": "new"
+        },
+        {
+          "label": "submandibular",
+          "key": "tongue68-4-2",
+          "kind": "linked"
+        },
+        {
+          "label": "parotid",
+          "key": "tongue68-4-0",
+          "kind": "linked"
+        },
+        {
+          "label": "Pancreas",
+          "key": "netterbp9-0-6",
+          "kind": "new"
+        },
+        {
+          "label": "Esophagus",
+          "key": "netterbp9-0-7",
+          "kind": "new"
+        },
+        {
+          "label": "Gallbladder",
+          "key": "netterbp9-0-8",
+          "kind": "new"
+        },
+        {
+          "label": "Stomach",
+          "key": "netterbp9-0-9",
+          "kind": "new"
+        },
+        {
+          "label": "Large intestine",
+          "key": "netterbp9-0-10",
+          "kind": "new"
+        },
+        {
+          "label": "Small intestine",
+          "key": "netterbp9-0-11",
+          "kind": "new"
+        }
+      ],
+      "translationStatus": "draft",
+      "issues": [
+        "Các nhãn ghép tách thành từng thuật ngữ; phần chức năng lưu riêng dưới dạng tóm tắt, không coi là nhãn độc lập."
+      ],
+      "sourceAnnotations": [
+        {
+          "label": "Pharynx",
+          "summary": "Cơ hầu đẩy thức ăn vào thực quản."
+        },
+        {
+          "label": "Oral cavity, teeth, tongue",
+          "summary": "Nghiền cơ học và trộn với nước bọt."
+        },
+        {
+          "label": "Liver",
+          "summary": "Tiết mật hỗ trợ tiêu hóa lipid; dự trữ chất dinh dưỡng; tạo nhiên liệu tế bào, protein huyết tương và yếu tố đông máu; giải độc, thực bào."
+        },
+        {
+          "label": "Salivary glands",
+          "summary": "Tiết dịch bôi trơn chứa enzyme khởi đầu tiêu hóa."
+        },
+        {
+          "label": "Pancreas",
+          "summary": "Tế bào ngoại tiết tiết chất đệm và enzyme; tế bào nội tiết tiết hormone điều hòa tiêu hóa."
+        },
+        {
+          "label": "Esophagus",
+          "summary": "Vận chuyển thức ăn vào dạ dày."
+        },
+        {
+          "label": "Gallbladder",
+          "summary": "Cô đặc và dự trữ mật."
+        },
+        {
+          "label": "Stomach",
+          "summary": "Phân giải hóa học bằng acid và enzyme, cơ học bằng co cơ; hấp thu nước, alcohol và một số khoáng chất."
+        },
+        {
+          "label": "Large intestine",
+          "summary": "Loại nước, cô đặc chất không tiêu hóa để thải; tái hấp thu nước, điện giải và bảo vệ vật chủ."
+        },
+        {
+          "label": "Small intestine",
+          "summary": "Tiêu hóa bằng enzyme; hấp thu nước, cơ chất hữu cơ, vitamin, ion; bảo vệ vật chủ."
+        }
+      ]
+    },
+    "notePolicy": "anatomy-only-v1"
+  },
+  {
+    "id": "netterbp10",
+    "label": "BP 10 · Tổng quan hệ nội tiết",
+    "title": "Tổng quan hệ nội tiết",
+    "desc": "Bonus Plate BP 10 · PDF 49",
+    "groups": [
+      {
+        "id": "netterbp10-0",
+        "title": "Cơ quan và tuyến nội tiết",
+        "headers": [
+          "English",
+          "Kanji / Kana",
+          "Hiragana",
+          "Romaji",
+          "Korean (Hangul)",
+          "Korean Romanization",
+          "Chinese (Hanzi)",
+          "Pinyin",
+          "Hán Việt",
+          "Hindi (Latin)"
+        ],
+        "rows": [
+          [
+            "Hypothalamus",
+            "視床下部",
+            "ししょうかぶ",
+            "Shishōkabu",
+            "시상하부",
+            "sisanghabu",
+            "下丘脑",
+            "xià qiū nǎo",
+            "hạ khâu não",
+            "haipothailamas"
+          ],
+          [
+            "Pineal gland",
+            "松果体",
+            "しょうかたい",
+            "Shōkatai",
+            "솔방울샘",
+            "solbangulsaem",
+            "松果体",
+            "sōng guǒ tǐ",
+            "tùng quả thể",
+            "piniyal granthi"
+          ],
+          [
+            "Pituitary gland",
+            "下垂体",
+            "かすいたい",
+            "Kasuitai",
+            "뇌하수체",
+            "noehasuche",
+            "垂体",
+            "chuí tǐ",
+            "thùy thể",
+            "pityutari granthi"
+          ],
+          [
+            "Anterior pituitary",
+            "下垂体前葉",
+            "かすいたいぜんよう",
+            "Kasuitai zen'yō",
+            "뇌하수체앞엽",
+            "noehasucheapyeop",
+            "垂体前叶",
+            "chuí tǐ qián yè",
+            "thùy thể tiền diệp",
+            "agra pityutari"
+          ],
+          [
+            "Posterior pituitary",
+            "下垂体後葉",
+            "かすいたいこうよう",
+            "Kasuitai kōyō",
+            "뇌하수체뒤엽",
+            "noehasuchedwiyeop",
+            "垂体后叶",
+            "chuí tǐ hòu yè",
+            "thùy thể hậu diệp",
+            "pashch pityutari"
+          ],
+          [
+            "Thyroid gland",
+            "甲状腺",
+            "こうじょうせん",
+            "Kōjōsen",
+            "갑상샘",
+            "gapsangsaem",
+            "甲状腺",
+            "jiǎ zhuàng xiàn",
+            "giáp trạng tuyến",
+            "avatu granthi"
+          ],
+          [
+            "Parathyroid glands",
+            "副甲状腺",
+            "ふくこうじょうせん",
+            "Fukukōjōsen",
+            "부갑상샘",
+            "bugapsangsaem",
+            "甲状旁腺",
+            "jiǎ zhuàng páng xiàn",
+            "giáp trạng bàng tuyến",
+            "parathayroid granthiyan"
+          ],
+          [
+            "Heart",
+            "心臓",
+            "しんぞう",
+            "Shinzō",
+            "심장",
+            "simjang",
+            "心脏",
+            "xīn zàng",
+            "tâm tạng",
+            "hriday"
+          ],
+          [
+            "Digestive tract",
+            "消化管",
+            "しょうかかん",
+            "Shōkakan",
+            "소화관",
+            "sohwagwan",
+            "消化道",
+            "xiāo huà dào",
+            "tiêu hóa đạo",
+            "pachan nalika"
+          ],
+          [
+            "Suprarenal (adrenal) glands",
+            "副腎",
+            "ふくじん",
+            "Fukujin",
+            "부신",
+            "busin",
+            "肾上腺",
+            "shèn shàng xiàn",
+            "thận thượng tuyến",
+            "adhivrikk granthiyan"
+          ],
+          [
+            "Adrenal medulla",
+            "副腎髄質",
+            "ふくじんずいしつ",
+            "Fukujin zuishitsu",
+            "부신속질",
+            "businsokjil",
+            "肾上腺髓质",
+            "shèn shàng xiàn suǐ zhì",
+            "thận thượng tuyến tủy chất",
+            "adhivrikk medulla"
+          ],
+          [
+            "Adrenal cortex",
+            "副腎皮質",
+            "ふくじんひしつ",
+            "Fukujin hishitsu",
+            "부신겉질",
+            "busingeotjil",
+            "肾上腺皮质",
+            "shèn shàng xiàn pí zhì",
+            "thận thượng tuyến bì chất",
+            "adhivrikk cortex"
+          ],
+          [
+            "Pancreatic islets",
+            "膵島",
+            "すいとう",
+            "Suitō",
+            "이자섬",
+            "ijaseom",
+            "胰岛",
+            "yí dǎo",
+            "di đảo",
+            "agnyashaya ke islet"
+          ],
+          [
+            "Ovaries",
+            "卵巣",
+            "らんそう",
+            "Ransō",
+            "난소",
+            "nanso",
+            "卵巢",
+            "luǎn cháo",
+            "noãn sào",
+            "andashay"
+          ],
+          [
+            "Kidney",
+            "腎臓",
+            "じんぞう",
+            "Jinzō",
+            "콩팥",
+            "kongpat",
+            "肾",
+            "shèn",
+            "thận",
+            "vrikka"
+          ],
+          [
+            "Fat (adipose tissue)",
+            "脂肪組織",
+            "しぼうそしき",
+            "Shibō soshiki",
+            "지방조직",
+            "jibangjojik",
+            "脂肪组织",
+            "zhī fáng zǔ zhī",
+            "chi phương tổ chức",
+            "vasa ootak"
+          ],
+          [
+            "Testes",
+            "精巣",
+            "せいそう",
+            "Seisō",
+            "고환",
+            "gohwan",
+            "睾丸",
+            "gāo wán",
+            "cao hoàn",
+            "vrishan"
+          ]
+        ],
+        "classification": [
+          {
+            "systems": [
+              "nervous",
+              "endocrine"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "endocrine"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "endocrine"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "endocrine"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "endocrine"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "endocrine"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "endocrine"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "thorax"
+            ]
+          },
+          {
+            "systems": [
+              "digestive"
+            ],
+            "regions": [
+              "head",
+              "thorax",
+              "abdomen"
+            ]
+          },
+          {
+            "systems": [
+              "endocrine"
+            ],
+            "regions": [
+              "abdomen"
+            ]
+          },
+          {
+            "systems": [
+              "endocrine"
+            ],
+            "regions": [
+              "abdomen"
+            ]
+          },
+          {
+            "systems": [
+              "endocrine"
+            ],
+            "regions": [
+              "abdomen"
+            ]
+          },
+          {
+            "systems": [
+              "endocrine"
+            ],
+            "regions": [
+              "abdomen"
+            ]
+          },
+          {
+            "systems": [
+              "reproductive",
+              "endocrine"
+            ],
+            "regions": [
+              "abdomen"
+            ]
+          },
+          {
+            "systems": [
+              "urinary"
+            ],
+            "regions": [
+              "abdomen"
+            ]
+          },
+          {
+            "systems": [],
+            "regions": []
+          },
+          {
+            "systems": [
+              "reproductive",
+              "endocrine"
+            ],
+            "regions": [
+              "perineum"
+            ]
+          }
+        ],
+        "multilingual": true,
+        "koStatus": "draft",
+        "hiStatus": "draft_mixed_loanwords",
+        "hvStatus": "draft_reading_from_hanzi"
+      }
+    ],
+    "linkedRows": [
+      {
+        "group": "vocab-0",
+        "key": "vocab-0-36",
+        "classification": {
+          "systems": [
+            "circulatory",
+            "endocrine"
+          ],
+          "regions": [
+            "thorax"
+          ]
+        },
+        "sourceLabel": "Thymus"
+      }
+    ],
+    "notes": [
+      "Hình trình bày các tuyến nội tiết và những cơ quan có chức năng nội tiết.",
+      "Vùng dưới đồi, tuyến yên, tuyến giáp và cận giáp được minh họa.",
+      "Tuyến thượng thận gồm vỏ và tủy; đảo tụy, buồng trứng và tinh hoàn cũng được thể hiện."
+    ],
+    "source": {
+      "edition": "Netter 7e (2019)",
+      "pdfPage": 49,
+      "plate": "BP 10",
+      "sourceLabels": 18,
+      "labelOccurrences": 18,
+      "uniqueMappedTerms": 18,
+      "importedRows": 17,
+      "linkedRows": 1,
+      "labelMap": [
+        {
+          "label": "Hypothalamus",
+          "key": "netterbp10-0-0",
+          "kind": "new"
+        },
+        {
+          "label": "Pineal gland",
+          "key": "netterbp10-0-1",
+          "kind": "new"
+        },
+        {
+          "label": "Pituitary gland",
+          "key": "netterbp10-0-2",
+          "kind": "new"
+        },
+        {
+          "label": "Anterior pituitary",
+          "key": "netterbp10-0-3",
+          "kind": "new"
+        },
+        {
+          "label": "Posterior pituitary",
+          "key": "netterbp10-0-4",
+          "kind": "new"
+        },
+        {
+          "label": "Thyroid gland",
+          "key": "netterbp10-0-5",
+          "kind": "new"
+        },
+        {
+          "label": "Parathyroid glands",
+          "key": "netterbp10-0-6",
+          "kind": "new"
+        },
+        {
+          "label": "Thymus",
+          "key": "vocab-0-36",
+          "kind": "linked"
+        },
+        {
+          "label": "Heart",
+          "key": "netterbp10-0-7",
+          "kind": "new"
+        },
+        {
+          "label": "Digestive tract",
+          "key": "netterbp10-0-8",
+          "kind": "new"
+        },
+        {
+          "label": "Suprarenal (adrenal) glands",
+          "key": "netterbp10-0-9",
+          "kind": "new"
+        },
+        {
+          "label": "Adrenal medulla",
+          "key": "netterbp10-0-10",
+          "kind": "new"
+        },
+        {
+          "label": "Adrenal cortex",
+          "key": "netterbp10-0-11",
+          "kind": "new"
+        },
+        {
+          "label": "Pancreatic islets",
+          "key": "netterbp10-0-12",
+          "kind": "new"
+        },
+        {
+          "label": "Ovaries",
+          "key": "netterbp10-0-13",
+          "kind": "new"
+        },
+        {
+          "label": "Kidney",
+          "key": "netterbp10-0-14",
+          "kind": "new"
+        },
+        {
+          "label": "Fat",
+          "key": "netterbp10-0-15",
+          "kind": "new"
+        },
+        {
+          "label": "Testes",
+          "key": "netterbp10-0-16",
+          "kind": "new"
+        }
+      ],
+      "translationStatus": "draft",
+      "issues": [
+        "Danh sách hormone là chú thích chức năng của hình; lưu riêng danh sách, chưa tạo mục từ vựng 10 cột cho từng hormone. Cần bổ sung nếu mở rộng từ điển sang sinh lý học."
+      ],
+      "sourceAnnotations": [
+        {
+          "label": "Hypothalamus",
+          "hormones": [
+            "ADH",
+            "oxytocin",
+            "TRH",
+            "CRH",
+            "GHRH",
+            "GnRH",
+            "somatostatin"
+          ],
+          "action": "production"
+        },
+        {
+          "label": "Pineal gland",
+          "hormones": [
+            "melatonin"
+          ]
+        },
+        {
+          "label": "Anterior pituitary",
+          "hormones": [
+            "ACTH",
+            "TSH",
+            "GH",
+            "PRL",
+            "FSH",
+            "LH",
+            "MSH"
+          ]
+        },
+        {
+          "label": "Posterior pituitary",
+          "hormones": [
+            "oxytocin",
+            "ADH"
+          ],
+          "action": "release"
+        },
+        {
+          "label": "Thyroid gland",
+          "hormones": [
+            "thyroxine (T4)",
+            "triiodothyronine (T3)",
+            "calcitonin"
+          ]
+        },
+        {
+          "label": "Parathyroid glands",
+          "hormones": [
+            "parathyroid hormone (PTH)"
+          ],
+          "note": "posterior surface of thyroid gland"
+        },
+        {
+          "label": "Thymus",
+          "hormones": [
+            "thymopoietin"
+          ],
+          "note": "undergoes atrophy during adulthood"
+        },
+        {
+          "label": "Heart",
+          "hormones": [
+            "atrial natriuretic peptide (ANP)"
+          ]
+        },
+        {
+          "label": "Digestive tract",
+          "hormones": [
+            "gastrin",
+            "secretin",
+            "CCK",
+            "GIP",
+            "motilin"
+          ]
+        },
+        {
+          "label": "Adrenal medulla",
+          "hormones": [
+            "epinephrine (adrenaline)",
+            "norepinephrine (noradrenaline)"
+          ]
+        },
+        {
+          "label": "Adrenal cortex",
+          "hormones": [
+            "aldosterone",
+            "cortisol",
+            "androgens"
+          ]
+        },
+        {
+          "label": "Pancreatic islets",
+          "hormones": [
+            "insulin",
+            "glucagon",
+            "somatostatin"
+          ]
+        },
+        {
+          "label": "Ovaries",
+          "hormones": [
+            "estrogens",
+            "progestins",
+            "inhibin",
+            "relaxin"
+          ]
+        },
+        {
+          "label": "Kidney",
+          "hormones": [
+            "erythropoietin (EPO)",
+            "calcitriol",
+            "renin"
+          ]
+        },
+        {
+          "label": "Fat",
+          "hormones": [
+            "leptin"
+          ]
+        },
+        {
+          "label": "Testes",
+          "hormones": [
+            "androgens (especially testosterone)",
+            "inhibin"
+          ]
+        }
+      ]
+    },
+    "notePolicy": "anatomy-only-v1"
+  },
+  {
+    "id": "netterbp11",
+    "label": "BP 11 · Neuron và synapse",
+    "title": "Neuron và synapse",
+    "desc": "Bonus Plate BP 11 · PDF 50",
+    "groups": [
+      {
+        "id": "netterbp11-0",
+        "title": "Cấu trúc neuron và synapse",
+        "headers": [
+          "English",
+          "Kanji / Kana",
+          "Hiragana",
+          "Romaji",
+          "Korean (Hangul)",
+          "Korean Romanization",
+          "Chinese (Hanzi)",
+          "Pinyin",
+          "Hán Việt",
+          "Hindi (Latin)"
+        ],
+        "rows": [
+          [
+            "Preganglionic autonomic neuron",
+            "自律神経節前ニューロン",
+            "じりつしんけいせつぜんにゅーろん",
+            "Jiritsu shinkeisetsuzen nyūron",
+            "자율신경절이전뉴런",
+            "jayulsingyeongjeorijeonnyureon",
+            "自主神经节前神经元",
+            "zì zhǔ shén jīng jié qián shén jīng yuán",
+            "tự chủ thần kinh tiết tiền thần kinh nguyên",
+            "pregangliyonik svayatt nyuron"
+          ],
+          [
+            "Axon",
+            "軸索",
+            "じくさく",
+            "Jikusaku",
+            "축삭",
+            "chuksak",
+            "轴突",
+            "zhóu tū",
+            "trục đột",
+            "akson"
+          ],
+          [
+            "Satellite cells (ganglion)",
+            "衛星細胞",
+            "えいせいさいぼう",
+            "Eisei saibō",
+            "위성세포",
+            "wiseongsepo",
+            "卫星细胞",
+            "wèi xīng xì bāo",
+            "vệ tinh tế bào",
+            "gangliyon upagrah koshika"
+          ],
+          [
+            "Neurilemma",
+            "神経鞘",
+            "しんけいしょう",
+            "Shinkeishō",
+            "신경집",
+            "singyeongjip",
+            "神经膜",
+            "shén jīng mó",
+            "thần kinh mạc",
+            "nyurilema"
+          ],
+          [
+            "Postganglionic autonomic neurons",
+            "自律神経節後ニューロン",
+            "じりつしんけいせつごにゅーろん",
+            "Jiritsu shinkeisetsugo nyūron",
+            "자율신경절이후뉴런",
+            "jayulsingyeongjeorihunyureon",
+            "自主神经节后神经元",
+            "zì zhǔ shén jīng jié hòu shén jīng yuán",
+            "tự chủ thần kinh tiết hậu thần kinh nguyên",
+            "postgangliyonik svayatt nyuron"
+          ],
+          [
+            "Dendrite",
+            "樹状突起",
+            "じゅじょうとっき",
+            "Jujō tokki",
+            "가지돌기",
+            "gajidolgi",
+            "树突",
+            "shù tū",
+            "thụ đột",
+            "dendrait"
+          ],
+          [
+            "Axon hillock",
+            "軸索丘",
+            "じくさくきゅう",
+            "Jikusakukyū",
+            "축삭둔덕",
+            "chuksakdundeok",
+            "轴丘",
+            "zhóu qiū",
+            "trục khâu",
+            "akson hilok"
+          ],
+          [
+            "Initial segment",
+            "初節",
+            "しょせつ",
+            "Shosetsu",
+            "초기분절",
+            "chogibunjeol",
+            "起始段",
+            "qǐ shǐ duàn",
+            "khởi thủy đoạn",
+            "prarambhik khand"
+          ],
+          [
+            "Node of Ranvier",
+            "ランビエ絞輪",
+            "らんびえこうりん",
+            "Ranbie kōrin",
+            "랑비에결절",
+            "rangbiegyeoljeol",
+            "郎飞结",
+            "láng fēi jié",
+            "lang phi kết",
+            "Ranvier nod"
+          ],
+          [
+            "Myelin sheath",
+            "髄鞘",
+            "ずいしょう",
+            "Zuishō",
+            "말이집",
+            "marijip",
+            "髓鞘",
+            "suǐ qiào",
+            "tủy sao",
+            "maiyelin avaran"
+          ],
+          [
+            "Synaptic endings",
+            "シナプス終末",
+            "しなぷすしゅうまつ",
+            "Shinapusu shūmatsu",
+            "시냅스종말",
+            "sinaepseujongmal",
+            "突触末梢",
+            "tū chù mò shāo",
+            "đột xúc mạt sao",
+            "sinaptik sire"
+          ],
+          [
+            "Synaptic bouton",
+            "シナプス小胞状終末",
+            "しなぷすしょうほうじょうしゅうまつ",
+            "Shinapusu shōhōjō shūmatsu",
+            "시냅스끝단추",
+            "sinaepseukkeutdanchu",
+            "突触小体",
+            "tū chù xiǎo tǐ",
+            "đột xúc tiểu thể",
+            "sinaptik bouton"
+          ],
+          [
+            "Neurofilaments",
+            "神経細線維",
+            "しんけいさいせんい",
+            "Shinkei sai sen'i",
+            "신경잔섬유",
+            "singyeongjanseomyu",
+            "神经丝",
+            "shén jīng sī",
+            "thần kinh ty",
+            "nyurofilaments"
+          ],
+          [
+            "Neurotubules",
+            "神経微小管",
+            "しんけいびしょうかん",
+            "Shinkei bishōkan",
+            "신경미세소관",
+            "singyeongmisesogwan",
+            "神经微管",
+            "shén jīng wēi guǎn",
+            "thần kinh vi quản",
+            "nyurotyubules"
+          ],
+          [
+            "Axoplasm",
+            "軸索形質",
+            "じくさくけいしつ",
+            "Jikusaku keishitsu",
+            "축삭세포질",
+            "chuksaksepojil",
+            "轴浆",
+            "zhóu jiāng",
+            "trục tương",
+            "aksoplazm"
+          ],
+          [
+            "Axolemma",
+            "軸索膜",
+            "じくさくまく",
+            "Jikusakumaku",
+            "축삭막",
+            "chuksakmak",
+            "轴膜",
+            "zhóu mó",
+            "trục mạc",
+            "aksolema"
+          ],
+          [
+            "Mitochondria",
+            "ミトコンドリア",
+            "みとこんどりあ",
+            "Mitokondoria",
+            "미토콘드리아",
+            "mitokondeuria",
+            "线粒体",
+            "xiàn lì tǐ",
+            "tuyến lạp thể",
+            "maitokondriya"
+          ],
+          [
+            "Glial process",
+            "グリア細胞突起",
+            "ぐりあさいぼうとっき",
+            "Guria saibō tokki",
+            "아교세포돌기",
+            "agyosepodolgi",
+            "神经胶质细胞突起",
+            "shén jīng jiāo zhì xì bāo tū qǐ",
+            "thần kinh giao chất tế bào đột khởi",
+            "gliyal pravardh"
+          ],
+          [
+            "Synaptic vesicles",
+            "シナプス小胞",
+            "しなぷすしょうほう",
+            "Shinapusu shōhō",
+            "시냅스소포",
+            "sinaepseusopo",
+            "突触小泡",
+            "tū chù xiǎo pào",
+            "đột xúc tiểu bào",
+            "sinaptik vesikal"
+          ],
+          [
+            "Synaptic cleft",
+            "シナプス間隙",
+            "しなぷすかんげき",
+            "Shinapusu kangeki",
+            "시냅스틈새",
+            "sinaepseuteumsae",
+            "突触间隙",
+            "tū chù jiān xì",
+            "đột xúc gian khích",
+            "sinaptik darar"
+          ],
+          [
+            "Presynaptic membrane",
+            "シナプス前膜",
+            "しなぷすぜんまく",
+            "Shinapusu zenmaku",
+            "시냅스앞막",
+            "sinaepseuapmak",
+            "突触前膜",
+            "tū chù qián mó",
+            "đột xúc tiền mạc",
+            "presinaptik jhilli"
+          ],
+          [
+            "Postsynaptic membrane",
+            "シナプス後膜",
+            "しなぷすこうまく",
+            "Shinapusu kōmaku",
+            "시냅스뒤막",
+            "sinaepseudwimak",
+            "突触后膜",
+            "tū chù hòu mó",
+            "đột xúc hậu mạc",
+            "postsinaptik jhilli"
+          ],
+          [
+            "Postsynaptic cell",
+            "シナプス後細胞",
+            "しなぷすこうさいぼう",
+            "Shinapusu kōsaibō",
+            "시냅스뒤세포",
+            "sinaepseudwisepo",
+            "突触后细胞",
+            "tū chù hòu xì bāo",
+            "đột xúc hậu tế bào",
+            "postsinaptik koshika"
+          ]
+        ],
+        "classification": [
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [],
+            "regions": []
+          },
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": []
+          }
+        ],
+        "multilingual": true,
+        "koStatus": "draft",
+        "hiStatus": "draft_mixed_loanwords",
+        "hvStatus": "draft_reading_from_hanzi"
+      }
+    ],
+    "linkedRows": [],
+    "notes": [
+      "Hình minh họa neuron tự chủ sau hạch, thân neuron, sợi trục và sợi nhánh.",
+      "Bao myelin và eo Ranvier được minh họa trên sợi trục.",
+      "Ở synapse hóa học, túi synapse và khe synapse liên quan các thành phần trước và sau synapse."
+    ],
+    "source": {
+      "edition": "Netter 7e (2019)",
+      "pdfPage": 50,
+      "plate": "BP 11",
+      "sourceLabels": 25,
+      "labelOccurrences": 26,
+      "uniqueMappedTerms": 23,
+      "importedRows": 23,
+      "linkedRows": 0,
+      "labelMap": [
+        {
+          "label": "Endings of preganglionic autonomic neuron synapsing onto cell bodies of postganglionic neurons",
+          "key": "netterbp11-0-0",
+          "kind": "new"
+        },
+        {
+          "label": "Axons ending on gland or smooth (involuntary) muscle or cardiac muscle cells",
+          "key": "netterbp11-0-1",
+          "kind": "new"
+        },
+        {
+          "label": "Satellite cells",
+          "key": "netterbp11-0-2",
+          "kind": "new"
+        },
+        {
+          "label": "Neurilemma surrounding unmyelinated axons of two neurons",
+          "key": "netterbp11-0-3",
+          "kind": "new"
+        },
+        {
+          "label": "Two postganglionic autonomic neurons of a sympathetic or parasympathetic ganglion",
+          "key": "netterbp11-0-4",
+          "kind": "new"
+        },
+        {
+          "label": "Dendrite",
+          "key": "netterbp11-0-5",
+          "kind": "new"
+        },
+        {
+          "label": "Axon hillock",
+          "key": "netterbp11-0-6",
+          "kind": "new"
+        },
+        {
+          "label": "Initial segment",
+          "key": "netterbp11-0-7",
+          "kind": "new"
+        },
+        {
+          "label": "Node",
+          "key": "netterbp11-0-8",
+          "kind": "new"
+        },
+        {
+          "label": "Axon",
+          "key": "netterbp11-0-1",
+          "kind": "repeated_or_contextual"
+        },
+        {
+          "label": "Myelin sheath",
+          "key": "netterbp11-0-9",
+          "kind": "new"
+        },
+        {
+          "label": "Dendrite",
+          "key": "netterbp11-0-5",
+          "kind": "repeated_or_contextual"
+        },
+        {
+          "label": "Schematic of synaptic endings",
+          "key": "netterbp11-0-10",
+          "kind": "new"
+        },
+        {
+          "label": "Numerous boutons (synaptic knobs) of presynaptic neurons terminating on a motor neuron and its dendrites",
+          "key": "netterbp11-0-11",
+          "kind": "new"
+        },
+        {
+          "label": "Neurofilaments",
+          "key": "netterbp11-0-12",
+          "kind": "new"
+        },
+        {
+          "label": "Neurotubules",
+          "key": "netterbp11-0-13",
+          "kind": "new"
+        },
+        {
+          "label": "Axon (axoplasm)",
+          "key": "netterbp11-0-14",
+          "kind": "new"
+        },
+        {
+          "label": "Axolemma",
+          "key": "netterbp11-0-15",
+          "kind": "new"
+        },
+        {
+          "label": "Mitochondria",
+          "key": "netterbp11-0-16",
+          "kind": "new"
+        },
+        {
+          "label": "Glial process",
+          "key": "netterbp11-0-17",
+          "kind": "new"
+        },
+        {
+          "label": "Synaptic vesicles",
+          "key": "netterbp11-0-18",
+          "kind": "new"
+        },
+        {
+          "label": "Synaptic cleft",
+          "key": "netterbp11-0-19",
+          "kind": "new"
+        },
+        {
+          "label": "Presynaptic membrane (densely staining)",
+          "key": "netterbp11-0-20",
+          "kind": "new"
+        },
+        {
+          "label": "Postsynaptic membrane (densely staining)",
+          "key": "netterbp11-0-21",
+          "kind": "new"
+        },
+        {
+          "label": "Postsynaptic cell",
+          "key": "netterbp11-0-22",
+          "kind": "new"
+        },
+        {
+          "label": "Enlarged section of bouton",
+          "key": "netterbp11-0-11",
+          "kind": "repeated_or_contextual"
+        }
+      ],
+      "translationStatus": "draft",
+      "issues": [
+        "Các chú thích dài ánh xạ tới cấu trúc chính. Tế bào vệ tinh hạch phân biệt với tế bào vệ tinh cơ ở BP 8."
       ]
     },
     "notePolicy": "anatomy-only-v1"

@@ -5,7 +5,7 @@
   "plate_bonus": 117,
   "read_text_extraction_errors": 0,
   "scope": "Page-by-page inventory and incremental vocabulary import; no source PDF or illustrations published. Front matter checked for page type only, not full scholarly content review. Translation drafts require verification.",
-  "next_pdf_page": 46,
+  "next_pdf_page": 51,
   "pages": [
     {
       "pdf_page": 1,
@@ -341,28 +341,78 @@
     },
     {
       "pdf_page": 46,
-      "type": "plate",
-      "status": "pending"
+      "type": "bonus_plate",
+      "status": "imported_draft",
+      "plate": "BP 7",
+      "labels": 13,
+      "label_occurrences": 14,
+      "mapped_terms": 12,
+      "rows_added": 12,
+      "linked_existing": 0,
+      "issues": [
+        "Các cụm mô tả hoạt động tế bào và thành phần khoang tủy giữ ở ánh xạ nguồn."
+      ],
+      "reviewed_text_and_image": true
     },
     {
       "pdf_page": 47,
-      "type": "plate",
-      "status": "pending"
+      "type": "bonus_plate",
+      "status": "imported_draft",
+      "plate": "BP 8",
+      "labels": 24,
+      "label_occurrences": 39,
+      "mapped_terms": 21,
+      "rows_added": 19,
+      "linked_existing": 2,
+      "issues": [
+        "Ký hiệu I, Z, H và M được ánh xạ với dải/vạch tương ứng. Endomysium xuất hiện trong chú thích nhân tế bào; giữ nguyên chú thích."
+      ],
+      "reviewed_text_and_image": true
     },
     {
       "pdf_page": 48,
-      "type": "plate",
-      "status": "pending"
+      "type": "bonus_plate",
+      "status": "imported_draft",
+      "plate": "BP 9",
+      "labels": 13,
+      "label_occurrences": 15,
+      "mapped_terms": 15,
+      "rows_added": 12,
+      "linked_existing": 3,
+      "issues": [
+        "Các nhãn ghép tách thành từng thuật ngữ; phần chức năng lưu riêng dưới dạng tóm tắt, không coi là nhãn độc lập."
+      ],
+      "reviewed_text_and_image": true
     },
     {
       "pdf_page": 49,
-      "type": "plate",
-      "status": "pending"
+      "type": "bonus_plate",
+      "status": "imported_draft",
+      "plate": "BP 10",
+      "labels": 18,
+      "label_occurrences": 18,
+      "mapped_terms": 18,
+      "rows_added": 17,
+      "linked_existing": 1,
+      "issues": [
+        "Danh sách hormone là chú thích chức năng của hình; lưu riêng danh sách, chưa tạo mục từ vựng 10 cột cho từng hormone. Cần bổ sung nếu mở rộng từ điển sang sinh lý học."
+      ],
+      "reviewed_text_and_image": true
     },
     {
       "pdf_page": 50,
-      "type": "plate",
-      "status": "pending"
+      "type": "bonus_plate",
+      "status": "imported_draft",
+      "plate": "BP 11",
+      "labels": 25,
+      "label_occurrences": 26,
+      "mapped_terms": 23,
+      "rows_added": 23,
+      "linked_existing": 0,
+      "issues": [
+        "Các chú thích dài ánh xạ tới cấu trúc chính. Tế bào vệ tinh hạch phân biệt với tế bào vệ tinh cơ ở BP 8."
+      ],
+      "reviewed_text_and_image": true
     },
     {
       "pdf_page": 51,
