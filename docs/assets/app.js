@@ -100,7 +100,45 @@ function renderClassification(){
  if(!filtered.length&&topic&&!state.full)main.append(el('div','empty','Không tìm thấy thuật ngữ phù hợp trong Plate này.'));
 }
 
-function render(){tabButtons();main.replaceChildren();main.setAttribute('aria-labelledby','tab-'+active);document.querySelector('.controls').style.display=['contribute','flash'].includes(active)?'none':'';if(active==='contribute'){renderContribution();return;}if(active==='flash'){renderFlash();return;}if(active==='systems'||active==='regions'){renderClassification();return;}let global=active==='dictionary'||(all.checked&&q.value.trim()), onlySaved=active==='saved', single=!global&&!onlySaved, list=single?data.filter(t=>t.id===active):data;let total=0;let line=el('div','resultline');if(single){let t=list[0];header(t);if(!q.value.trim()){cards(t);notes(t);if(t.groups.length){let jump=el('div','jump');t.groups.forEach(g=>{let a=el('a','',g.title);a.href='#'+g.id;jump.append(a);});main.append(jump);}}}else header({title:onlySaved?'Thuật ngữ và mẫu câu đã lưu':active==='dictionary'?'Từ điển giải phẫu đa ngôn ngữ':'Kết quả tìm kiếm toàn bộ',desc:onlySaved?'Nhấn ★ để bỏ lưu. '+(!storageOK?'Trình duyệt hiện không hỗ trợ lưu lâu dài.':''):active==='dictionary'?'Dữ liệu học tập; một cấu trúc có thể xuất hiện ở nhiều vùng. Bản dịch và phiên âm chưa được thẩm định đầy đủ.':'Tìm kiếm trên tất cả chủ đề.'});main.append(line,el('p','mobilehint','Vuốt ngang bảng để xem đủ các cột.'));
+
+let rootView={group:'all',key:'',component:'',legacy:false};
+function renderRoots(){
+ const base=data.find(t=>t.id==='vocab'),topic=data.find(t=>t.id==='kanji');if(!base||!topic){main.append(el('p','empty','Chưa có dữ liệu gốc Kanji.'));return;}
+ const glossary=topic.rootGlossary||{};
+ header({title:'Gốc Kanji',desc:'Học thành tố Hán tự theo Từ vựng nền · Chọn từ hoặc chữ để tìm các thuật ngữ cùng gốc.'});
+ const nav=el('div','root-nav');main.append(nav);
+ const legacy=el('button','tab',rootView.legacy?'Quay về từ vựng nền':'Chuyên đề 神経');legacy.type='button';legacy.onclick=()=>{rootView.legacy=!rootView.legacy;render()};nav.append(legacy);
+ if(rootView.legacy){cards(topic);for(const g of topic.groups){const rows=entries(topic,g,false);if(rows.length)table(topic,g,rows);}return;}
+ const han=s=>[...new Set([...String(s||'')].filter(c=>/\p{Script=Han}/u.test(c)))];
+ const aliases=c=>c==='靱'?['靱','靭']:c==='殿'?['殿','臀']:[c];
+ const contains=(s,term)=>{if(!term)return false;if(s.includes(term))return true;return term.length===1&&aliases(term).some(x=>s.includes(x));};
+ const record=(t,g,r,i)=>({t,g,r,key:g.id+'-'+i,jp:r[g.headers.indexOf('Kanji / Kana')]||r[1]||''});
+ const allRows=data.flatMap(t=>t.groups.filter(g=>g.multilingual).flatMap(g=>g.rows.map((r,i)=>record(t,g,r,i))));
+ const baseRows=base.groups.filter(g=>g.multilingual).flatMap(g=>g.rows.map((r,i)=>record(base,g,r,i)));
+ function rootValues(x){return [x.g.title,...x.r,...han(x.jp).flatMap(c=>[glossary[c]?.hv||'',glossary[c]?.meaning||''])]}
+ const groups=[['all','Tất cả'],...base.groups.filter(g=>g.multilingual).map(g=>[g.id,g.title])];
+ const groupLabel=el('label','control','Nhóm: '),groupSelect=el('select');for(const [id,label] of groups){const o=el('option','',label+' ('+baseRows.filter(x=>id==='all'||x.g.id===id).length+')');o.value=id;groupSelect.append(o)}groupSelect.value=rootView.group;groupSelect.onchange=()=>{rootView.group=groupSelect.value;rootView.key='';rootView.component='';render()};groupLabel.append(groupSelect);nav.prepend(groupLabel);
+ const items=baseRows.filter(x=>(rootView.group==='all'||x.g.id===rootView.group)&&match(rootValues(x)));
+ if(!items.length){main.append(el('p','empty','Không tìm thấy gốc từ phù hợp.'));return;}
+ if(!items.some(x=>x.key===rootView.key)){rootView.key=items[0].key;rootView.component='';}
+ const selected=items.find(x=>x.key===rootView.key);
+ const layout=el('div','root-layout'),catalog=el('div','root-catalog'),detail=el('section','root-detail');layout.append(catalog,detail);main.append(layout);
+ catalog.append(el('p','root-caption',items.length+' từ vựng nền'));
+ for(const item of items){const btn=el('button','root-item');btn.type='button';btn.setAttribute('aria-pressed',String(item.key===rootView.key));btn.append(el('strong','root-jp',item.jp),el('span','root-en',item.r[0]));btn.onclick=()=>{rootView.key=item.key;rootView.component='';render()};catalog.append(btn);}
+ const g=selected.g,r=selected.r;const value=h=>r[g.headers.indexOf(h)]||'';
+ detail.append(el('div','root-main-jp',selected.jp),el('h3','',r[0]),el('p','reading',value('Hiragana')+' · '+value('Romaji')));
+ const parts=han(selected.jp),cardsBox=el('div','root-components');
+ for(const c of parts){const info=glossary[c];const tile=el('button','root-component');tile.type='button';tile.setAttribute('aria-pressed',String(rootView.component===c));tile.append(el('strong','root-char',c),el('span','root-hv',info?.hv||'—'),el('span','root-meaning',info?.meaning||'Chưa bổ sung nghĩa'));tile.onclick=()=>{rootView.component=rootView.component===c?'':c;render()};cardsBox.append(tile);}
+ if(parts.length)detail.append(cardsBox);
+ const relatedTitle=el('div','root-related');detail.append(relatedTitle);
+ const root=rootView.component||selected.jp;const use=el('p','',rootView.component?'Thuật ngữ chứa chữ '+root:'Thuật ngữ chứa '+root);relatedTitle.append(use);
+ const choices=allRows.filter(x=>x.key!==selected.key&&contains(x.jp,root));const seen=new Set();const related=choices.filter(x=>{const k=x.r[0].toLowerCase()+'|'+x.jp;if(seen.has(k))return false;seen.add(k);return true;}).sort((a,b)=>Number(numberedPlate(b.t))-Number(numberedPlate(a.t))||a.r[0].localeCompare(b.r[0]));
+ if(!related.length&&parts.length>1&&!rootView.component)detail.append(el('p','small','Chọn một chữ phía trên để mở rộng các thuật ngữ liên quan.'));
+ detail.append(el('p','resultline',related.length+' thuật ngữ liên quan'));
+ if(related.length){const rows=related.map(x=>({r:primaryColumns.map(h=>x.r[x.g.headers.indexOf(h)]||''),key:x.key}));table(topic,{id:'root-linked-'+selected.key,title:'Các từ cùng gốc trong Từ điển',headers:primaryColumns,multilingual:true},rows);}
+}
+
+function render(){tabButtons();main.replaceChildren();main.setAttribute('aria-labelledby','tab-'+active);document.querySelector('.controls').style.display=['contribute','flash'].includes(active)?'none':'';if(active==='contribute'){renderContribution();return;}if(active==='flash'){renderFlash();return;}if(active==='systems'||active==='regions'){renderClassification();return;}if(active==='kanji'&&!(all.checked&&q.value.trim())){renderRoots();return;}let global=active==='dictionary'||(all.checked&&q.value.trim()), onlySaved=active==='saved', single=!global&&!onlySaved, list=single?data.filter(t=>t.id===active):data;let total=0;let line=el('div','resultline');if(single){let t=list[0];header(t);if(!q.value.trim()){cards(t);notes(t);if(t.groups.length){let jump=el('div','jump');t.groups.forEach(g=>{let a=el('a','',g.title);a.href='#'+g.id;jump.append(a);});main.append(jump);}}}else header({title:onlySaved?'Thuật ngữ và mẫu câu đã lưu':active==='dictionary'?'Từ điển giải phẫu đa ngôn ngữ':'Kết quả tìm kiếm toàn bộ',desc:onlySaved?'Nhấn ★ để bỏ lưu. '+(!storageOK?'Trình duyệt hiện không hỗ trợ lưu lâu dài.':''):active==='dictionary'?'Dữ liệu học tập; một cấu trúc có thể xuất hiện ở nhiều vùng. Bản dịch và phiên âm chưa được thẩm định đầy đủ.':'Tìm kiếm trên tất cả chủ đề.'});main.append(line,el('p','mobilehint','Vuốt ngang bảng để xem đủ các cột.'));
 list.forEach(t=>{let groups=t.groups.filter(g=>active!=='dictionary'||g.multilingual).map(g=>[g,entries(t,g,onlySaved)]).filter(x=>x[1].length);let ps=active==='dictionary'?[]:t.phrases?.map((p,i)=>[p,i]).filter(([p,i])=>(!onlySaved||saved.has('phrase-'+i))&&match(p))||[];if(!groups.length&&!ps.length)return;if(!single)main.append(el('h2','resultgroup',t.title));groups.forEach(([g,rows])=>{table(t,g,rows);total+=rows.length;});ps.forEach(([p,i])=>total+=phrase(p,i,onlySaved));});if(single&&active==='brain149'){const t=data.find(x=>x.id==='brain149');const linked=t.linkedRows.flatMap(ref=>{const g=data.flatMap(x=>x.groups).find(x=>x.id===ref.group);if(!g)return [];const ix=Number(ref.key.slice(g.id.length+1));const row=g.rows[ix];return row&&match([...row,t.title,'Đã có trong Atlas'])?[{r:primaryColumns.map(h=>row[g.headers.indexOf(h)]||''),key:ref.key}]:[];});if(linked.length){table(t,{id:'brain149-linked',title:'Các động mạch đã có – tham chiếu bản ghi gốc',headers:['English','Kanji / Kana','Hiragana','Romaji','Korean (Hangul)','Korean Romanization','Chinese (Hanzi)','Pinyin','Hán Việt','Hindi (Latin)'],multilingual:true},linked);total+=linked.length;}}line.textContent=total+' mục'+(q.value.trim()?' phù hợp với tìm kiếm':'')+(mode.value!=='none'?' · Nhấn “Hiện” để kiểm tra đáp án.':'');if(!total)main.append(el('div','empty',onlySaved&&!q.value?'Chưa có mục đã lưu. Nhấn ☆ bên cạnh thuật ngữ để lưu.':'Không tìm thấy kết quả. Thử từ ngắn hơn hoặc bật “Tất cả tab”.'));}
 
 

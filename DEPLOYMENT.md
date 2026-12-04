@@ -23,3 +23,5 @@ Không có backend, đăng nhập, đồng bộ tài khoản hay tự động nh
 - Điểm cần nhớ chỉ chứa kiến thức giải phẫu. Không đưa ghi chú ngôn ngữ vào mục này hoặc thêm footer.
 - Lưu Space và GitHub trong cùng lượt nếu có quyền truy cập; cập nhật số liệu phiên bản, kiểm tra dữ liệu đọc lại, báo cáo cả 7 tab, số dòng mới, mục trùng, gốc từ, mẫu câu và trạng thái kiểm chứng. Nếu một tab không có mục mới thích hợp, báo rõ đã kiểm tra và không thêm trùng hoặc nội dung giả. Nếu một nền tảng không cập nhật được, báo lỗi và phần đã hoàn thành.
 Đây là quy trình được thực hiện khi có yêu cầu/hình ảnh trong cuộc trò chuyện, không phải đồng bộ nền tự động hay dịch vụ nhận ảnh liên tục.
+
+Tab Gốc Kanji hiển thị trực tiếp các dòng của Từ vựng nền; `kanji.rootGlossary` lưu nghĩa thành tố và âm Hán Việt của chữ Kanji. Khi bổ sung từ vựng nền, cập nhật glossary đối với chữ chưa có, không tạo bản sao từ điển. Ví dụ cùng gốc được lấy trực tiếp từ dữ liệu hiện hành theo chuỗi Kanji; chuyên đề 神経 cũ được bảo toàn. Âm Hán Việt của chữ Nhật có thể khác cột Hán Việt theo Hanzi của bản dịch Trung. Đây là phân tích thành tố, không tự suy ra lịch sử từ nguyên.

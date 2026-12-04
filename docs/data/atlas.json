@@ -7320,7 +7320,385 @@
       "Cách giải thích từ nguyên thường gặp: 神気 (しんき, shinki) + 経脈 (けいみゃく, keimyaku) → 神経. Thuật ngữ gắn với bản dịch y học 解体新書 (Kaitai Shinsho, 1774) của Sugita Genpaku và cộng sự. Chi tiết lịch sử này được tổng hợp từ câu trả lời trước, chưa kiểm chứng trực tiếp văn bản gốc.",
       "Đây là mẹo ghi nhớ từ nguyên, không phải định nghĩa sinh lý học hiện đại."
     ],
-    "notePolicy": "anatomy-only-v1"
+    "notePolicy": "anatomy-only-v1",
+    "rootGlossary": {
+      "筋": {
+        "hv": "cân",
+        "meaning": "cơ, gân, thớ"
+      },
+      "動": {
+        "hv": "động",
+        "meaning": "chuyển động"
+      },
+      "脈": {
+        "hv": "mạch",
+        "meaning": "mạch, đường dẫn"
+      },
+      "静": {
+        "hv": "tĩnh",
+        "meaning": "yên, tĩnh"
+      },
+      "神": {
+        "hv": "thần",
+        "meaning": "thần, tinh thần"
+      },
+      "経": {
+        "hv": "kinh",
+        "meaning": "đường, sợi dọc, kinh"
+      },
+      "骨": {
+        "hv": "cốt",
+        "meaning": "xương"
+      },
+      "関": {
+        "hv": "quan",
+        "meaning": "nối, liên hệ"
+      },
+      "節": {
+        "hv": "tiết",
+        "meaning": "đốt, khớp, nút"
+      },
+      "靱": {
+        "hv": "nhận",
+        "meaning": "dai, bền"
+      },
+      "帯": {
+        "hv": "đới",
+        "meaning": "dải, đai"
+      },
+      "腱": {
+        "hv": "kiện",
+        "meaning": "gân"
+      },
+      "膜": {
+        "hv": "mạc",
+        "meaning": "màng"
+      },
+      "皮": {
+        "hv": "bì",
+        "meaning": "da"
+      },
+      "膚": {
+        "hv": "phu",
+        "meaning": "da"
+      },
+      "屈": {
+        "hv": "khuất",
+        "meaning": "gấp, cong"
+      },
+      "伸": {
+        "hv": "thân",
+        "meaning": "duỗi, kéo dài"
+      },
+      "叢": {
+        "hv": "tùng",
+        "meaning": "bụi, cụm, đám"
+      },
+      "手": {
+        "hv": "thủ",
+        "meaning": "tay"
+      },
+      "根": {
+        "hv": "căn",
+        "meaning": "rễ, gốc"
+      },
+      "枝": {
+        "hv": "chi",
+        "meaning": "nhánh"
+      },
+      "幹": {
+        "hv": "can",
+        "meaning": "thân chính"
+      },
+      "束": {
+        "hv": "thúc",
+        "meaning": "bó, buộc"
+      },
+      "肩": {
+        "hv": "kiên",
+        "meaning": "vai"
+      },
+      "腋": {
+        "hv": "dịch",
+        "meaning": "nách"
+      },
+      "窩": {
+        "hv": "oa",
+        "meaning": "hố, hõm"
+      },
+      "甲": {
+        "hv": "giáp",
+        "meaning": "giáp, tấm cứng"
+      },
+      "鎖": {
+        "hv": "tỏa",
+        "meaning": "xích, khóa"
+      },
+      "胸": {
+        "hv": "hung",
+        "meaning": "ngực"
+      },
+      "郭": {
+        "hv": "quách",
+        "meaning": "vành, thành bao"
+      },
+      "上": {
+        "hv": "thượng",
+        "meaning": "trên"
+      },
+      "腕": {
+        "hv": "uyển",
+        "meaning": "cánh tay, cổ tay tùy ngữ cảnh"
+      },
+      "前": {
+        "hv": "tiền",
+        "meaning": "trước"
+      },
+      "殿": {
+        "hv": "điện",
+        "meaning": "điện; trong 殿部 chỉ vùng mông"
+      },
+      "部": {
+        "hv": "bộ",
+        "meaning": "phần, vùng"
+      },
+      "股": {
+        "hv": "cổ",
+        "meaning": "đùi"
+      },
+      "大": {
+        "hv": "đại",
+        "meaning": "lớn"
+      },
+      "腿": {
+        "hv": "thoái",
+        "meaning": "chân, đùi"
+      },
+      "下": {
+        "hv": "hạ",
+        "meaning": "dưới"
+      },
+      "膝": {
+        "hv": "tất",
+        "meaning": "gối"
+      },
+      "橈": {
+        "hv": "nhiêu",
+        "meaning": "cong; trong giải phẫu chỉ xương quay"
+      },
+      "側": {
+        "hv": "trắc",
+        "meaning": "bên"
+      },
+      "尺": {
+        "hv": "xích",
+        "meaning": "thước; trong giải phẫu chỉ xương trụ"
+      },
+      "内": {
+        "hv": "nội",
+        "meaning": "trong"
+      },
+      "外": {
+        "hv": "ngoại",
+        "meaning": "ngoài"
+      },
+      "後": {
+        "hv": "hậu",
+        "meaning": "sau"
+      },
+      "深": {
+        "hv": "thâm",
+        "meaning": "sâu"
+      },
+      "副": {
+        "hv": "phó",
+        "meaning": "phụ, bên"
+      },
+      "回": {
+        "hv": "hồi",
+        "meaning": "quay, vòng"
+      },
+      "旋": {
+        "hv": "toàn",
+        "meaning": "xoay, vòng"
+      },
+      "中": {
+        "hv": "trung",
+        "meaning": "giữa"
+      },
+      "小": {
+        "hv": "tiểu",
+        "meaning": "nhỏ"
+      },
+      "半": {
+        "hv": "bán",
+        "meaning": "một nửa"
+      },
+      "様": {
+        "hv": "dạng",
+        "meaning": "dạng, giống như"
+      },
+      "二": {
+        "hv": "nhị",
+        "meaning": "hai"
+      },
+      "頭": {
+        "hv": "đầu",
+        "meaning": "đầu"
+      },
+      "双": {
+        "hv": "song",
+        "meaning": "đôi, cặp"
+      },
+      "子": {
+        "hv": "tử",
+        "meaning": "con"
+      },
+      "方": {
+        "hv": "phương",
+        "meaning": "vuông, phương hướng"
+      },
+      "形": {
+        "hv": "hình",
+        "meaning": "hình dạng"
+      },
+      "転": {
+        "hv": "chuyển",
+        "meaning": "xoay, chuyển"
+      },
+      "結": {
+        "hv": "kết",
+        "meaning": "kết, nối"
+      },
+      "解": {
+        "hv": "giải",
+        "meaning": "tháo, phân giải"
+      },
+      "剖": {
+        "hv": "phẫu",
+        "meaning": "mổ, tách"
+      },
+      "学": {
+        "hv": "học",
+        "meaning": "học, ngành học"
+      },
+      "浅": {
+        "hv": "thiển",
+        "meaning": "nông"
+      },
+      "層": {
+        "hv": "tằng",
+        "meaning": "lớp"
+      },
+      "面": {
+        "hv": "diện",
+        "meaning": "mặt"
+      },
+      "切": {
+        "hv": "thiết",
+        "meaning": "cắt"
+      },
+      "断": {
+        "hv": "đoạn",
+        "meaning": "cắt đứt"
+      },
+      "翻": {
+        "hv": "phiên",
+        "meaning": "lật"
+      },
+      "的": {
+        "hv": "đích",
+        "meaning": "thuộc về, có tính chất"
+      },
+      "変": {
+        "hv": "biến",
+        "meaning": "thay đổi"
+      },
+      "異": {
+        "hv": "dị",
+        "meaning": "khác"
+      },
+      "吻": {
+        "hv": "vẫn",
+        "meaning": "môi; trong 吻合 chỉ sự nối tiếp"
+      },
+      "合": {
+        "hv": "hợp",
+        "meaning": "hợp, nối"
+      },
+      "起": {
+        "hv": "khởi",
+        "meaning": "bắt đầu"
+      },
+      "始": {
+        "hv": "thủy",
+        "meaning": "bắt đầu"
+      },
+      "停": {
+        "hv": "đình",
+        "meaning": "dừng"
+      },
+      "止": {
+        "hv": "chỉ",
+        "meaning": "dừng"
+      },
+      "支": {
+        "hv": "chi",
+        "meaning": "chống đỡ, nhánh"
+      },
+      "配": {
+        "hv": "phối",
+        "meaning": "phân phối, sắp đặt"
+      },
+      "血": {
+        "hv": "huyết",
+        "meaning": "máu"
+      },
+      "液": {
+        "hv": "dịch",
+        "meaning": "chất lỏng"
+      },
+      "供": {
+        "hv": "cung",
+        "meaning": "cung cấp"
+      },
+      "給": {
+        "hv": "cấp",
+        "meaning": "cấp, cung cấp"
+      },
+      "分": {
+        "hv": "phân",
+        "meaning": "chia"
+      },
+      "岐": {
+        "hv": "kỳ",
+        "meaning": "rẽ, nhánh"
+      },
+      "交": {
+        "hv": "giao",
+        "meaning": "giao nhau"
+      },
+      "通": {
+        "hv": "thông",
+        "meaning": "thông qua, nối thông"
+      },
+      "伴": {
+        "hv": "bạn",
+        "meaning": "đi cùng"
+      },
+      "行": {
+        "hv": "hành",
+        "meaning": "đi, vận hành"
+      }
+    },
+    "rootGlossaryStatus": "learning_components_draft",
+    "rootSources": [
+      "https://www.kanjipedia.jp/kanji/0003709100",
+      "https://www.kanjipedia.jp/kanji/0001950600",
+      "https://www.kanjipedia.jp/kanji/0001626100",
+      "https://www.kanjipedia.jp/kanji/0005285200",
+      "https://hvdic.thivien.net/hv"
+    ]
   },
   {
     "id": "phrases",
