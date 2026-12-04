@@ -1,8 +1,9 @@
 {
   "schema": 1,
-  "revision": "2026-12-04-plate149",
+  "revision": "2026-12-04-anatomy-notes",
   "status": "learning_draft_unreviewed",
   "term_rows": 360,
   "specialized_rows": 27,
-  "phrase_rows": 10
+  "phrase_rows": 10,
+  "note_policy": "anatomy-only-v1"
 }

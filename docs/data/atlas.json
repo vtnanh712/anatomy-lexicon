@@ -519,8 +519,9 @@
       }
     ],
     "notes": [
-      "Động mạch cánh tay sâu đi tùy hành với thần kinh quay; hai nhánh tận điển hình: radial collateral artery và middle collateral artery."
-    ]
+      "Động mạch cánh tay sâu đi cùng thần kinh quay; hai nhánh tận điển hình là động mạch bên quay và động mạch bên giữa."
+    ],
+    "notePolicy": "anatomy-only-v1"
   },
   {
     "id": "hip",
@@ -1058,9 +1059,13 @@
       }
     ],
     "notes": [
-      "Nhóm cơ mông: 大 (lớn), 中 (giữa), 小 (nhỏ). Nhóm hamstrings: 大腿二頭筋, 半腱様筋, 半膜様筋. Đầu ngắn cơ nhị đầu đùi không thuộc nhóm hamstrings theo định nghĩa kinh điển.",
+      "Nhóm cơ hamstrings gồm cơ bán gân, cơ bán mạc và đầu dài cơ nhị đầu đùi; đầu ngắn cơ nhị đầu đùi không thuộc nhóm này theo định nghĩa kinh điển.",
       "Thần kinh ngồi thường đi dưới cơ hình lê; thần kinh chày đi dưới cung gân cơ dép."
-    ]
+    ],
+    "referenceNotes": [
+      "Ghi chú từ vựng: 大 (lớn), 中 (giữa), 小 (nhỏ)."
+    ],
+    "notePolicy": "anatomy-only-v1"
   },
   {
     "id": "axilla",
@@ -1584,9 +1589,12 @@
       }
     ],
     "notes": [
-      "Các thần kinh trong Plate 419 được gộp vào tab 420 để tránh lặp.",
-      "Động mạch nách: quy luật 1–2–3 nhánh điển hình, lấy cơ ngực bé làm mốc. Đoạn I: superior thoracic. Đoạn II: thoracoacromial, lateral thoracic. Đoạn III: subscapular, anterior và posterior circumflex humeral."
-    ]
+      "Cơ ngực bé chia động mạch nách thành ba đoạn. Quy luật phân nhánh điển hình 1–2–3: đoạn I có động mạch ngực trên; đoạn II có động mạch ngực cùng vai và ngực ngoài; đoạn III có động mạch dưới vai, mũ cánh tay trước và mũ cánh tay sau."
+    ],
+    "referenceNotes": [
+      "Các thần kinh trong Plate 419 được gộp vào tab 420 để tránh lặp."
+    ],
+    "notePolicy": "anatomy-only-v1"
   },
   {
     "id": "plexus",
@@ -2192,7 +2200,8 @@
       "5–3–6–3–5: 5 rễ → 3 thân → 6 ngành → 3 bó → 5 nhánh tận chính. Rễ ở đây là nhánh trước thần kinh gai sống, không phải rễ trước vận động.",
       "Ngành trước thân trên + giữa → bó ngoài; ngành trước thân dưới → bó trong; ba ngành sau → bó sau.",
       "Theo hình Netter, các mức in đỏ là thành phần không thường xuyên (radial T1; median T1; ulnar C7; thoracodorsal C6). Mức tủy có thể khác giữa cá thể và tài liệu."
-    ]
+    ],
+    "notePolicy": "anatomy-only-v1"
   },
   {
     "id": "tongue68",
@@ -3034,11 +3043,14 @@
       }
     ],
     "notes": [
-      "Hình trên: mặt cắt ngang dưới lưỡi xương hàm dưới, nhìn từ trên, thể hiện giường tuyến mang tai. Hình dưới: mặt cắt trán phía sau răng cối lớn thứ nhất, nhìn từ trước, thể hiện tuyến dưới lưỡi và tuyến dưới hàm.",
-      "Bốn cơ nội tại và bốn cơ ngoại lai của lưỡi được tách thành từng mục để ôn tập. Các chú thích ghép mạch–thần kinh được tách riêng; một số tên mặt cắt và vùng lấy từ chú thích mô tả.",
-      "Lưu ý khi đọc hình: chú thích bao cảnh liệt kê CN IX, X, XII; không nên suy ra cả IX và XII luôn nằm trong bao cảnh. Theo mô tả giải phẫu kinh điển, thành phần chính là động mạch cảnh, tĩnh mạch cảnh trong và thần kinh lang thang.",
+      "Mặt cắt ngang dưới lưỡi xương hàm dưới thể hiện giường tuyến mang tai; mặt cắt trán phía sau răng cối lớn thứ nhất thể hiện tuyến dưới lưỡi và tuyến dưới hàm.",
+      "Lưỡi có bốn cơ nội tại và bốn cơ ngoại lai.",
+      "Thành phần chính của bao cảnh là động mạch cảnh, tĩnh mạch cảnh trong và thần kinh lang thang; không nên xem thần kinh IX và XII là thành phần thường xuyên nằm trong bao cảnh."
+    ],
+    "referenceNotes": [
       "Đối chiếu một số thuật ngữ: 日本解剖学会 (anatomy.or.jp/file/pdf/yougo/kaibo5.pdf); MEDO (medo.jp/anatomy_j.htm); 日本耳鼻咽喉科学会 Web用語集 (glossary.jibika.or.jp). Chưa kiểm chứng riêng từng cách đọc."
-    ]
+    ],
+    "notePolicy": "anatomy-only-v1"
   },
   {
     "id": "vocab",
@@ -3861,9 +3873,11 @@
         "koStatus": "draft"
       }
     ],
-    "notes": [
+    "notes": [],
+    "referenceNotes": [
       "Cách đọc thành tố có thể thay đổi tùy từ ghép; các cách đọc trong bảng là theo ngữ cảnh thuật ngữ đang học."
-    ]
+    ],
+    "notePolicy": "anatomy-only-v1"
   },
   {
     "id": "kanji",
@@ -4114,10 +4128,12 @@
         "id": "kanji-2"
       }
     ],
-    "notes": [
+    "notes": [],
+    "referenceNotes": [
       "Cách giải thích từ nguyên thường gặp: 神気 (しんき, shinki) + 経脈 (けいみゃく, keimyaku) → 神経. Thuật ngữ gắn với bản dịch y học 解体新書 (Kaitai Shinsho, 1774) của Sugita Genpaku và cộng sự. Chi tiết lịch sử này được tổng hợp từ câu trả lời trước, chưa kiểm chứng trực tiếp văn bản gốc.",
       "Đây là mẹo ghi nhớ từ nguyên, không phải định nghĩa sinh lý học hiện đại."
-    ]
+    ],
+    "notePolicy": "anatomy-only-v1"
   },
   {
     "id": "phrases",
@@ -4208,7 +4224,9 @@
         "Chōkyō shinkei wa zenkyokin o shihai suru.",
         "Thần kinh ngực dài chi phối cơ răng trước."
       ]
-    ]
+    ],
+    "notes": [],
+    "notePolicy": "anatomy-only-v1"
   },
   {
     "id": "brain149",
@@ -4794,16 +4812,21 @@
       }
     ],
     "notes": [
+      "Vòng động mạch não nối hệ cảnh trong với hệ đốt sống – thân nền qua động mạch thông sau; động mạch thông trước nối hai động mạch não trước. Động mạch não giữa không thuộc vòng động mạch não.",
+      "Động mạch mũi ngoài là nhánh của động mạch sàng trước; cần phân biệt với động mạch mũi lưng và động mạch mũi bên.",
+      "Động mạch não trước cấp máu chủ yếu mặt trong thùy trán – đỉnh; động mạch não giữa cấp máu phần lớn mặt ngoài bán cầu; động mạch não sau cấp máu chủ yếu thùy chẩm và mặt dưới – trong thùy thái dương.",
+      "Sự hiện diện của đường nối thông giải phẫu không bảo đảm đủ tuần hoàn bàng hệ về mặt huyết động."
+    ],
+    "referenceNotes": [
       "Nguồn: ảnh Netter Plate 149 do người dùng cung cấp; không lưu ảnh trong website.",
       "47 nhãn cấu trúc mạch máu khác nhau (40 mục mới, 7 mục đã có). Middle meningeal artery xuất hiện hai lần trên hình, chỉ nhập một mục. Từ Anastomosis đã có trong từ vựng nền tảng.",
       "Bảy động mạch đã có: internal carotid, external carotid, facial, lingual, subclavian, transverse cervical, suprascapular; được hiển thị lại từ bản ghi gốc dưới đây, không nhân bản dữ liệu.",
       "Những nhãn External nasal artery và Segmental medullary arteries giữ nguyên tiếng Anh của hình; các tên tiếng Nhật, Hàn và Trung là bản dịch mô tả, cần xác minh danh pháp trước khi sử dụng chính thức. Các mục khác cũng chưa được thẩm định từng ngôn ngữ.",
       "Đối chiếu một phần danh pháp Nhật với MEDO (https://www.medo.jp/anatomy.htm); danh pháp Hàn tham khảo KMLE (https://www.kmle.co.kr/). Các bản dịch và phiên âm mới là bản nháp.",
-      "Vòng động mạch não nối hệ cảnh trong và hệ đốt sống – thân nền qua động mạch thông sau; động mạch thông trước nối hai động mạch não trước. Động mạch não giữa không thuộc vòng động mạch não.",
       "Kiểm chứng bổ sung: Caroticotympanic arteries (頚鼓動脈 / 頚動脈鼓室枝) – danh pháp Nhật theo bảng TA: https://funatoya.com/funatoka/anatomy/spalteholz/J565.html. Middle cerebral artery: 중간대뇌동맥, thuật ngữ cũ 중대뇌동맥 theo KMLE: https://m.kmle.co.kr/search.php?Search=cerebral.",
-      "External nasal artery là nhánh của động mạch sàng trước theo StatPearls (https://www.ncbi.nlm.nih.gov/books/NBK546681/); phân biệt với dorsal nasal artery và lateral nasal artery. Tên đa ngôn ngữ trong bảng còn ở mức mô tả.",
       "Gốc từ: 動脈 = động mạch; 大脳 = đại não; 小脳 = tiểu não; 頸 = cổ; 交通 = giao thông/nối thông; 椎骨 = đốt sống; 脊髄 = tủy sống. Đọc tiếng Nhật theo Hiragana, không dùng âm Hán Việt thay cho cách đọc tiếng Nhật.",
-      "Ứng dụng: ACA cấp máu phần lớn mặt trong thùy trán–đỉnh; MCA phần lớn mặt ngoài bán cầu; PCA chủ yếu thùy chẩm và mặt dưới-trong thùy thái dương. Đường nối thông giải phẫu không bảo đảm đủ tuần hoàn bàng hệ ở mọi cá thể."
-    ]
+      "Nguồn đối chiếu động mạch mũi ngoài: https://www.ncbi.nlm.nih.gov/books/NBK546681/; danh pháp đa ngôn ngữ còn ở mức mô tả."
+    ],
+    "notePolicy": "anatomy-only-v1"
   }
 ]
