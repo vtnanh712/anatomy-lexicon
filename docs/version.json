@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "revision": "2026-12-04-netter7e-batch-002",
+  "revision": "2026-12-04-netter7e-batch-003",
   "status": "learning_draft_unreviewed",
-  "term_rows": 444,
+  "term_rows": 474,
   "specialized_rows": 27,
-  "phrase_rows": 19,
+  "phrase_rows": 22,
   "note_policy": "anatomy-only-v1",
   "taxonomy_version": 1,
   "navigation": "system-region-nested-plates",
@@ -12,10 +12,10 @@
   "primary_columns": 10,
   "hindi_status": "draft_mixed_loanwords",
   "han_viet_status": "draft_reading_from_hanzi",
-  "han_viet_flagged_rows": 7,
-  "root_glossary_chars": 112,
-  "root_vocab_rows": 92,
-  "phrase_classification_rows": 19,
+  "han_viet_flagged_rows": 11,
+  "root_glossary_chars": 116,
+  "root_vocab_rows": 95,
+  "phrase_classification_rows": 22,
   "flashcard_filters": [
     "systems",
     "regions",
@@ -25,11 +25,12 @@
   ],
   "import_progress": {
     "total_pdf_pages": 787,
-    "next_pdf_page": 36,
+    "next_pdf_page": 37,
     "imported_pdf_pages": [
       33,
       34,
-      35
+      35,
+      36
     ],
     "existing_needs_pdf_audit": [
       119,

@@ -5837,6 +5837,30 @@
             "shù",
             "thúc",
             "tantrika rajju"
+          ],
+          [
+            "Arterial pulse",
+            "動脈の拍動",
+            "どうみゃくのはくどう",
+            "Dōmyaku no hakudō",
+            "동맥 맥박",
+            "dongmaek maekbak",
+            "动脉搏动",
+            "dòng mài bó dòng",
+            "động mạch bác động",
+            "dhamani ki nabz"
+          ],
+          [
+            "Arterial arch",
+            "動脈弓",
+            "どうみゃくきゅう",
+            "Dōmyakukyū",
+            "동맥활",
+            "dongmaekhwal",
+            "动脉弓",
+            "dòng mài gōng",
+            "động mạch cung",
+            "dhamani chaap"
           ]
         ],
         "id": "vocab-0",
@@ -5956,6 +5980,18 @@
           },
           {
             "systems": [],
+            "regions": []
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
             "regions": []
           }
         ],
@@ -7149,6 +7185,18 @@
             "bàn xíng",
             "bạn hành",
             "saath chalna"
+          ],
+          [
+            "Palpation",
+            "触診",
+            "しょくしん",
+            "Shokushin",
+            "촉진",
+            "chokjin",
+            "触诊",
+            "chù zhěn",
+            "xúc chẩn",
+            "sparsh parikshan"
           ]
         ],
         "id": "vocab-3",
@@ -7231,6 +7279,10 @@
             "systems": [
               "circulatory"
             ],
+            "regions": []
+          },
+          {
+            "systems": [],
             "regions": []
           },
           {
@@ -8076,6 +8128,22 @@
       "背": {
         "hv": "bối",
         "meaning": "lưng, mặt lưng"
+      },
+      "拍": {
+        "hv": "phách",
+        "meaning": "vỗ, nhịp đập"
+      },
+      "弓": {
+        "hv": "cung",
+        "meaning": "cung, hình vòng cung"
+      },
+      "触": {
+        "hv": "xúc",
+        "meaning": "chạm"
+      },
+      "診": {
+        "hv": "chẩn",
+        "meaning": "khám, chẩn đoán"
       }
     },
     "rootGlossaryStatus": "learning_components_draft",
@@ -8266,6 +8334,33 @@
         "Senkotsubu wa senkotsu no hyōmen ni sōtō suru.",
         "Vùng cùng tương ứng với vùng bề mặt trên xương cùng.",
         "Trikasthi kshetra trikasthi ke upar hota hai."
+      ],
+      [
+        "Động mạch – chi trên",
+        "The radial pulse is palpated at the wrist.",
+        "橈骨動脈の拍動は手関節で触知できる。",
+        "とうこつどうみゃくのはくどうはしゅかんせつでしょくちできる。",
+        "Tōkotsu dōmyaku no hakudō wa shukansetsu de shokuchi dekiru.",
+        "Có thể bắt mạch động mạch quay tại cổ tay.",
+        "Rediyal dhamani ki nabz kalai par mahsoos ki ja sakti hai."
+      ],
+      [
+        "Động mạch – chi dưới",
+        "The popliteal pulse is palpated in the popliteal fossa.",
+        "膝窩動脈の拍動は膝窩で触知できる。",
+        "しつかどうみゃくのはくどうはしつかでしょくちできる。",
+        "Shitsuka dōmyaku no hakudō wa shitsuka de shokuchi dekiru.",
+        "Có thể bắt mạch động mạch khoeo ở hố khoeo.",
+        "Poplitial dhamani ki nabz ghutne ke pichhe mahsoos ki ja sakti hai."
+      ],
+      [
+        "Động mạch – chi dưới",
+        "The dorsalis pedis pulse is palpated on the dorsum of the foot.",
+        "足背動脈の拍動は足背で触知できる。",
+        "そくはいどうみゃくのはくどうはそくはいでしょくちできる。",
+        "Sokuhai dōmyaku no hakudō wa sokuhai de shokuchi dekiru.",
+        "Có thể bắt mạch động mạch mu chân ở mu chân.",
+        "Dorsalis pedis dhamani ki nabz paon ki oopari satah par mahsoos ki ja sakti hai."
       ]
     ],
     "notes": [],
@@ -8430,6 +8525,33 @@
           "back"
         ],
         "plate": "3"
+      },
+      {
+        "systems": [
+          "circulatory"
+        ],
+        "regions": [
+          "upper"
+        ],
+        "plate": "4"
+      },
+      {
+        "systems": [
+          "circulatory"
+        ],
+        "regions": [
+          "lower"
+        ],
+        "plate": "4"
+      },
+      {
+        "systems": [
+          "circulatory"
+        ],
+        "regions": [
+          "lower"
+        ],
+        "plate": "4"
       }
     ]
   },
@@ -11503,6 +11625,866 @@
         "https://www.pref.yamagata.jp/documents/1025/08tebiki.pdf",
         "https://hosho.ees.hokudai.ac.jp/tsuyu/top/dct/hanatomy-j.html"
       ]
+    },
+    "notePolicy": "anatomy-only-v1"
+  },
+  {
+    "id": "netter4",
+    "label": "4 · Động mạch chính và vị trí bắt mạch",
+    "title": "Các động mạch chính và vị trí bắt mạch",
+    "desc": "Plate 4 · PDF 36",
+    "groups": [
+      {
+        "id": "netter4-arteries",
+        "title": "Các động mạch và cung động mạch",
+        "headers": [
+          "English",
+          "Kanji / Kana",
+          "Hiragana",
+          "Romaji",
+          "Korean (Hangul)",
+          "Korean Romanization",
+          "Chinese (Hanzi)",
+          "Pinyin",
+          "Hán Việt",
+          "Hindi (Latin)"
+        ],
+        "rows": [
+          [
+            "Descending thoracic aorta",
+            "下行胸部大動脈",
+            "かこうきょうぶだいどうみゃく",
+            "Kakō kyōbu dai dōmyaku",
+            "내림가슴대동맥",
+            "naerimgaseumdaedongmaek",
+            "胸降主动脉",
+            "xiōng jiàng zhǔ dòng mài",
+            "hung giáng chủ động mạch",
+            "avarohi vakshiya mahadhamani"
+          ],
+          [
+            "Celiac trunk",
+            "腹腔動脈",
+            "ふくくうどうみゃく",
+            "Fukukū dōmyaku",
+            "복강동맥",
+            "bokgangdongmaek",
+            "腹腔干",
+            "fù qiāng gàn",
+            "phúc khang can",
+            "seliyak kand"
+          ],
+          [
+            "Renal artery",
+            "腎動脈",
+            "じんどうみゃく",
+            "Jin dōmyaku",
+            "콩팥동맥",
+            "kongpatdongmaek",
+            "肾动脉",
+            "shèn dòng mài",
+            "thận động mạch",
+            "vrikka dhamani"
+          ],
+          [
+            "Superior mesenteric artery",
+            "上腸間膜動脈",
+            "じょうちょうかんまくどうみゃく",
+            "Jōchōkanmaku dōmyaku",
+            "위창자간막동맥",
+            "wichangjaganmakdongmaek",
+            "肠系膜上动脉",
+            "cháng xì mó shàng dòng mài",
+            "trường hệ mạc thượng động mạch",
+            "urdhva mesenterik dhamani"
+          ],
+          [
+            "Inferior mesenteric artery",
+            "下腸間膜動脈",
+            "かちょうかんまくどうみゃく",
+            "Kachōkanmaku dōmyaku",
+            "아래창자간막동맥",
+            "araechangjaganmakdongmaek",
+            "肠系膜下动脉",
+            "cháng xì mó xià dòng mài",
+            "trường hệ mạc hạ động mạch",
+            "nimna mesenterik dhamani"
+          ],
+          [
+            "Radial artery",
+            "橈骨動脈",
+            "とうこつどうみゃく",
+            "Tōkotsu dōmyaku",
+            "노동맥",
+            "nodongmaek",
+            "桡动脉",
+            "ráo dòng mài",
+            "nhiêu động mạch",
+            "rediyal dhamani"
+          ],
+          [
+            "Ulnar artery",
+            "尺骨動脈",
+            "しゃっこつどうみゃく",
+            "Shakkotsu dōmyaku",
+            "자동맥",
+            "jadongmaek",
+            "尺动脉",
+            "chǐ dòng mài",
+            "xích động mạch",
+            "ulnar dhamani"
+          ],
+          [
+            "Common iliac artery",
+            "総腸骨動脈",
+            "そうちょうこつどうみゃく",
+            "Sōchōkotsu dōmyaku",
+            "온엉덩동맥",
+            "oneongdeongdongmaek",
+            "髂总动脉",
+            "qià zǒng dòng mài",
+            "[髂?] tổng động mạch",
+            "samanya iliyak dhamani"
+          ],
+          [
+            "Internal iliac artery",
+            "内腸骨動脈",
+            "ないちょうこつどうみゃく",
+            "Naichōkotsu dōmyaku",
+            "속엉덩동맥",
+            "sogeongdeongdongmaek",
+            "髂内动脉",
+            "qià nèi dòng mài",
+            "[髂?] nội động mạch",
+            "antah iliyak dhamani"
+          ],
+          [
+            "External iliac artery",
+            "外腸骨動脈",
+            "がいちょうこつどうみゃく",
+            "Gaichōkotsu dōmyaku",
+            "바깥엉덩동맥",
+            "bakateongdeongdongmaek",
+            "髂外动脉",
+            "qià wài dòng mài",
+            "[髂?] ngoại động mạch",
+            "bahya iliyak dhamani"
+          ],
+          [
+            "Palmar arches",
+            "掌動脈弓",
+            "しょうどうみゃくきゅう",
+            "Shō dōmyakukyū",
+            "손바닥동맥활",
+            "sonbadakdongmaekhwal",
+            "掌弓",
+            "zhǎng gōng",
+            "chưởng cung",
+            "hatheli ke dhamani chaap"
+          ],
+          [
+            "Deep femoral artery",
+            "大腿深動脈",
+            "だいたいしんどうみゃく",
+            "Daitai shin dōmyaku",
+            "깊은넙다리동맥",
+            "gipeunneopdaridongmaek",
+            "股深动脉",
+            "gǔ shēn dòng mài",
+            "cổ thâm động mạch",
+            "gahari femoral dhamani"
+          ],
+          [
+            "Femoral artery",
+            "大腿動脈",
+            "だいたいどうみゃく",
+            "Daitai dōmyaku",
+            "넙다리동맥",
+            "neopdaridongmaek",
+            "股动脉",
+            "gǔ dòng mài",
+            "cổ động mạch",
+            "femoral dhamani"
+          ],
+          [
+            "Anterior tibial artery",
+            "前脛骨動脈",
+            "ぜんけいこつどうみゃく",
+            "Zenkeikotsu dōmyaku",
+            "앞정강동맥",
+            "apjeonggangdongmaek",
+            "胫前动脉",
+            "jìng qián dòng mài",
+            "hĩnh tiền động mạch",
+            "agra tibiyal dhamani"
+          ],
+          [
+            "Fibular artery",
+            "腓骨動脈",
+            "ひこつどうみゃく",
+            "Hikotsu dōmyaku",
+            "종아리동맥",
+            "jongaridongmaek",
+            "腓动脉",
+            "féi dòng mài",
+            "phì động mạch",
+            "fibular dhamani"
+          ],
+          [
+            "Posterior tibial artery",
+            "後脛骨動脈",
+            "こうけいこつどうみゃく",
+            "Kōkeikotsu dōmyaku",
+            "뒤정강동맥",
+            "dwijeonggangdongmaek",
+            "胫后动脉",
+            "jìng hòu dòng mài",
+            "hĩnh hậu động mạch",
+            "pashch tibiyal dhamani"
+          ],
+          [
+            "Dorsalis pedis artery",
+            "足背動脈",
+            "そくはいどうみゃく",
+            "Sokuhai dōmyaku",
+            "발등동맥",
+            "baldeungdongmaek",
+            "足背动脉",
+            "zú bèi dòng mài",
+            "túc bối động mạch",
+            "dorsalis pedis dhamani"
+          ],
+          [
+            "Plantar arch",
+            "足底動脈弓",
+            "そくていどうみゃくきゅう",
+            "Sokutei dōmyakukyū",
+            "발바닥동맥활",
+            "balbadakdongmaekhwal",
+            "足底弓",
+            "zú dǐ gōng",
+            "túc để cung",
+            "talve ka dhamani chaap"
+          ]
+        ],
+        "classification": [
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "thorax"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "abdomen"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "abdomen"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "abdomen"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "abdomen"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "upper"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "upper"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "abdomen"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "abdomen"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "abdomen"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "upper"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "lower"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "lower"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "lower"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "lower"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "lower"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "lower"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "lower"
+            ]
+          }
+        ],
+        "multilingual": true,
+        "koStatus": "draft",
+        "hiStatus": "draft_mixed_loanwords",
+        "hvStatus": "draft_reading_from_hanzi"
+      },
+      {
+        "id": "netter4-pulses",
+        "title": "Vị trí bắt mạch",
+        "headers": [
+          "English",
+          "Kanji / Kana",
+          "Hiragana",
+          "Romaji",
+          "Korean (Hangul)",
+          "Korean Romanization",
+          "Chinese (Hanzi)",
+          "Pinyin",
+          "Hán Việt",
+          "Hindi (Latin)"
+        ],
+        "rows": [
+          [
+            "Facial artery pulse",
+            "顔面動脈の拍動",
+            "がんめんどうみゃくのはくどう",
+            "Ganmen dōmyaku no hakudō",
+            "얼굴동맥 맥박",
+            "eolguldongmaek maekbak",
+            "面动脉搏动",
+            "miàn dòng mài bó dòng",
+            "diện động mạch bác động",
+            "aanan dhamani ki nabz"
+          ],
+          [
+            "Carotid artery pulse",
+            "頸動脈の拍動",
+            "けいどうみゃくのはくどう",
+            "Kei dōmyaku no hakudō",
+            "목동맥 맥박",
+            "mokdongmaek maekbak",
+            "颈动脉搏动",
+            "jǐng dòng mài bó dòng",
+            "cảnh động mạch bác động",
+            "karotid dhamani ki nabz"
+          ],
+          [
+            "Brachial artery pulse",
+            "上腕動脈の拍動",
+            "じょうわんどうみゃくのはくどう",
+            "Jōwan dōmyaku no hakudō",
+            "위팔동맥 맥박",
+            "wipaldongmaek maekbak",
+            "肱动脉搏动",
+            "gōng dòng mài bó dòng",
+            "quăng động mạch bác động",
+            "bahu dhamani ki nabz"
+          ],
+          [
+            "Ulnar artery pulse",
+            "尺骨動脈の拍動",
+            "しゃっこつどうみゃくのはくどう",
+            "Shakkotsu dōmyaku no hakudō",
+            "자동맥 맥박",
+            "jadongmaek maekbak",
+            "尺动脉搏动",
+            "chǐ dòng mài bó dòng",
+            "xích động mạch bác động",
+            "ulnar dhamani ki nabz"
+          ],
+          [
+            "Radial artery pulse",
+            "橈骨動脈の拍動",
+            "とうこつどうみゃくのはくどう",
+            "Tōkotsu dōmyaku no hakudō",
+            "노동맥 맥박",
+            "nodongmaek maekbak",
+            "桡动脉搏动",
+            "ráo dòng mài bó dòng",
+            "nhiêu động mạch bác động",
+            "rediyal dhamani ki nabz"
+          ],
+          [
+            "Femoral artery pulse",
+            "大腿動脈の拍動",
+            "だいたいどうみゃくのはくどう",
+            "Daitai dōmyaku no hakudō",
+            "넙다리동맥 맥박",
+            "neopdaridongmaek maekbak",
+            "股动脉搏动",
+            "gǔ dòng mài bó dòng",
+            "cổ động mạch bác động",
+            "femoral dhamani ki nabz"
+          ],
+          [
+            "Popliteal artery pulse",
+            "膝窩動脈の拍動",
+            "しつかどうみゃくのはくどう",
+            "Shitsuka dōmyaku no hakudō",
+            "오금동맥 맥박",
+            "ogeumdongmaek maekbak",
+            "腘动脉搏动",
+            "guó dòng mài bó dòng",
+            "quắc động mạch bác động",
+            "poplitial dhamani ki nabz"
+          ],
+          [
+            "Posterior tibial artery pulse",
+            "後脛骨動脈の拍動",
+            "こうけいこつどうみゃくのはくどう",
+            "Kōkeikotsu dōmyaku no hakudō",
+            "뒤정강동맥 맥박",
+            "dwijeonggangdongmaek maekbak",
+            "胫后动脉搏动",
+            "jìng hòu dòng mài bó dòng",
+            "hĩnh hậu động mạch bác động",
+            "pashch tibiyal dhamani ki nabz"
+          ],
+          [
+            "Dorsalis pedis artery pulse",
+            "足背動脈の拍動",
+            "そくはいどうみゃくのはくどう",
+            "Sokuhai dōmyaku no hakudō",
+            "발등동맥 맥박",
+            "baldeungdongmaek maekbak",
+            "足背动脉搏动",
+            "zú bèi dòng mài bó dòng",
+            "túc bối động mạch bác động",
+            "dorsalis pedis dhamani ki nabz"
+          ]
+        ],
+        "classification": [
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "upper"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "upper"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "upper"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "lower"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "lower"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "lower"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "lower"
+            ]
+          }
+        ],
+        "multilingual": true,
+        "koStatus": "draft",
+        "hiStatus": "draft_mixed_loanwords",
+        "hvStatus": "draft_reading_from_hanzi"
+      }
+    ],
+    "linkedRows": [
+      {
+        "group": "brain149-0",
+        "key": "brain149-0-2",
+        "classification": {
+          "systems": [
+            "circulatory"
+          ],
+          "regions": [
+            "thorax"
+          ]
+        },
+        "sourceLabel": "Aortic arch"
+      },
+      {
+        "group": "brain149-0",
+        "key": "brain149-0-5",
+        "classification": {
+          "systems": [
+            "circulatory"
+          ],
+          "regions": [
+            "head"
+          ]
+        },
+        "sourceLabel": "Right and left common carotid arteries"
+      },
+      {
+        "group": "axilla-1",
+        "key": "axilla-1-0",
+        "classification": {
+          "systems": [
+            "circulatory"
+          ],
+          "regions": [
+            "head",
+            "upper"
+          ]
+        },
+        "sourceLabel": "Subclavian artery"
+      },
+      {
+        "group": "axilla-1",
+        "key": "axilla-1-1",
+        "classification": {
+          "systems": [
+            "circulatory"
+          ],
+          "regions": [
+            "upper"
+          ]
+        },
+        "sourceLabel": "Axillary artery"
+      },
+      {
+        "group": "axilla-1",
+        "key": "axilla-1-2",
+        "classification": {
+          "systems": [
+            "circulatory"
+          ],
+          "regions": [
+            "upper"
+          ]
+        },
+        "sourceLabel": "Brachial artery"
+      },
+      {
+        "group": "hip-4",
+        "key": "hip-4-1",
+        "classification": {
+          "systems": [
+            "circulatory"
+          ],
+          "regions": [
+            "lower"
+          ]
+        },
+        "sourceLabel": "Popliteal artery"
+      }
+    ],
+    "notes": [
+      "Các vị trí bắt mạch được đánh dấu trên hình: động mạch mặt, cảnh, cánh tay, quay, trụ, đùi, khoeo, chày sau và mu chân.",
+      "Động mạch chủ xuống cấp máu qua các nhánh tạng và tiếp tục về hệ động mạch chậu; hệ dưới đòn–nách–cánh tay cấp máu chi trên.",
+      "Vị trí bắt mạch không đồng nhất với toàn bộ đường đi của động mạch."
+    ],
+    "source": {
+      "edition": "Netter 7e (2019)",
+      "pdfPage": 36,
+      "plate": "4",
+      "sourceLabels": 33,
+      "importedRows": 27,
+      "linkedRows": 6,
+      "labelMap": [
+        {
+          "label": "Descending thoracic aorta",
+          "key": "netter4-arteries-0",
+          "kind": "new"
+        },
+        {
+          "label": "Celiac trunk",
+          "key": "netter4-arteries-1",
+          "kind": "new"
+        },
+        {
+          "label": "Renal artery",
+          "key": "netter4-arteries-2",
+          "kind": "new"
+        },
+        {
+          "label": "Superior mesenteric artery",
+          "key": "netter4-arteries-3",
+          "kind": "new"
+        },
+        {
+          "label": "Inferior mesenteric artery",
+          "key": "netter4-arteries-4",
+          "kind": "new"
+        },
+        {
+          "label": "Radial artery",
+          "key": "netter4-arteries-5",
+          "kind": "new"
+        },
+        {
+          "label": "Ulnar artery",
+          "key": "netter4-arteries-6",
+          "kind": "new"
+        },
+        {
+          "label": "Common iliac artery",
+          "key": "netter4-arteries-7",
+          "kind": "new"
+        },
+        {
+          "label": "Internal iliac artery",
+          "key": "netter4-arteries-8",
+          "kind": "new"
+        },
+        {
+          "label": "External iliac artery",
+          "key": "netter4-arteries-9",
+          "kind": "new"
+        },
+        {
+          "label": "Palmar arches",
+          "key": "netter4-arteries-10",
+          "kind": "new"
+        },
+        {
+          "label": "Deep femoral artery",
+          "key": "netter4-arteries-11",
+          "kind": "new"
+        },
+        {
+          "label": "Femoral artery",
+          "key": "netter4-arteries-12",
+          "kind": "new"
+        },
+        {
+          "label": "Anterior tibial artery",
+          "key": "netter4-arteries-13",
+          "kind": "new"
+        },
+        {
+          "label": "Fibular artery",
+          "key": "netter4-arteries-14",
+          "kind": "new"
+        },
+        {
+          "label": "Posterior tibial artery",
+          "key": "netter4-arteries-15",
+          "kind": "new"
+        },
+        {
+          "label": "Dorsalis pedis artery",
+          "key": "netter4-arteries-16",
+          "kind": "new"
+        },
+        {
+          "label": "Plantar arch",
+          "key": "netter4-arteries-17",
+          "kind": "new"
+        },
+        {
+          "label": "Facial artery pulse",
+          "key": "netter4-pulses-0",
+          "kind": "new"
+        },
+        {
+          "label": "Carotid artery pulse",
+          "key": "netter4-pulses-1",
+          "kind": "new"
+        },
+        {
+          "label": "Brachial artery pulse",
+          "key": "netter4-pulses-2",
+          "kind": "new"
+        },
+        {
+          "label": "Ulnar artery pulse",
+          "key": "netter4-pulses-3",
+          "kind": "new"
+        },
+        {
+          "label": "Radial artery pulse",
+          "key": "netter4-pulses-4",
+          "kind": "new"
+        },
+        {
+          "label": "Femoral artery pulse",
+          "key": "netter4-pulses-5",
+          "kind": "new"
+        },
+        {
+          "label": "Popliteal artery pulse",
+          "key": "netter4-pulses-6",
+          "kind": "new"
+        },
+        {
+          "label": "Posterior tibial artery pulse",
+          "key": "netter4-pulses-7",
+          "kind": "new"
+        },
+        {
+          "label": "Dorsalis pedis artery pulse",
+          "key": "netter4-pulses-8",
+          "kind": "new"
+        },
+        {
+          "label": "Aortic arch",
+          "key": "brain149-0-2",
+          "kind": "linked"
+        },
+        {
+          "label": "Right and left common carotid arteries",
+          "key": "brain149-0-5",
+          "kind": "linked"
+        },
+        {
+          "label": "Subclavian artery",
+          "key": "axilla-1-0",
+          "kind": "linked"
+        },
+        {
+          "label": "Axillary artery",
+          "key": "axilla-1-1",
+          "kind": "linked"
+        },
+        {
+          "label": "Brachial artery",
+          "key": "axilla-1-2",
+          "kind": "linked"
+        },
+        {
+          "label": "Popliteal artery",
+          "key": "hip-4-1",
+          "kind": "linked"
+        }
+      ],
+      "translationStatus": "draft",
+      "classificationNote": "Do taxonomy chưa có vùng chậu, các động mạch chậu được xếp tạm vào nhóm Bụng (bụng–chậu), không đồng nhất với đáy chậu."
     },
     "notePolicy": "anatomy-only-v1"
   }

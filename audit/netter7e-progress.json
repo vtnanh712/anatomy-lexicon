@@ -5,7 +5,7 @@
   "plate_bonus": 117,
   "read_text_extraction_errors": 0,
   "scope": "Page-by-page inventory and incremental vocabulary import; no source PDF or illustrations published. Front matter checked for page type only, not full scholarly content review. Translation drafts require verification.",
-  "next_pdf_page": 36,
+  "next_pdf_page": 37,
   "pages": [
     {
       "pdf_page": 1,
@@ -199,7 +199,16 @@
     {
       "pdf_page": 36,
       "type": "plate",
-      "status": "pending"
+      "status": "imported_draft",
+      "plate": "4",
+      "labels": 33,
+      "rows_added": 27,
+      "linked_existing": 6,
+      "reviewed_text_and_image": true,
+      "issues": [
+        "Hán Việt của 髂 chưa xác minh; 3 thuật ngữ động mạch chậu.",
+        "Bản dịch chuyên ngành cần thẩm định."
+      ]
     },
     {
       "pdf_page": 37,
