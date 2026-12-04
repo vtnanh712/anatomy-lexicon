@@ -6749,6 +6749,306 @@
             "tū chù jiān xì",
             "đột xúc gian khích",
             "sinaptik darar"
+          ],
+          [
+            "Nerve fascicle",
+            "神経束",
+            "しんけいそく",
+            "Shinkeisoku",
+            "신경다발",
+            "singyeongdabal",
+            "神经束",
+            "shén jīng shù",
+            "thần kinh thúc",
+            "tantrika guchchha"
+          ],
+          [
+            "Perineurium",
+            "神経周膜",
+            "しんけいしゅうまく",
+            "Shinkei shūmaku",
+            "신경다발막",
+            "singyeongdabalmak",
+            "神经束膜",
+            "shén jīng shù mó",
+            "thần kinh thúc mạc",
+            "perinyuriyam"
+          ],
+          [
+            "Endoneurium",
+            "神経内膜",
+            "しんけいないまく",
+            "Shinkei naimaku",
+            "신경속막",
+            "singyeongsongmak",
+            "神经内膜",
+            "shén jīng nèi mó",
+            "thần kinh nội mạc",
+            "endonyuriyam"
+          ],
+          [
+            "Epineurium",
+            "神経上膜",
+            "しんけいじょうまく",
+            "Shinkei jōmaku",
+            "신경바깥막",
+            "singyeongbakkatmak",
+            "神经外膜",
+            "shén jīng wài mó",
+            "thần kinh ngoại mạc",
+            "epinyuriyam"
+          ],
+          [
+            "Duodenum",
+            "十二指腸",
+            "じゅうにしちょう",
+            "Jūnishichō",
+            "샘창자",
+            "saemchangja",
+            "十二指肠",
+            "shí èr zhǐ cháng",
+            "thập nhị chỉ trường",
+            "grahani"
+          ],
+          [
+            "Ureter",
+            "尿管",
+            "にょうかん",
+            "Nyōkan",
+            "요관",
+            "yogwan",
+            "输尿管",
+            "shū niào guǎn",
+            "thâu niệu quản",
+            "mutravahini"
+          ],
+          [
+            "Cecum",
+            "盲腸",
+            "もうちょう",
+            "Mōchō",
+            "막창자",
+            "makchangja",
+            "盲肠",
+            "máng cháng",
+            "manh trường",
+            "sikam"
+          ],
+          [
+            "Ascending colon",
+            "上行結腸",
+            "じょうこうけっちょう",
+            "Jōkō ketchō",
+            "오름잘록창자",
+            "oreumjallokchangja",
+            "升结肠",
+            "shēng jié cháng",
+            "thăng kết trường",
+            "aarohi kolon"
+          ],
+          [
+            "Sigmoid colon",
+            "S状結腸",
+            "えすじょうけっちょう",
+            "Esujō ketchō",
+            "구불잘록창자",
+            "gubuljallokchangja",
+            "乙状结肠",
+            "yǐ zhuàng jié cháng",
+            "ất trạng kết trường",
+            "sigmoid kolon"
+          ],
+          [
+            "Visceral referred pain",
+            "内臓関連痛",
+            "ないぞうかんれんつう",
+            "Naizō kanrentsū",
+            "내장연관통",
+            "naejangyeongwantong",
+            "内脏牵涉痛",
+            "nèi zàng qiān shè tòng",
+            "nội tạng khiên thiệp thống",
+            "aantarik angon ka referred dard"
+          ],
+          [
+            "Lungs",
+            "肺",
+            "はい",
+            "Hai",
+            "허파",
+            "heopa",
+            "肺",
+            "fèi",
+            "phế",
+            "phephade"
+          ],
+          [
+            "Arterioles",
+            "細動脈",
+            "さいどうみゃく",
+            "Saidōmyaku",
+            "세동맥",
+            "sedongmaek",
+            "微动脉",
+            "wēi dòng mài",
+            "vi động mạch",
+            "laghu dhamaniyan"
+          ],
+          [
+            "Left atrium",
+            "左心房",
+            "さしんぼう",
+            "Sashinbō",
+            "왼심방",
+            "oensimbang",
+            "左心房",
+            "zuǒ xīn fáng",
+            "tả tâm phòng",
+            "baaya aalind"
+          ],
+          [
+            "Right atrium",
+            "右心房",
+            "うしんぼう",
+            "Ushinbō",
+            "오른심방",
+            "oreunsimbang",
+            "右心房",
+            "yòu xīn fáng",
+            "hữu tâm phòng",
+            "daaya aalind"
+          ],
+          [
+            "Left ventricle",
+            "左心室",
+            "さしんしつ",
+            "Sashinshitsu",
+            "왼심실",
+            "oensimsil",
+            "左心室",
+            "zuǒ xīn shì",
+            "tả tâm thất",
+            "baaya nilay"
+          ],
+          [
+            "Right ventricle",
+            "右心室",
+            "うしんしつ",
+            "Ushinshitsu",
+            "오른심실",
+            "oreunsimsil",
+            "右心室",
+            "yòu xīn shì",
+            "hữu tâm thất",
+            "daaya nilay"
+          ],
+          [
+            "Plasma",
+            "血漿",
+            "けっしょう",
+            "Kesshō",
+            "혈장",
+            "hyeoljang",
+            "血浆",
+            "xuè jiāng",
+            "huyết tương",
+            "rakt plazma"
+          ],
+          [
+            "Platelets",
+            "血小板",
+            "けっしょうばん",
+            "Kesshōban",
+            "혈소판",
+            "hyeolsopan",
+            "血小板",
+            "xuè xiǎo bǎn",
+            "huyết tiểu bản",
+            "platelets"
+          ],
+          [
+            "White blood cells",
+            "白血球",
+            "はっけっきゅう",
+            "Hakkekkyū",
+            "백혈구",
+            "baekhyeolgu",
+            "白细胞",
+            "bái xì bāo",
+            "bạch tế bào",
+            "shvet rakt koshikayen"
+          ],
+          [
+            "Neutrophils",
+            "好中球",
+            "こうちゅうきゅう",
+            "Kōchūkyū",
+            "호중구",
+            "hojunggu",
+            "中性粒细胞",
+            "zhōng xìng lì xì bāo",
+            "trung tính lạp tế bào",
+            "nyutrofils"
+          ],
+          [
+            "Endothelium",
+            "内皮",
+            "ないひ",
+            "Naihi",
+            "내피",
+            "naepi",
+            "内皮",
+            "nèi pí",
+            "nội bì",
+            "endotheliyam"
+          ],
+          [
+            "Tunica intima",
+            "内膜",
+            "ないまく",
+            "Naimaku",
+            "속막",
+            "songmak",
+            "内膜",
+            "nèi mó",
+            "nội mạc",
+            "tyunika intima"
+          ],
+          [
+            "Tunica media",
+            "中膜",
+            "ちゅうまく",
+            "Chūmaku",
+            "중간막",
+            "jungganmak",
+            "中膜",
+            "zhōng mó",
+            "trung mạc",
+            "tyunika midiya"
+          ],
+          [
+            "Adventitia",
+            "外膜",
+            "がいまく",
+            "Gaimaku",
+            "바깥막",
+            "bakkatmak",
+            "外膜",
+            "wài mó",
+            "ngoại mạc",
+            "adventishiya"
+          ],
+          [
+            "Venous valve",
+            "静脈弁",
+            "じょうみゃくべん",
+            "Jōmyakuben",
+            "정맥판막",
+            "jeongmaekpanmak",
+            "静脉瓣",
+            "jìng mài bàn",
+            "tĩnh mạch biện",
+            "shira valv"
           ]
         ],
         "id": "vocab-0",
@@ -7395,6 +7695,176 @@
           {
             "systems": [
               "nervous"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "digestive"
+            ],
+            "regions": [
+              "abdomen"
+            ]
+          },
+          {
+            "systems": [
+              "urinary"
+            ],
+            "regions": [
+              "abdomen"
+            ]
+          },
+          {
+            "systems": [
+              "digestive"
+            ],
+            "regions": [
+              "abdomen"
+            ]
+          },
+          {
+            "systems": [
+              "digestive"
+            ],
+            "regions": [
+              "abdomen"
+            ]
+          },
+          {
+            "systems": [
+              "digestive"
+            ],
+            "regions": [
+              "abdomen"
+            ]
+          },
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "respiratory"
+            ],
+            "regions": [
+              "thorax"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "thorax"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "thorax"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "thorax"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "thorax"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "circulatory"
             ],
             "regions": []
           }
@@ -9864,6 +10334,66 @@
       "胞": {
         "hv": "bào",
         "meaning": "tế bào, bọc"
+      },
+      "周": {
+        "hv": "chu",
+        "meaning": "quanh"
+      },
+      "十": {
+        "hv": "thập",
+        "meaning": "mười"
+      },
+      "指": {
+        "hv": "chỉ",
+        "meaning": "ngón"
+      },
+      "尿": {
+        "hv": "niệu",
+        "meaning": "nước tiểu"
+      },
+      "盲": {
+        "hv": "manh",
+        "meaning": "mù; trong 盲腸 chỉ manh tràng"
+      },
+      "連": {
+        "hv": "liên",
+        "meaning": "nối, liên hệ"
+      },
+      "痛": {
+        "hv": "thống",
+        "meaning": "đau"
+      },
+      "肺": {
+        "hv": "phế",
+        "meaning": "phổi"
+      },
+      "房": {
+        "hv": "phòng",
+        "meaning": "buồng"
+      },
+      "室": {
+        "hv": "thất",
+        "meaning": "buồng"
+      },
+      "漿": {
+        "hv": "tương",
+        "meaning": "dịch, tương"
+      },
+      "板": {
+        "hv": "bản",
+        "meaning": "tấm"
+      },
+      "白": {
+        "hv": "bạch",
+        "meaning": "trắng"
+      },
+      "好": {
+        "hv": "hảo",
+        "meaning": "ưa"
+      },
+      "弁": {
+        "hv": "biện",
+        "meaning": "van, phân biệt"
       }
     },
     "rootGlossaryStatus": "learning_components_draft",
@@ -10459,6 +10989,141 @@
         "Shinapusu kangeki wa shinapusu zenmaku to kōmaku no aida ni aru.",
         "Khe synapse nằm giữa màng trước và màng sau synapse.",
         "Sinaptik darar presinaptik aur postsinaptik jhilli ke beech hoti hai."
+      ],
+      [
+        "Thần kinh",
+        "The perineurium surrounds a nerve fascicle.",
+        "神経周膜は神経束を取り囲む。",
+        "しんけいしゅうまくはしんけいそくをとりかこむ。",
+        "Shinkei shūmaku wa shinkeisoku o torikakomu.",
+        "Bao bó thần kinh bao quanh bó sợi thần kinh.",
+        "Perinyuriyam tantrika guchchhe ko gherata hai."
+      ],
+      [
+        "Thần kinh",
+        "The endoneurium surrounds individual nerve fibers.",
+        "神経内膜は個々の神経線維を取り囲む。",
+        "しんけいないまくはここのしんけいせんいをとりかこむ。",
+        "Shinkei naimaku wa koko no shinkei sen'i o torikakomu.",
+        "Bao trong thần kinh bao quanh từng sợi thần kinh.",
+        "Endonyuriyam alag alag tantrika tantuon ko gherata hai."
+      ],
+      [
+        "Thần kinh",
+        "The epineurium surrounds the peripheral nerve.",
+        "神経上膜は末梢神経を包む。",
+        "しんけいじょうまくはまっしょうしんけいをつつむ。",
+        "Shinkei jōmaku wa masshō shinkei o tsutsumu.",
+        "Bao ngoài thần kinh bao bọc thần kinh ngoại biên.",
+        "Epinyuriyam paridhiya tantrika ko dhakta hai."
+      ],
+      [
+        "Đau quy chiếu",
+        "Visceral pain may be referred to a distant region.",
+        "内臓痛は離れた部位に関連痛として現れることがある。",
+        "ないぞうつうははなれたぶいにかんれんつうとしてあらわれることがある。",
+        "Naizōtsū wa hanareta bui ni kanrentsū to shite arawareru koto ga aru.",
+        "Đau nội tạng có thể biểu hiện dưới dạng đau quy chiếu ở vùng xa.",
+        "Aantarik angon ka dard door ke kshetra mein mahsoos ho sakta hai."
+      ],
+      [
+        "Đau quy chiếu",
+        "Diaphragmatic irritation may cause referred pain in the shoulder region.",
+        "横隔膜の刺激は肩の関連痛を起こすことがある。",
+        "おうかくまくのしげきはかたのかんれんつうをおこすことがある。",
+        "Ōkakumaku no shigeki wa kata no kanrentsū o okosu koto ga aru.",
+        "Kích thích cơ hoành có thể gây đau quy chiếu vùng vai.",
+        "Dayafram ki jalan kandhe mein referred dard paida kar sakti hai."
+      ],
+      [
+        "Đau quy chiếu",
+        "The ureter is shown together with the kidney in the referred pain diagram.",
+        "関連痛の図では尿管は腎臓とともに示されている。",
+        "かんれんつうのずではにょうかんはじんぞうとともにしめされている。",
+        "Kanrentsū no zu de wa nyōkan wa jinzō to tomo ni shimesarete iru.",
+        "Trong sơ đồ đau quy chiếu, niệu quản được minh họa cùng thận.",
+        "Referred dard ke chitra mein mutravahini ko vrikka ke saath dikhaya gaya hai."
+      ],
+      [
+        "Tuần hoàn",
+        "The right ventricle pumps blood to the lungs.",
+        "右心室は肺に血液を送り出す。",
+        "うしんしつははいにけつえきをおくりだす。",
+        "Ushinshitsu wa hai ni ketsueki o okuridasu.",
+        "Tâm thất phải bơm máu đến phổi.",
+        "Daaya nilay rakt ko phephadon tak pump karta hai."
+      ],
+      [
+        "Tuần hoàn",
+        "The left ventricle pumps blood into the aorta.",
+        "左心室は大動脈に血液を送り出す。",
+        "さしんしつはだいどうみゃくにけつえきをおくりだす。",
+        "Sashinshitsu wa daidōmyaku ni ketsueki o okuridasu.",
+        "Tâm thất trái bơm máu vào động mạch chủ.",
+        "Baaya nilay rakt ko mahadhamani mein pump karta hai."
+      ],
+      [
+        "Tuần hoàn",
+        "Arterioles contribute to vascular resistance.",
+        "細動脈は血管抵抗に寄与する。",
+        "さいどうみゃくはけっかんていこうにきよする。",
+        "Saidōmyaku wa kekkan teikō ni kiyo suru.",
+        "Tiểu động mạch góp phần tạo sức cản mạch máu.",
+        "Laghu dhamaniyan rakt vahika pratirodh mein yogdan deti hain."
+      ],
+      [
+        "Máu",
+        "Plasma contains water, proteins and other solutes.",
+        "血漿には水、タンパク質、その他の溶質が含まれる。",
+        "けっしょうにはみず、たんぱくしつ、そのたのようしつがふくまれる。",
+        "Kesshō ni wa mizu, tanpakushitsu, sonota no yōshitsu ga fukumareru.",
+        "Huyết tương chứa nước, protein và các chất hòa tan khác.",
+        "Rakt plazma mein jal, protin aur anya viley hote hain."
+      ],
+      [
+        "Máu",
+        "Platelets participate in blood clot formation.",
+        "血小板は血栓形成に関与する。",
+        "けっしょうばんはけっせんけいせいにかんよする。",
+        "Kesshōban wa kessen keisei ni kan'yo suru.",
+        "Tiểu cầu tham gia hình thành cục máu đông.",
+        "Platelets rakt ka thakka banane mein bhag lete hain."
+      ],
+      [
+        "Máu",
+        "Neutrophils are a type of white blood cell.",
+        "好中球は白血球の一種である。",
+        "こうちゅうきゅうははっけっきゅうのいっしゅである。",
+        "Kōchūkyū wa hakkekkyū no isshu de aru.",
+        "Bạch cầu trung tính là một loại bạch cầu.",
+        "Nyutrofils shvet rakt koshika ka ek prakar hain."
+      ],
+      [
+        "Thành mạch",
+        "The arterial wall has three principal layers.",
+        "動脈壁は主に三層からなる。",
+        "どうみゃくへきはおもにさんそうからなる。",
+        "Dōmyakuheki wa omo ni sansō kara naru.",
+        "Thành động mạch gồm ba lớp chính.",
+        "Dhamani ki deewar teen mukhya paraton se bani hai."
+      ],
+      [
+        "Thành mạch",
+        "The tunica media contains smooth muscle.",
+        "中膜には平滑筋が含まれる。",
+        "ちゅうまくにはへいかつきんがふくまれる。",
+        "Chūmaku ni wa heikatsukin ga fukumareru.",
+        "Áo giữa chứa cơ trơn.",
+        "Tyunika midiya mein chikni peshi hoti hai."
+      ],
+      [
+        "Thành mạch",
+        "Venous valves help prevent backflow of blood.",
+        "静脈弁は血液の逆流を防ぐ働きをする。",
+        "じょうみゃくべんはけつえきのぎゃくりゅうをふせぐはたらきをする。",
+        "Jōmyakuben wa ketsueki no gyakuryū o fusegu hataraki o suru.",
+        "Van tĩnh mạch góp phần ngăn dòng máu chảy ngược.",
+        "Shira valv rakt ke ulte pravah ko rokne mein madad karte hain."
       ]
     ],
     "notes": [],
@@ -10992,6 +11657,121 @@
         ],
         "regions": [],
         "plate": "BP 11"
+      },
+      {
+        "systems": [
+          "nervous"
+        ],
+        "regions": [],
+        "plate": "BP 12"
+      },
+      {
+        "systems": [
+          "nervous"
+        ],
+        "regions": [],
+        "plate": "BP 12"
+      },
+      {
+        "systems": [
+          "nervous"
+        ],
+        "regions": [],
+        "plate": "BP 12"
+      },
+      {
+        "systems": [
+          "nervous"
+        ],
+        "regions": [],
+        "plate": "BP 13"
+      },
+      {
+        "systems": [
+          "nervous"
+        ],
+        "regions": [
+          "thorax",
+          "upper"
+        ],
+        "plate": "BP 13"
+      },
+      {
+        "systems": [
+          "nervous",
+          "urinary"
+        ],
+        "regions": [
+          "abdomen"
+        ],
+        "plate": "BP 13"
+      },
+      {
+        "systems": [
+          "circulatory"
+        ],
+        "regions": [
+          "thorax"
+        ],
+        "plate": "BP 14"
+      },
+      {
+        "systems": [
+          "circulatory"
+        ],
+        "regions": [
+          "thorax"
+        ],
+        "plate": "BP 14"
+      },
+      {
+        "systems": [
+          "circulatory"
+        ],
+        "regions": [],
+        "plate": "BP 14"
+      },
+      {
+        "systems": [
+          "circulatory"
+        ],
+        "regions": [],
+        "plate": "BP 15"
+      },
+      {
+        "systems": [
+          "circulatory"
+        ],
+        "regions": [],
+        "plate": "BP 15"
+      },
+      {
+        "systems": [
+          "circulatory"
+        ],
+        "regions": [],
+        "plate": "BP 15"
+      },
+      {
+        "systems": [
+          "circulatory"
+        ],
+        "regions": [],
+        "plate": "BP 16"
+      },
+      {
+        "systems": [
+          "circulatory"
+        ],
+        "regions": [],
+        "plate": "BP 16"
+      },
+      {
+        "systems": [
+          "circulatory"
+        ],
+        "regions": [],
+        "plate": "BP 16"
       }
     ]
   },
@@ -23324,6 +24104,2579 @@
       "translationStatus": "draft",
       "issues": [
         "Các chú thích dài ánh xạ tới cấu trúc chính. Tế bào vệ tinh hạch phân biệt với tế bào vệ tinh cơ ở BP 8."
+      ]
+    },
+    "notePolicy": "anatomy-only-v1"
+  },
+  {
+    "id": "netterbp12",
+    "label": "BP 12 · Cấu tạo thần kinh ngoại biên",
+    "title": "Cấu tạo thần kinh ngoại biên",
+    "desc": "Bonus Plate BP 12 · PDF 51",
+    "groups": [
+      {
+        "id": "netterbp12-0",
+        "title": "Các bao thần kinh, bó sợi và cấu trúc myelin",
+        "headers": [
+          "English",
+          "Kanji / Kana",
+          "Hiragana",
+          "Romaji",
+          "Korean (Hangul)",
+          "Korean Romanization",
+          "Chinese (Hanzi)",
+          "Pinyin",
+          "Hán Việt",
+          "Hindi (Latin)"
+        ],
+        "rows": [
+          [
+            "Longitudinal vessels",
+            "縦走血管",
+            "じゅうそうけっかん",
+            "Jūsō kekkan",
+            "세로주행혈관",
+            "sero juhaeng hyeolgwan",
+            "纵行血管",
+            "zòng xíng xuè guǎn",
+            "tung hành huyết quản",
+            "anudairghya rakt vahikayen"
+          ],
+          [
+            "Outer epineurium",
+            "外側神経上膜",
+            "がいそくしんけいじょうまく",
+            "Gaisoku shinkei jōmaku",
+            "바깥신경바깥막",
+            "bakkat singyeong bakkatmak",
+            "外层神经外膜",
+            "wài céng shén jīng wài mó",
+            "ngoại tằng thần kinh ngoại mạc",
+            "bahari epinyuriyam"
+          ],
+          [
+            "Inner epineurium",
+            "内側神経上膜",
+            "ないそくしんけいじょうまく",
+            "Naisoku shinkei jōmaku",
+            "속신경바깥막",
+            "sok singyeong bakkatmak",
+            "内层神经外膜",
+            "nèi céng shén jīng wài mó",
+            "nội tằng thần kinh ngoại mạc",
+            "antarl epinyuriyam"
+          ],
+          [
+            "Nerve fascicle",
+            "神経束",
+            "しんけいそく",
+            "Shinkeisoku",
+            "신경다발",
+            "singyeongdabal",
+            "神经束",
+            "shén jīng shù",
+            "thần kinh thúc",
+            "tantrika guchchha"
+          ],
+          [
+            "Perineurium",
+            "神経周膜",
+            "しんけいしゅうまく",
+            "Shinkei shūmaku",
+            "신경다발막",
+            "singyeongdabalmak",
+            "神经束膜",
+            "shén jīng shù mó",
+            "thần kinh thúc mạc",
+            "perinyuriyam"
+          ],
+          [
+            "Endoneurium",
+            "神経内膜",
+            "しんけいないまく",
+            "Shinkei naimaku",
+            "신경속막",
+            "singyeongsongmak",
+            "神经内膜",
+            "shén jīng nèi mó",
+            "thần kinh nội mạc",
+            "endonyuriyam"
+          ],
+          [
+            "Oligodendrocyte cell body",
+            "希突起膠細胞の細胞体",
+            "きとっきこうさいぼうのさいぼうたい",
+            "Kitokki kōsaibō no saibōtai",
+            "희소돌기아교세포의 세포체",
+            "huisodolgiagyosepoui sepoche",
+            "少突胶质细胞胞体",
+            "shǎo tū jiāo zhì xì bāo bāo tǐ",
+            "thiểu đột giao chất tế bào bào thể",
+            "oligodendrosait ka koshika sharir"
+          ],
+          [
+            "Oligodendrocyte cytoplasm",
+            "希突起膠細胞の細胞質",
+            "きとっきこうさいぼうのさいぼうしつ",
+            "Kitokki kōsaibō no saibōshitsu",
+            "희소돌기아교세포의 세포질",
+            "huisodolgiagyosepoui sepojil",
+            "少突胶质细胞细胞质",
+            "shǎo tū jiāo zhì xì bāo xì bāo zhì",
+            "thiểu đột giao chất tế bào tế bào chất",
+            "oligodendrosait ka koshikadravya"
+          ]
+        ],
+        "classification": [
+          {
+            "systems": [
+              "circulatory",
+              "nervous"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "nervous"
+            ],
+            "regions": []
+          }
+        ],
+        "multilingual": true,
+        "koStatus": "draft",
+        "hiStatus": "draft_mixed_loanwords",
+        "hvStatus": "draft_reading_from_hanzi"
+      }
+    ],
+    "linkedRows": [
+      {
+        "group": "kanji-1",
+        "key": "kanji-1-1",
+        "classification": {
+          "systems": [
+            "nervous"
+          ],
+          "regions": []
+        },
+        "sourceLabel": "Nerve fibers"
+      },
+      {
+        "group": "netterbp11-0",
+        "key": "netterbp11-0-15",
+        "classification": {
+          "systems": [
+            "nervous"
+          ],
+          "regions": []
+        },
+        "sourceLabel": "Cell membrane of myelinated axon"
+      },
+      {
+        "group": "netterbp11-0",
+        "key": "netterbp11-0-16",
+        "classification": {
+          "systems": [],
+          "regions": []
+        },
+        "sourceLabel": "Mitochondrion in cytoplasm of neuronal axon"
+      },
+      {
+        "group": "netterbp11-0",
+        "key": "netterbp11-0-8",
+        "classification": {
+          "systems": [
+            "nervous"
+          ],
+          "regions": []
+        },
+        "sourceLabel": "Node of Ranvier"
+      },
+      {
+        "group": "vocab-0",
+        "key": "vocab-0-94",
+        "classification": {
+          "systems": [
+            "nervous"
+          ],
+          "regions": []
+        },
+        "sourceLabel": "Fused layers of cell membrane of oligodendrocyte wrapped around axon of a myelinated neuron of central nervous system"
+      }
+    ],
+    "notes": [
+      "Thần kinh ngoại biên gồm các bó sợi thần kinh, với bao ngoài, bao bó và bao trong thần kinh.",
+      "Hình bên phải minh họa myelin do oligodendrocyte tạo ở hệ trung ương; tế bào Schwann giữ vai trò tương ứng ở ngoại biên.",
+      "Eo Ranvier là nơi gián đoạn bao myelin giữa các đoạn."
+    ],
+    "source": {
+      "edition": "Netter 7e (2019)",
+      "pdfPage": 51,
+      "plate": "BP 12",
+      "sourceLabels": 14,
+      "labelOccurrences": 15,
+      "uniqueMappedTerms": 13,
+      "importedRows": 8,
+      "linkedRows": 5,
+      "labelMap": [
+        {
+          "label": "Longitudinal vessels",
+          "key": "netterbp12-0-0",
+          "kind": "new"
+        },
+        {
+          "label": "Outer epineurium",
+          "key": "netterbp12-0-1",
+          "kind": "new"
+        },
+        {
+          "label": "Inner epineurium",
+          "key": "netterbp12-0-2",
+          "kind": "new"
+        },
+        {
+          "label": "Fascicle",
+          "key": "netterbp12-0-3",
+          "kind": "new"
+        },
+        {
+          "label": "Nerve fiber bundles",
+          "key": "netterbp12-0-3",
+          "kind": "repeated_or_contextual"
+        },
+        {
+          "label": "Fascicle",
+          "key": "netterbp12-0-3",
+          "kind": "repeated_or_contextual"
+        },
+        {
+          "label": "Perineurium",
+          "key": "netterbp12-0-4",
+          "kind": "new"
+        },
+        {
+          "label": "Nerve fibers",
+          "key": "kanji-1-1",
+          "kind": "linked"
+        },
+        {
+          "label": "Endoneurium",
+          "key": "netterbp12-0-5",
+          "kind": "new"
+        },
+        {
+          "label": "Cell body of an oligodendrocyte (neurilemmal cells play similar role in peripheral nervous system)",
+          "key": "netterbp12-0-6",
+          "kind": "new"
+        },
+        {
+          "label": "Cell membrane of myelinated axon",
+          "key": "netterbp11-0-15",
+          "kind": "linked"
+        },
+        {
+          "label": "Mitochondrion in cytoplasm of neuronal axon",
+          "key": "netterbp11-0-16",
+          "kind": "linked"
+        },
+        {
+          "label": "Node of Ranvier",
+          "key": "netterbp11-0-8",
+          "kind": "linked"
+        },
+        {
+          "label": "Minute masses of cytoplasm trapped between fused layers of cell membrane of oligodendrocyte",
+          "key": "netterbp12-0-7",
+          "kind": "new"
+        },
+        {
+          "label": "Fused layers of cell membrane of oligodendrocyte wrapped around axon of a myelinated neuron of central nervous system",
+          "key": "vocab-0-94",
+          "kind": "linked"
+        }
+      ],
+      "translationStatus": "draft",
+      "issues": [
+        "Phân biệt hình cấu trúc ngoại biên với hình tế bào tạo myelin trung ương. Chú thích dài được ánh xạ tới thuật ngữ chính."
+      ],
+      "sourceAnnotations": [
+        {
+          "label": "Oligodendrocyte",
+          "summary": "Chú thích phân biệt tế bào tạo myelin ở trung ương và ngoại biên."
+        },
+        {
+          "label": "Myelin sheath",
+          "summary": "Các lớp màng tế bào oligodendrocyte quấn quanh sợi trục; myelin giàu lipid tạo vẻ trắng bóng."
+        }
+      ],
+      "terminologyReferences": [
+        "https://webview.isho.jp/journal/detail/abs/10.11477/mf.1552103886"
+      ]
+    },
+    "notePolicy": "anatomy-only-v1"
+  },
+  {
+    "id": "netterbp13",
+    "label": "BP 13 · Các vùng đau quy chiếu nội tạng",
+    "title": "Các vùng đau quy chiếu nội tạng",
+    "desc": "Bonus Plate BP 13 · PDF 52",
+    "groups": [
+      {
+        "id": "netterbp13-0",
+        "title": "Các tạng liên quan đau quy chiếu",
+        "headers": [
+          "English",
+          "Kanji / Kana",
+          "Hiragana",
+          "Romaji",
+          "Korean (Hangul)",
+          "Korean Romanization",
+          "Chinese (Hanzi)",
+          "Pinyin",
+          "Hán Việt",
+          "Hindi (Latin)"
+        ],
+        "rows": [
+          [
+            "Duodenum",
+            "十二指腸",
+            "じゅうにしちょう",
+            "Jūnishichō",
+            "샘창자",
+            "saemchangja",
+            "十二指肠",
+            "shí èr zhǐ cháng",
+            "thập nhị chỉ trường",
+            "grahani"
+          ],
+          [
+            "Head of pancreas",
+            "膵頭",
+            "すいとう",
+            "Suitō",
+            "이자머리",
+            "ijameori",
+            "胰头",
+            "yí tóu",
+            "di đầu",
+            "agnyashaya ka sir"
+          ],
+          [
+            "Ureter",
+            "尿管",
+            "にょうかん",
+            "Nyōkan",
+            "요관",
+            "yogwan",
+            "输尿管",
+            "shū niào guǎn",
+            "thâu niệu quản",
+            "mutravahini"
+          ],
+          [
+            "Cecum",
+            "盲腸",
+            "もうちょう",
+            "Mōchō",
+            "막창자",
+            "makchangja",
+            "盲肠",
+            "máng cháng",
+            "manh trường",
+            "sikam"
+          ],
+          [
+            "Ascending colon",
+            "上行結腸",
+            "じょうこうけっちょう",
+            "Jōkō ketchō",
+            "오름잘록창자",
+            "oreumjallokchangja",
+            "升结肠",
+            "shēng jié cháng",
+            "thăng kết trường",
+            "aarohi kolon"
+          ],
+          [
+            "Sigmoid colon",
+            "S状結腸",
+            "えすじょうけっちょう",
+            "Esujō ketchō",
+            "구불잘록창자",
+            "gubuljallokchangja",
+            "乙状结肠",
+            "yǐ zhuàng jié cháng",
+            "ất trạng kết trường",
+            "sigmoid kolon"
+          ]
+        ],
+        "classification": [
+          {
+            "systems": [
+              "digestive"
+            ],
+            "regions": [
+              "abdomen"
+            ]
+          },
+          {
+            "systems": [
+              "digestive"
+            ],
+            "regions": [
+              "abdomen"
+            ]
+          },
+          {
+            "systems": [
+              "urinary"
+            ],
+            "regions": [
+              "abdomen"
+            ]
+          },
+          {
+            "systems": [
+              "digestive"
+            ],
+            "regions": [
+              "abdomen"
+            ]
+          },
+          {
+            "systems": [
+              "digestive"
+            ],
+            "regions": [
+              "abdomen"
+            ]
+          },
+          {
+            "systems": [
+              "digestive"
+            ],
+            "regions": [
+              "abdomen"
+            ]
+          }
+        ],
+        "multilingual": true,
+        "koStatus": "draft",
+        "hiStatus": "draft_mixed_loanwords",
+        "hvStatus": "draft_reading_from_hanzi"
+      }
+    ],
+    "linkedRows": [
+      {
+        "group": "vocab-0",
+        "key": "vocab-0-78",
+        "classification": {
+          "systems": [
+            "digestive"
+          ],
+          "regions": [
+            "abdomen"
+          ]
+        },
+        "sourceLabel": "Liver, gallbladder, and duodenum (irritation of respiratory diaphragm)"
+      },
+      {
+        "group": "vocab-0",
+        "key": "vocab-0-81",
+        "classification": {
+          "systems": [
+            "digestive"
+          ],
+          "regions": [
+            "abdomen"
+          ]
+        },
+        "sourceLabel": "Liver, gallbladder, and duodenum (irritation of respiratory diaphragm)"
+      },
+      {
+        "group": "vocab-0",
+        "key": "vocab-0-55",
+        "classification": {
+          "systems": [
+            "muscular",
+            "respiratory"
+          ],
+          "regions": [
+            "thorax",
+            "abdomen"
+          ]
+        },
+        "sourceLabel": "Liver, gallbladder, and duodenum (irritation of respiratory diaphragm)"
+      },
+      {
+        "group": "vocab-0",
+        "key": "vocab-0-82",
+        "classification": {
+          "systems": [
+            "digestive"
+          ],
+          "regions": [
+            "abdomen"
+          ]
+        },
+        "sourceLabel": "Stomach"
+      },
+      {
+        "group": "vocab-0",
+        "key": "vocab-0-37",
+        "classification": {
+          "systems": [
+            "circulatory"
+          ],
+          "regions": [
+            "abdomen"
+          ]
+        },
+        "sourceLabel": "Spleen"
+      },
+      {
+        "group": "vocab-0",
+        "key": "vocab-0-83",
+        "classification": {
+          "systems": [
+            "digestive"
+          ],
+          "regions": [
+            "abdomen"
+          ]
+        },
+        "sourceLabel": "Small intestine"
+      },
+      {
+        "group": "vocab-0",
+        "key": "vocab-0-90",
+        "classification": {
+          "systems": [
+            "urinary"
+          ],
+          "regions": [
+            "abdomen"
+          ]
+        },
+        "sourceLabel": "Kidney and ureter"
+      }
+    ],
+    "notes": [
+      "Hình minh họa các vùng đau quy chiếu ở mặt trước và mặt sau cơ thể.",
+      "Kích thích cơ hoành liên quan gan, túi mật và tá tràng có thể gây đau quy chiếu vùng vai như hình.",
+      "Bản đồ đau quy chiếu có giá trị định hướng, không đủ để xác định nguyên nhân đau."
+    ],
+    "source": {
+      "edition": "Netter 7e (2019)",
+      "pdfPage": 52,
+      "plate": "BP 13",
+      "sourceLabels": 10,
+      "labelOccurrences": 18,
+      "uniqueMappedTerms": 13,
+      "importedRows": 6,
+      "linkedRows": 7,
+      "labelMap": [
+        {
+          "label": "Liver, gallbladder, and duodenum (irritation of respiratory diaphragm)",
+          "key": "vocab-0-78",
+          "kind": "linked"
+        },
+        {
+          "label": "Liver, gallbladder, and duodenum (irritation of respiratory diaphragm)",
+          "key": "vocab-0-81",
+          "kind": "linked"
+        },
+        {
+          "label": "Liver, gallbladder, and duodenum (irritation of respiratory diaphragm)",
+          "key": "netterbp13-0-0",
+          "kind": "new"
+        },
+        {
+          "label": "Liver, gallbladder, and duodenum (irritation of respiratory diaphragm)",
+          "key": "vocab-0-55",
+          "kind": "linked"
+        },
+        {
+          "label": "Duodenum, head of pancreas",
+          "key": "netterbp13-0-0",
+          "kind": "repeated_or_contextual"
+        },
+        {
+          "label": "Duodenum, head of pancreas",
+          "key": "netterbp13-0-1",
+          "kind": "new"
+        },
+        {
+          "label": "Gallbladder",
+          "key": "vocab-0-81",
+          "kind": "repeated_or_contextual"
+        },
+        {
+          "label": "Liver",
+          "key": "vocab-0-78",
+          "kind": "repeated_or_contextual"
+        },
+        {
+          "label": "Stomach",
+          "key": "vocab-0-82",
+          "kind": "linked"
+        },
+        {
+          "label": "Spleen",
+          "key": "vocab-0-37",
+          "kind": "linked"
+        },
+        {
+          "label": "Small intestine",
+          "key": "vocab-0-83",
+          "kind": "linked"
+        },
+        {
+          "label": "Kidney and ureter",
+          "key": "vocab-0-90",
+          "kind": "linked"
+        },
+        {
+          "label": "Kidney and ureter",
+          "key": "netterbp13-0-2",
+          "kind": "new"
+        },
+        {
+          "label": "Cecum and ascending colon",
+          "key": "netterbp13-0-3",
+          "kind": "new"
+        },
+        {
+          "label": "Cecum and ascending colon",
+          "key": "netterbp13-0-4",
+          "kind": "new"
+        },
+        {
+          "label": "Sigmoid colon",
+          "key": "netterbp13-0-5",
+          "kind": "new"
+        },
+        {
+          "label": "Gallbladder",
+          "key": "vocab-0-81",
+          "kind": "repeated_or_contextual"
+        },
+        {
+          "label": "Liver",
+          "key": "vocab-0-78",
+          "kind": "repeated_or_contextual"
+        }
+      ],
+      "translationStatus": "draft",
+      "issues": [
+        "Phân vùng từ điển theo vị trí giải phẫu của tạng, không gán vùng đau quy chiếu làm vị trí của tạng."
+      ],
+      "sourceAnnotations": [
+        {
+          "label": "Pain distribution",
+          "summary": "Bản đồ vùng đau được biểu diễn trên mặt trước và sau; không thể chuyển màu vùng đau thành tỷ lệ hoặc tọa độ nếu không có đo đạc."
+        }
+      ]
+    },
+    "notePolicy": "anatomy-only-v1"
+  },
+  {
+    "id": "netterbp14",
+    "label": "BP 14 · Tổ chức chung hệ tuần hoàn",
+    "title": "Tổ chức chung hệ tuần hoàn",
+    "desc": "Bonus Plate BP 14 · PDF 53",
+    "groups": [
+      {
+        "id": "netterbp14-0",
+        "title": "Thành phần tuần hoàn và huyết động",
+        "headers": [
+          "English",
+          "Kanji / Kana",
+          "Hiragana",
+          "Romaji",
+          "Korean (Hangul)",
+          "Korean Romanization",
+          "Chinese (Hanzi)",
+          "Pinyin",
+          "Hán Việt",
+          "Hindi (Latin)"
+        ],
+        "rows": [
+          [
+            "Volume distribution",
+            "血液量分布",
+            "けつえきりょうぶんぷ",
+            "Ketsuekiryō bunpu",
+            "혈액량분포",
+            "hyeoraengnyangbunpo",
+            "血容量分布",
+            "xuè róng liàng fēn bù",
+            "huyết dung lượng phân bố",
+            "rakt aayatan vitaran"
+          ],
+          [
+            "Lungs",
+            "肺",
+            "はい",
+            "Hai",
+            "허파",
+            "heopa",
+            "肺",
+            "fèi",
+            "phế",
+            "phephade"
+          ],
+          [
+            "Small arteries",
+            "小動脈",
+            "しょうどうみゃく",
+            "Shōdōmyaku",
+            "작은동맥",
+            "jageundongmaek",
+            "小动脉",
+            "xiǎo dòng mài",
+            "tiểu động mạch",
+            "chhoti dhamaniyan"
+          ],
+          [
+            "Arterioles",
+            "細動脈",
+            "さいどうみゃく",
+            "Saidōmyaku",
+            "세동맥",
+            "sedongmaek",
+            "微动脉",
+            "wēi dòng mài",
+            "vi động mạch",
+            "laghu dhamaniyan"
+          ],
+          [
+            "Heart in diastole",
+            "拡張期の心臓",
+            "かくちょうきのしんぞう",
+            "Kakuchōki no shinzō",
+            "이완기의 심장",
+            "iwangui simjang",
+            "舒张期心脏",
+            "shū zhāng qī xīn zàng",
+            "thư trương kỳ tâm tạng",
+            "dayastol mein hriday"
+          ],
+          [
+            "Large arteries",
+            "大動脈（大型）",
+            "だいどうみゃく（おおがた）",
+            "Daidōmyaku (ōgata)",
+            "큰동맥",
+            "keundongmaek",
+            "大动脉",
+            "dà dòng mài",
+            "đại động mạch",
+            "badi dhamaniyan"
+          ],
+          [
+            "Distribution of vascular resistance",
+            "血管抵抗の分布",
+            "けっかんていこうのぶんぷ",
+            "Kekkan teikō no bunpu",
+            "혈관저항분포",
+            "hyeolgwanjeohangbunpo",
+            "血管阻力分布",
+            "xuè guǎn zǔ lì fēn bù",
+            "huyết quản trở lực phân bố",
+            "rakt vahika pratirodh vitaran"
+          ],
+          [
+            "Pulmonary arterial pressure",
+            "肺動脈圧",
+            "はいどうみゃくあつ",
+            "Hai dōmyakuatsu",
+            "폐동맥압",
+            "pyedongmaegap",
+            "肺动脉压",
+            "fèi dòng mài yā",
+            "phế động mạch áp",
+            "phuphphusiya dhamani daab"
+          ],
+          [
+            "Left atrium",
+            "左心房",
+            "さしんぼう",
+            "Sashinbō",
+            "왼심방",
+            "oensimbang",
+            "左心房",
+            "zuǒ xīn fáng",
+            "tả tâm phòng",
+            "baaya aalind"
+          ],
+          [
+            "Right atrium",
+            "右心房",
+            "うしんぼう",
+            "Ushinbō",
+            "오른심방",
+            "oreunsimbang",
+            "右心房",
+            "yòu xīn fáng",
+            "hữu tâm phòng",
+            "daaya aalind"
+          ],
+          [
+            "Left ventricle",
+            "左心室",
+            "さしんしつ",
+            "Sashinshitsu",
+            "왼심실",
+            "oensimsil",
+            "左心室",
+            "zuǒ xīn shì",
+            "tả tâm thất",
+            "baaya nilay"
+          ],
+          [
+            "Right ventricle",
+            "右心室",
+            "うしんしつ",
+            "Ushinshitsu",
+            "오른심실",
+            "oreunsimsil",
+            "右心室",
+            "yòu xīn shì",
+            "hữu tâm thất",
+            "daaya nilay"
+          ],
+          [
+            "Aortic pressure",
+            "大動脈圧",
+            "だいどうみゃくあつ",
+            "Daidōmyakuatsu",
+            "대동맥압",
+            "daedongmaegap",
+            "主动脉压",
+            "zhǔ dòng mài yā",
+            "chủ động mạch áp",
+            "mahadhamani daab"
+          ],
+          [
+            "Coronary circulation",
+            "冠循環",
+            "かんじゅんかん",
+            "Kanjunkan",
+            "관상순환",
+            "gwansangsunhwan",
+            "冠状循环",
+            "guān zhuàng xún huán",
+            "quan trạng tuần hoàn",
+            "koronari parisanchran"
+          ],
+          [
+            "Low-pressure system",
+            "低圧系",
+            "ていあつけい",
+            "Teiatsukei",
+            "저압계",
+            "jeoapgye",
+            "低压系统",
+            "dī yā xì tǒng",
+            "đê áp hệ thống",
+            "nimna daab tantra"
+          ],
+          [
+            "High-pressure system",
+            "高圧系",
+            "こうあつけい",
+            "Kōatsukei",
+            "고압계",
+            "goapgye",
+            "高压系统",
+            "gāo yā xì tǒng",
+            "cao áp hệ thống",
+            "uchch daab tantra"
+          ],
+          [
+            "Blood flow per minute",
+            "毎分血流量",
+            "まいふんけつりゅうりょう",
+            "Maifun ketsuryūryō",
+            "분당혈류량",
+            "bundanghyeollyuryang",
+            "每分钟血流量",
+            "měi fēn zhōng xuè liú liàng",
+            "mỗi phân chung huyết lưu lượng",
+            "prati minat rakt pravah"
+          ],
+          [
+            "Oxygen consumption per minute",
+            "毎分酸素消費量",
+            "まいふんさんそしょうひりょう",
+            "Maifun sanso shōhiryō",
+            "분당산소소비량",
+            "bundangsansosobiryang",
+            "每分钟耗氧量",
+            "měi fēn zhōng hào yǎng liàng",
+            "mỗi phân chung háo dưỡng lượng",
+            "prati minat oksijan khapat"
+          ]
+        ],
+        "classification": [
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "respiratory"
+            ],
+            "regions": [
+              "thorax"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "thorax"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "thorax"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "thorax"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "thorax"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "thorax"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "thorax"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "thorax"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "thorax"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": []
+          }
+        ],
+        "multilingual": true,
+        "koStatus": "draft",
+        "hiStatus": "draft_mixed_loanwords",
+        "hvStatus": "draft_reading_from_hanzi"
+      }
+    ],
+    "linkedRows": [
+      {
+        "group": "vocab-0",
+        "key": "vocab-0-2",
+        "classification": {
+          "systems": [
+            "circulatory"
+          ],
+          "regions": []
+        },
+        "sourceLabel": "Veins (64%)"
+      },
+      {
+        "group": "vocab-0",
+        "key": "vocab-0-69",
+        "classification": {
+          "systems": [
+            "circulatory"
+          ],
+          "regions": []
+        },
+        "sourceLabel": "Capillaries (5%)"
+      },
+      {
+        "group": "vocab-0",
+        "key": "vocab-0-25",
+        "classification": {
+          "systems": [
+            "nervous",
+            "circulatory"
+          ],
+          "regions": [
+            "head"
+          ]
+        },
+        "sourceLabel": "Brain"
+      },
+      {
+        "group": "vocab-0",
+        "key": "vocab-0-78",
+        "classification": {
+          "systems": [
+            "digestive",
+            "circulatory"
+          ],
+          "regions": [
+            "abdomen"
+          ]
+        },
+        "sourceLabel": "Liver and gastrointestinal tract"
+      },
+      {
+        "group": "netterbp10-0",
+        "key": "netterbp10-0-8",
+        "classification": {
+          "systems": [
+            "digestive",
+            "circulatory"
+          ],
+          "regions": [
+            "head",
+            "thorax",
+            "abdomen"
+          ]
+        },
+        "sourceLabel": "Liver and gastrointestinal tract"
+      },
+      {
+        "group": "vocab-0",
+        "key": "vocab-0-29",
+        "classification": {
+          "systems": [
+            "muscular",
+            "circulatory"
+          ],
+          "regions": []
+        },
+        "sourceLabel": "Skeletal muscle"
+      },
+      {
+        "group": "vocab-0",
+        "key": "vocab-0-90",
+        "classification": {
+          "systems": [
+            "urinary",
+            "circulatory"
+          ],
+          "regions": [
+            "abdomen"
+          ]
+        },
+        "sourceLabel": "Kidney"
+      },
+      {
+        "group": "vocab-0",
+        "key": "vocab-0-10",
+        "classification": {
+          "systems": [
+            "sensory",
+            "circulatory"
+          ],
+          "regions": []
+        },
+        "sourceLabel": "Skin and other organs"
+      }
+    ],
+    "notes": [
+      "Hình phân biệt hệ áp lực thấp có chức năng dự trữ với hệ áp lực cao có chức năng cấp máu.",
+      "Sơ đồ cho thấy tuần hoàn phổi và tuần hoàn hệ thống qua bốn buồng tim.",
+      "Các tỷ lệ và áp lực được ghi riêng đúng theo hình, không coi là hằng số sinh lý chung."
+    ],
+    "source": {
+      "edition": "Netter 7e (2019)",
+      "pdfPage": 53,
+      "plate": "BP 14",
+      "sourceLabels": 29,
+      "labelOccurrences": 32,
+      "uniqueMappedTerms": 26,
+      "importedRows": 18,
+      "linkedRows": 8,
+      "labelMap": [
+        {
+          "label": "Volume distribution",
+          "key": "netterbp14-0-0",
+          "kind": "new"
+        },
+        {
+          "label": "Lungs (9%)",
+          "key": "netterbp14-0-1",
+          "kind": "new"
+        },
+        {
+          "label": "Veins (64%)",
+          "key": "vocab-0-2",
+          "kind": "linked"
+        },
+        {
+          "label": "Small arteries and arterioles (8%)",
+          "key": "netterbp14-0-2",
+          "kind": "new"
+        },
+        {
+          "label": "Small arteries and arterioles (8%)",
+          "key": "netterbp14-0-3",
+          "kind": "new"
+        },
+        {
+          "label": "Capillaries (5%)",
+          "key": "vocab-0-69",
+          "kind": "linked"
+        },
+        {
+          "label": "Heart in diastole (7%)",
+          "key": "netterbp14-0-4",
+          "kind": "new"
+        },
+        {
+          "label": "Large arteries (7%)",
+          "key": "netterbp14-0-5",
+          "kind": "new"
+        },
+        {
+          "label": "Distribution of vascular resistance",
+          "key": "netterbp14-0-6",
+          "kind": "new"
+        },
+        {
+          "label": "Small arteries and arterioles (47%)",
+          "key": "netterbp14-0-2",
+          "kind": "repeated_or_contextual"
+        },
+        {
+          "label": "Small arteries and arterioles (47%)",
+          "key": "netterbp14-0-3",
+          "kind": "repeated_or_contextual"
+        },
+        {
+          "label": "Veins (7%)",
+          "key": "vocab-0-2",
+          "kind": "repeated_or_contextual"
+        },
+        {
+          "label": "Capillaries (27%)",
+          "key": "vocab-0-69",
+          "kind": "repeated_or_contextual"
+        },
+        {
+          "label": "Large arteries (19%)",
+          "key": "netterbp14-0-5",
+          "kind": "repeated_or_contextual"
+        },
+        {
+          "label": "Brain",
+          "key": "vocab-0-25",
+          "kind": "linked"
+        },
+        {
+          "label": "Lungs",
+          "key": "netterbp14-0-1",
+          "kind": "repeated_or_contextual"
+        },
+        {
+          "label": "Pulmonary arterial pressure",
+          "key": "netterbp14-0-7",
+          "kind": "new"
+        },
+        {
+          "label": "LA",
+          "key": "netterbp14-0-8",
+          "kind": "new"
+        },
+        {
+          "label": "RA",
+          "key": "netterbp14-0-9",
+          "kind": "new"
+        },
+        {
+          "label": "LV",
+          "key": "netterbp14-0-10",
+          "kind": "new"
+        },
+        {
+          "label": "RV",
+          "key": "netterbp14-0-11",
+          "kind": "new"
+        },
+        {
+          "label": "Aortic pressure",
+          "key": "netterbp14-0-12",
+          "kind": "new"
+        },
+        {
+          "label": "Coronary circulation",
+          "key": "netterbp14-0-13",
+          "kind": "new"
+        },
+        {
+          "label": "Liver and gastrointestinal tract",
+          "key": "vocab-0-78",
+          "kind": "linked"
+        },
+        {
+          "label": "Liver and gastrointestinal tract",
+          "key": "netterbp10-0-8",
+          "kind": "linked"
+        },
+        {
+          "label": "Low-pressure system",
+          "key": "netterbp14-0-14",
+          "kind": "new"
+        },
+        {
+          "label": "Skeletal muscle",
+          "key": "vocab-0-29",
+          "kind": "linked"
+        },
+        {
+          "label": "High-pressure system",
+          "key": "netterbp14-0-15",
+          "kind": "new"
+        },
+        {
+          "label": "Kidney",
+          "key": "vocab-0-90",
+          "kind": "linked"
+        },
+        {
+          "label": "Skin and other organs",
+          "key": "vocab-0-10",
+          "kind": "linked"
+        },
+        {
+          "label": "Q",
+          "key": "netterbp14-0-16",
+          "kind": "new"
+        },
+        {
+          "label": "VO2",
+          "key": "netterbp14-0-17",
+          "kind": "new"
+        }
+      ],
+      "translationStatus": "draft",
+      "issues": [
+        "Số liệu minh họa huyết động giữ trong sourceAnnotations. Nhãn ghép tách thành các mục riêng; 'other organs' không xác định tạng cụ thể."
+      ],
+      "sourceAnnotations": [
+        {
+          "label": "Volume distribution",
+          "unit": "%",
+          "values": {
+            "Lungs": 9,
+            "Veins": 64,
+            "Small arteries and arterioles": 8,
+            "Capillaries": 5,
+            "Heart in diastole": 7,
+            "Large arteries": 7
+          }
+        },
+        {
+          "label": "Distribution of vascular resistance",
+          "unit": "%",
+          "values": {
+            "Small arteries and arterioles": 47,
+            "Veins": 7,
+            "Capillaries": 27,
+            "Large arteries": 19
+          }
+        },
+        {
+          "label": "Pulmonary arterial pressure",
+          "unit": "mm Hg",
+          "value": "25/10",
+          "mean": 15
+        },
+        {
+          "label": "Aortic pressure",
+          "unit": "mm Hg",
+          "value": "120/80",
+          "mean": 95
+        },
+        {
+          "label": "Regional Q and VO2",
+          "unit": "%",
+          "values": [
+            [
+              "Brain",
+              13,
+              21
+            ],
+            [
+              "Coronary circulation",
+              4,
+              11
+            ],
+            [
+              "Liver and gastrointestinal tract",
+              24,
+              23
+            ],
+            [
+              "Skeletal muscle",
+              21,
+              27
+            ],
+            [
+              "Kidney",
+              20,
+              7
+            ],
+            [
+              "Skin and other organs",
+              18,
+              11
+            ]
+          ],
+          "columns": [
+            "Region",
+            "Q",
+            "VO2"
+          ]
+        },
+        {
+          "label": "Definitions",
+          "summary": "Q: lưu lượng máu mỗi phút; VO2: lượng oxygen sử dụng mỗi phút. Hệ áp lực thấp: dự trữ; hệ áp lực cao: cấp máu."
+        }
+      ]
+    },
+    "notePolicy": "anatomy-only-v1"
+  },
+  {
+    "id": "netterbp15",
+    "label": "BP 15 · Thành phần của máu",
+    "title": "Thành phần của máu",
+    "desc": "Bonus Plate BP 15 · PDF 54",
+    "groups": [
+      {
+        "id": "netterbp15-0",
+        "title": "Huyết tương, tế bào máu và các thành phần hòa tan",
+        "headers": [
+          "English",
+          "Kanji / Kana",
+          "Hiragana",
+          "Romaji",
+          "Korean (Hangul)",
+          "Korean Romanization",
+          "Chinese (Hanzi)",
+          "Pinyin",
+          "Hán Việt",
+          "Hindi (Latin)"
+        ],
+        "rows": [
+          [
+            "Centrifuged blood sample",
+            "遠心分離した血液試料",
+            "えんしんぶんりしたけつえきしりょう",
+            "Enshin bunri shita ketsueki shiryō",
+            "원심분리 혈액 표본",
+            "wonsimbulli hyeoraek pyobon",
+            "离心血样",
+            "lí xīn xuè yàng",
+            "ly tâm huyết dạng",
+            "sentrifyuj kiya rakt namuna"
+          ],
+          [
+            "Plasma",
+            "血漿",
+            "けっしょう",
+            "Kesshō",
+            "혈장",
+            "hyeoljang",
+            "血浆",
+            "xuè jiāng",
+            "huyết tương",
+            "rakt plazma"
+          ],
+          [
+            "Buffy coat",
+            "バフィーコート",
+            "ばふぃーこーと",
+            "Bafī kōto",
+            "백혈구연층",
+            "baekhyeolguyeoncheung",
+            "白膜层",
+            "bái mó céng",
+            "bạch mạc tằng",
+            "bafi kot"
+          ],
+          [
+            "Platelets",
+            "血小板",
+            "けっしょうばん",
+            "Kesshōban",
+            "혈소판",
+            "hyeolsopan",
+            "血小板",
+            "xuè xiǎo bǎn",
+            "huyết tiểu bản",
+            "platelets"
+          ],
+          [
+            "White blood cells",
+            "白血球",
+            "はっけっきゅう",
+            "Hakkekkyū",
+            "백혈구",
+            "baekhyeolgu",
+            "白细胞",
+            "bái xì bāo",
+            "bạch tế bào",
+            "shvet rakt koshikayen"
+          ],
+          [
+            "Neutrophils",
+            "好中球",
+            "こうちゅうきゅう",
+            "Kōchūkyū",
+            "호중구",
+            "hojunggu",
+            "中性粒细胞",
+            "zhōng xìng lì xì bāo",
+            "trung tính lạp tế bào",
+            "nyutrofils"
+          ],
+          [
+            "Basophils",
+            "好塩基球",
+            "こうえんききゅう",
+            "Kōen kikyū",
+            "호염기구",
+            "hoyeomgigu",
+            "嗜碱性粒细胞",
+            "shì jiǎn xìng lì xì bāo",
+            "thị kiềm tính lạp tế bào",
+            "basofils"
+          ],
+          [
+            "Water",
+            "水",
+            "みず",
+            "Mizu",
+            "물",
+            "mul",
+            "水",
+            "shuǐ",
+            "thủy",
+            "jal"
+          ],
+          [
+            "Plasma proteins",
+            "血漿タンパク質",
+            "けっしょうたんぱくしつ",
+            "Kesshō tanpakushitsu",
+            "혈장단백질",
+            "hyeoljangdanbaekjil",
+            "血浆蛋白",
+            "xuè jiāng dàn bái",
+            "huyết tương đản bạch",
+            "plazma protin"
+          ],
+          [
+            "Other solutes",
+            "その他の溶質",
+            "そのたのようしつ",
+            "Sonota no yōshitsu",
+            "기타용질",
+            "gitayongjil",
+            "其他溶质",
+            "qí tā róng zhì",
+            "kỳ tha dung chất",
+            "anya viley"
+          ],
+          [
+            "Albumins",
+            "アルブミン",
+            "あるぶみん",
+            "Arubumin",
+            "알부민",
+            "albumin",
+            "白蛋白",
+            "bái dàn bái",
+            "bạch đản bạch",
+            "albumin"
+          ],
+          [
+            "Globulins",
+            "グロブリン",
+            "ぐろぶりん",
+            "Guroburin",
+            "글로불린",
+            "geullobullin",
+            "球蛋白",
+            "qiú dàn bái",
+            "cầu đản bạch",
+            "globulin"
+          ],
+          [
+            "Fibrinogen",
+            "フィブリノゲン",
+            "ふぃぶりのげん",
+            "Fiburinogen",
+            "피브리노겐",
+            "pibeurinogen",
+            "纤维蛋白原",
+            "xiān wéi dàn bái yuán",
+            "tiêm duy đản bạch nguyên",
+            "faibrinojen"
+          ],
+          [
+            "Regulatory proteins",
+            "調節タンパク質",
+            "ちょうせつたんぱくしつ",
+            "Chōsetsu tanpakushitsu",
+            "조절단백질",
+            "jojeoldanbaekjil",
+            "调节蛋白",
+            "tiáo jié dàn bái",
+            "điều tiết đản bạch",
+            "niyamak protin"
+          ],
+          [
+            "Electrolytes",
+            "電解質",
+            "でんかいしつ",
+            "Denkaishitsu",
+            "전해질",
+            "jeonhaejil",
+            "电解质",
+            "diàn jiě zhì",
+            "điện giải chất",
+            "vidyut apghatya"
+          ],
+          [
+            "Organic nutrients",
+            "有機栄養素",
+            "ゆうきえいようそ",
+            "Yūki eiyōso",
+            "유기영양소",
+            "yugi yeongyangso",
+            "有机营养物质",
+            "yǒu jī yíng yǎng wù zhì",
+            "hữu cơ doanh dưỡng vật chất",
+            "karbanik poshak"
+          ],
+          [
+            "Organic wastes",
+            "有機老廃物",
+            "ゆうきろうはいぶつ",
+            "Yūki rōhaibutsu",
+            "유기노폐물",
+            "yuginopyemul",
+            "有机废物",
+            "yǒu jī fèi wù",
+            "hữu cơ phế vật",
+            "karbanik apashisht"
+          ]
+        ],
+        "classification": [
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": []
+          }
+        ],
+        "multilingual": true,
+        "koStatus": "draft",
+        "hiStatus": "draft_mixed_loanwords",
+        "hvStatus": "draft_reading_from_hanzi"
+      }
+    ],
+    "linkedRows": [
+      {
+        "group": "vocab-0",
+        "key": "vocab-0-70",
+        "classification": {
+          "systems": [
+            "circulatory"
+          ],
+          "regions": []
+        },
+        "sourceLabel": "Red blood cells ~45%"
+      },
+      {
+        "group": "netterbp6-0",
+        "key": "netterbp6-0-6",
+        "classification": {
+          "systems": [
+            "circulatory"
+          ],
+          "regions": []
+        },
+        "sourceLabel": "Monocytes (2-8%)"
+      },
+      {
+        "group": "netterbp6-0",
+        "key": "netterbp6-0-14",
+        "classification": {
+          "systems": [
+            "circulatory"
+          ],
+          "regions": []
+        },
+        "sourceLabel": "Eosinophils (2-4%)"
+      },
+      {
+        "group": "netterbp6-0",
+        "key": "netterbp6-0-5",
+        "classification": {
+          "systems": [
+            "circulatory"
+          ],
+          "regions": []
+        },
+        "sourceLabel": "Lymphocytes (20-30%)"
+      }
+    ],
+    "notes": [
+      "Máu ly tâm được minh họa bằng lớp huyết tương, lớp buffy coat và hồng cầu.",
+      "Hình phân loại bạch cầu và các thành phần huyết tương.",
+      "Tỷ lệ trong hình là số liệu minh họa; tỷ lệ bạch cầu không phải khoảng tham chiếu xét nghiệm áp dụng cho mọi người."
+    ],
+    "source": {
+      "edition": "Netter 7e (2019)",
+      "pdfPage": 54,
+      "plate": "BP 15",
+      "sourceLabels": 22,
+      "labelOccurrences": 22,
+      "uniqueMappedTerms": 21,
+      "importedRows": 17,
+      "linkedRows": 4,
+      "labelMap": [
+        {
+          "label": "Centrifuged blood sample",
+          "key": "netterbp15-0-0",
+          "kind": "new"
+        },
+        {
+          "label": "Plasma ~55%",
+          "key": "netterbp15-0-1",
+          "kind": "new"
+        },
+        {
+          "label": "Buffy coat <1%",
+          "key": "netterbp15-0-2",
+          "kind": "new"
+        },
+        {
+          "label": "Red blood cells ~45%",
+          "key": "vocab-0-70",
+          "kind": "linked"
+        },
+        {
+          "label": "Red blood cells",
+          "key": "vocab-0-70",
+          "kind": "repeated_or_contextual"
+        },
+        {
+          "label": "Platelets",
+          "key": "netterbp15-0-3",
+          "kind": "new"
+        },
+        {
+          "label": "White blood cells",
+          "key": "netterbp15-0-4",
+          "kind": "new"
+        },
+        {
+          "label": "Neutrophils (50-70%)",
+          "key": "netterbp15-0-5",
+          "kind": "new"
+        },
+        {
+          "label": "Monocytes (2-8%)",
+          "key": "netterbp6-0-6",
+          "kind": "linked"
+        },
+        {
+          "label": "Eosinophils (2-4%)",
+          "key": "netterbp6-0-14",
+          "kind": "linked"
+        },
+        {
+          "label": "Lymphocytes (20-30%)",
+          "key": "netterbp6-0-5",
+          "kind": "linked"
+        },
+        {
+          "label": "Basophils (<1%)",
+          "key": "netterbp15-0-6",
+          "kind": "new"
+        },
+        {
+          "label": "Water 92%",
+          "key": "netterbp15-0-7",
+          "kind": "new"
+        },
+        {
+          "label": "Plasma proteins 7%",
+          "key": "netterbp15-0-8",
+          "kind": "new"
+        },
+        {
+          "label": "Other solutes 1%",
+          "key": "netterbp15-0-9",
+          "kind": "new"
+        },
+        {
+          "label": "Albumins 60%",
+          "key": "netterbp15-0-10",
+          "kind": "new"
+        },
+        {
+          "label": "Globulins 35%",
+          "key": "netterbp15-0-11",
+          "kind": "new"
+        },
+        {
+          "label": "Fibrinogen 4%",
+          "key": "netterbp15-0-12",
+          "kind": "new"
+        },
+        {
+          "label": "Regulatory proteins <1%",
+          "key": "netterbp15-0-13",
+          "kind": "new"
+        },
+        {
+          "label": "Electrolytes",
+          "key": "netterbp15-0-14",
+          "kind": "new"
+        },
+        {
+          "label": "Organic nutrients",
+          "key": "netterbp15-0-15",
+          "kind": "new"
+        },
+        {
+          "label": "Organic wastes",
+          "key": "netterbp15-0-16",
+          "kind": "new"
+        }
+      ],
+      "translationStatus": "draft",
+      "issues": [
+        "Tỷ lệ và chức năng các thành phần giữ riêng ở sourceAnnotations, không thay bằng khoảng tham chiếu hiện hành. Các tên hóa sinh là từ vựng bổ trợ, không phải cấu trúc đại thể."
+      ],
+      "sourceAnnotations": [
+        {
+          "label": "Centrifuged blood",
+          "values": {
+            "Plasma": "~55%",
+            "Buffy coat": "<1%",
+            "Red blood cells": "~45%"
+          }
+        },
+        {
+          "label": "Plasma composition",
+          "values": {
+            "Water": "92%",
+            "Plasma proteins": "7%",
+            "Other solutes": "1%"
+          }
+        },
+        {
+          "label": "Plasma proteins",
+          "values": {
+            "Albumins": "60%",
+            "Globulins": "35%",
+            "Fibrinogen": "4%",
+            "Regulatory proteins": "<1%"
+          }
+        },
+        {
+          "label": "White blood cell differential",
+          "values": {
+            "Neutrophils": "50–70%",
+            "Monocytes": "2–8%",
+            "Eosinophils": "2–4%",
+            "Lymphocytes": "20–30%",
+            "Basophils": "<1%"
+          }
+        },
+        {
+          "label": "Water",
+          "summary": "Vận chuyển chất hữu cơ, vô cơ, tế bào, tiểu cầu và nhiệt."
+        },
+        {
+          "label": "Albumins",
+          "summary": "Vận chuyển lipid, hormone steroid; đóng góp lớn vào áp suất thẩm thấu huyết tương."
+        },
+        {
+          "label": "Globulins",
+          "summary": "Vận chuyển ion, hormone, lipid và chức năng miễn dịch."
+        },
+        {
+          "label": "Fibrinogen",
+          "summary": "Thành phần thiết yếu của hệ đông máu."
+        },
+        {
+          "label": "Regulatory proteins",
+          "summary": "Enzyme, hormone, protein đông máu."
+        },
+        {
+          "label": "Platelets",
+          "summary": "Hình thành cục máu đông, sửa chữa mô."
+        },
+        {
+          "label": "Electrolytes",
+          "summary": "Thành phần ion dịch ngoại bào, ví dụ Na+, K+, Cl−."
+        },
+        {
+          "label": "Organic nutrients",
+          "summary": "Tạo ATP, tăng trưởng và duy trì tế bào; ví dụ acid béo, glucose, amino acid."
+        },
+        {
+          "label": "Organic wastes",
+          "summary": "Vận chuyển đến nơi phân giải hoặc bài tiết, ví dụ urea, bilirubin."
+        }
+      ]
+    },
+    "notePolicy": "anatomy-only-v1"
+  },
+  {
+    "id": "netterbp16",
+    "label": "BP 16 · Thành động mạch",
+    "title": "Thành động mạch",
+    "desc": "Bonus Plate BP 16 · PDF 55",
+    "groups": [
+      {
+        "id": "netterbp16-0",
+        "title": "Các lớp thành mạch và thành phần mô học",
+        "headers": [
+          "English",
+          "Kanji / Kana",
+          "Hiragana",
+          "Romaji",
+          "Korean (Hangul)",
+          "Korean Romanization",
+          "Chinese (Hanzi)",
+          "Pinyin",
+          "Hán Việt",
+          "Hindi (Latin)"
+        ],
+        "rows": [
+          [
+            "Avascular zone",
+            "無血管領域",
+            "むけっかんりょういき",
+            "Mukekkan ryōiki",
+            "무혈관영역",
+            "muhyeolgwan yeongyeok",
+            "无血管区",
+            "wú xuè guǎn qū",
+            "vô huyết quản khu",
+            "rakt vahika rahit kshetra"
+          ],
+          [
+            "Vascular zone",
+            "血管領域",
+            "けっかんりょういき",
+            "Kekkan ryōiki",
+            "혈관영역",
+            "hyeolgwan yeongyeok",
+            "血管区",
+            "xuè guǎn qū",
+            "huyết quản khu",
+            "rakt vahika yukt kshetra"
+          ],
+          [
+            "Endothelium",
+            "内皮",
+            "ないひ",
+            "Naihi",
+            "내피",
+            "naepi",
+            "内皮",
+            "nèi pí",
+            "nội bì",
+            "endotheliyam"
+          ],
+          [
+            "Desmosome",
+            "デスモソーム",
+            "ですもそーむ",
+            "Desumosōmu",
+            "데스모솜",
+            "deseumosom",
+            "桥粒",
+            "qiáo lì",
+            "kiều lạp",
+            "dezmosom"
+          ],
+          [
+            "Smooth muscle cell",
+            "平滑筋細胞",
+            "へいかつきんさいぼう",
+            "Heikatsukin saibō",
+            "민무늬근육세포",
+            "minmunuigeunyuksepo",
+            "平滑肌细胞",
+            "píng huá jī xì bāo",
+            "bình hoạt cơ tế bào",
+            "chikni peshi koshika"
+          ],
+          [
+            "Tunica intima",
+            "内膜",
+            "ないまく",
+            "Naimaku",
+            "속막",
+            "songmak",
+            "内膜",
+            "nèi mó",
+            "nội mạc",
+            "tyunika intima"
+          ],
+          [
+            "Lamina propria",
+            "固有層",
+            "こゆうそう",
+            "Koyūsō",
+            "고유층",
+            "goyucheung",
+            "固有层",
+            "gù yǒu céng",
+            "cố hữu tằng",
+            "lamina propriya"
+          ],
+          [
+            "Collagen",
+            "膠原",
+            "こうげん",
+            "Kōgen",
+            "아교질",
+            "agyojil",
+            "胶原",
+            "jiāo yuán",
+            "giao nguyên",
+            "kolajen"
+          ],
+          [
+            "Matrix",
+            "基質",
+            "きしつ",
+            "Kishitsu",
+            "기질",
+            "gijil",
+            "基质",
+            "jī zhì",
+            "cơ chất",
+            "matriks"
+          ],
+          [
+            "Internal elastic membrane",
+            "内弾性板",
+            "ないだんせいばん",
+            "Naidanseiban",
+            "속탄력판",
+            "soktallyeokpan",
+            "内弹性膜",
+            "nèi tán xìng mó",
+            "nội đàn tính mạc",
+            "antah lachili jhilli"
+          ],
+          [
+            "Smooth muscle and elastic tissue",
+            "平滑筋と弾性組織",
+            "へいかつきんとだんせいそしき",
+            "Heikatsukin to dansei soshiki",
+            "민무늬근육과 탄력조직",
+            "minmunuigeunyukgwa tallyeokjojik",
+            "平滑肌和弹性组织",
+            "píng huá jī hé tán xìng zǔ zhī",
+            "bình hoạt cơ hòa đàn tính tổ chức",
+            "chikni peshi aur lachila ootak"
+          ],
+          [
+            "Tunica media",
+            "中膜",
+            "ちゅうまく",
+            "Chūmaku",
+            "중간막",
+            "jungganmak",
+            "中膜",
+            "zhōng mó",
+            "trung mạc",
+            "tyunika midiya"
+          ],
+          [
+            "External elastic membrane",
+            "外弾性板",
+            "がいだんせいばん",
+            "Gaidanseiban",
+            "바깥탄력판",
+            "bakkattallyeokpan",
+            "外弹性膜",
+            "wài tán xìng mó",
+            "ngoại đàn tính mạc",
+            "bahya lachili jhilli"
+          ],
+          [
+            "Adventitia",
+            "外膜",
+            "がいまく",
+            "Gaimaku",
+            "바깥막",
+            "bakkatmak",
+            "外膜",
+            "wài mó",
+            "ngoại mạc",
+            "adventishiya"
+          ],
+          [
+            "Vasa vasorum",
+            "栄養血管",
+            "えいようけっかん",
+            "Eiyō kekkan",
+            "혈관벽혈관",
+            "hyeolgwanbyeokhyeolgwan",
+            "滋养血管",
+            "zī yǎng xuè guǎn",
+            "tư dưỡng huyết quản",
+            "vasa vasoram"
+          ],
+          [
+            "Sympathetic nerve (vasomotor)",
+            "血管運動性交感神経",
+            "けっかんうんどうせいこうかんしんけい",
+            "Kekkan undōsei kōkan shinkei",
+            "혈관운동 교감신경",
+            "hyeolgwanundong gyogamsingyeong",
+            "血管运动交感神经",
+            "xuè guǎn yùn dòng jiāo gǎn shén jīng",
+            "huyết quản vận động giao cảm thần kinh",
+            "vasomotor simpathetik tantrika"
+          ],
+          [
+            "Venous valve",
+            "静脈弁",
+            "じょうみゃくべん",
+            "Jōmyakuben",
+            "정맥판막",
+            "jeongmaekpanmak",
+            "静脉瓣",
+            "jìng mài bàn",
+            "tĩnh mạch biện",
+            "shira valv"
+          ]
+        ],
+        "classification": [
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [],
+            "regions": []
+          },
+          {
+            "systems": [
+              "muscular",
+              "circulatory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [],
+            "regions": []
+          },
+          {
+            "systems": [],
+            "regions": []
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "muscular",
+              "circulatory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "nervous",
+              "circulatory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": []
+          }
+        ],
+        "multilingual": true,
+        "koStatus": "draft",
+        "hiStatus": "draft_mixed_loanwords",
+        "hvStatus": "draft_reading_from_hanzi"
+      }
+    ],
+    "linkedRows": [
+      {
+        "group": "netterbp8-0",
+        "key": "netterbp8-0-2",
+        "classification": {
+          "systems": [
+            "muscular",
+            "circulatory"
+          ],
+          "regions": []
+        },
+        "sourceLabel": "Basement membrane"
+      },
+      {
+        "group": "netterbp6-0",
+        "key": "netterbp6-0-1",
+        "classification": {
+          "systems": [
+            "circulatory"
+          ],
+          "regions": []
+        },
+        "sourceLabel": "Fibroblast"
+      },
+      {
+        "group": "netterbp6-0",
+        "key": "netterbp6-0-4",
+        "classification": {
+          "systems": [
+            "circulatory"
+          ],
+          "regions": []
+        },
+        "sourceLabel": "Reticular fibers"
+      },
+      {
+        "group": "vocab-0",
+        "key": "vocab-0-1",
+        "classification": {
+          "systems": [
+            "circulatory"
+          ],
+          "regions": []
+        },
+        "sourceLabel": "Healthy artery"
+      },
+      {
+        "group": "vocab-0",
+        "key": "vocab-0-2",
+        "classification": {
+          "systems": [
+            "circulatory"
+          ],
+          "regions": []
+        },
+        "sourceLabel": "Healthy vein"
+      }
+    ],
+    "notes": [
+      "Thành động mạch có áo trong, áo giữa và áo ngoài.",
+      "Màng đàn hồi trong và ngoài, cơ trơn và mạch nuôi thành mạch được minh họa.",
+      "Hình so sánh động mạch với tĩnh mạch có van."
+    ],
+    "source": {
+      "edition": "Netter 7e (2019)",
+      "pdfPage": 55,
+      "plate": "BP 16",
+      "sourceLabels": 22,
+      "labelOccurrences": 22,
+      "uniqueMappedTerms": 22,
+      "importedRows": 17,
+      "linkedRows": 5,
+      "labelMap": [
+        {
+          "label": "Avascular zone",
+          "key": "netterbp16-0-0",
+          "kind": "new"
+        },
+        {
+          "label": "Vascular zone",
+          "key": "netterbp16-0-1",
+          "kind": "new"
+        },
+        {
+          "label": "Endothelium",
+          "key": "netterbp16-0-2",
+          "kind": "new"
+        },
+        {
+          "label": "Desmosome",
+          "key": "netterbp16-0-3",
+          "kind": "new"
+        },
+        {
+          "label": "Basement membrane",
+          "key": "netterbp8-0-2",
+          "kind": "linked"
+        },
+        {
+          "label": "Smooth muscle cell (atherophil)",
+          "key": "netterbp16-0-4",
+          "kind": "new"
+        },
+        {
+          "label": "Tunica intima",
+          "key": "netterbp16-0-5",
+          "kind": "new"
+        },
+        {
+          "label": "Fibroblast",
+          "key": "netterbp6-0-1",
+          "kind": "linked"
+        },
+        {
+          "label": "Lamina propria",
+          "key": "netterbp16-0-6",
+          "kind": "new"
+        },
+        {
+          "label": "Collagen",
+          "key": "netterbp16-0-7",
+          "kind": "new"
+        },
+        {
+          "label": "Matrix",
+          "key": "netterbp16-0-8",
+          "kind": "new"
+        },
+        {
+          "label": "Internal elastic membrane",
+          "key": "netterbp16-0-9",
+          "kind": "new"
+        },
+        {
+          "label": "Smooth muscle and elastic tissue",
+          "key": "netterbp16-0-10",
+          "kind": "new"
+        },
+        {
+          "label": "Reticular fibers",
+          "key": "netterbp6-0-4",
+          "kind": "linked"
+        },
+        {
+          "label": "Tunica media",
+          "key": "netterbp16-0-11",
+          "kind": "new"
+        },
+        {
+          "label": "External elastic membrane",
+          "key": "netterbp16-0-12",
+          "kind": "new"
+        },
+        {
+          "label": "Adventitia",
+          "key": "netterbp16-0-13",
+          "kind": "new"
+        },
+        {
+          "label": "Vasa vasorum",
+          "key": "netterbp16-0-14",
+          "kind": "new"
+        },
+        {
+          "label": "Sympathetic nerve (vasomotor)",
+          "key": "netterbp16-0-15",
+          "kind": "new"
+        },
+        {
+          "label": "Valve",
+          "key": "netterbp16-0-16",
+          "kind": "new"
+        },
+        {
+          "label": "Healthy artery",
+          "key": "vocab-0-1",
+          "kind": "linked"
+        },
+        {
+          "label": "Healthy vein",
+          "key": "vocab-0-2",
+          "kind": "linked"
+        }
+      ],
+      "translationStatus": "draft",
+      "issues": [
+        "Giữ nhãn atherophil theo nguồn, ánh xạ vào tế bào cơ trơn; chưa xác minh cách dùng từ riêng này. Lamina propria được giữ theo hình."
+      ],
+      "sourceAnnotations": [
+        {
+          "label": "Wall of an artery: cutaway view",
+          "summary": "Hình cắt bộc lộ các lớp thành động mạch."
+        }
+      ],
+      "terminologyReferences": [
+        "https://webview.isho.jp/journal/detail/abs/10.11477/mf.1402908840"
       ]
     },
     "notePolicy": "anatomy-only-v1"

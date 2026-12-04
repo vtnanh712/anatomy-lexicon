@@ -5,7 +5,7 @@
   "plate_bonus": 117,
   "read_text_extraction_errors": 0,
   "scope": "Page-by-page inventory and incremental vocabulary import; no source PDF or illustrations published. Front matter checked for page type only, not full scholarly content review. Translation drafts require verification.",
-  "next_pdf_page": 51,
+  "next_pdf_page": 59,
   "pages": [
     {
       "pdf_page": 1,
@@ -416,28 +416,78 @@
     },
     {
       "pdf_page": 51,
-      "type": "plate",
-      "status": "pending"
+      "type": "bonus_plate",
+      "status": "imported_draft",
+      "plate": "BP 12",
+      "labels": 14,
+      "label_occurrences": 15,
+      "mapped_terms": 13,
+      "rows_added": 8,
+      "linked_existing": 5,
+      "issues": [
+        "Phân biệt hình cấu trúc ngoại biên với hình tế bào tạo myelin trung ương. Chú thích dài được ánh xạ tới thuật ngữ chính."
+      ],
+      "reviewed_text_and_image": true
     },
     {
       "pdf_page": 52,
-      "type": "plate",
-      "status": "pending"
+      "type": "bonus_plate",
+      "status": "imported_draft",
+      "plate": "BP 13",
+      "labels": 10,
+      "label_occurrences": 18,
+      "mapped_terms": 13,
+      "rows_added": 6,
+      "linked_existing": 7,
+      "issues": [
+        "Phân vùng từ điển theo vị trí giải phẫu của tạng, không gán vùng đau quy chiếu làm vị trí của tạng."
+      ],
+      "reviewed_text_and_image": true
     },
     {
       "pdf_page": 53,
-      "type": "plate",
-      "status": "pending"
+      "type": "bonus_plate",
+      "status": "imported_draft",
+      "plate": "BP 14",
+      "labels": 29,
+      "label_occurrences": 32,
+      "mapped_terms": 26,
+      "rows_added": 18,
+      "linked_existing": 8,
+      "issues": [
+        "Số liệu minh họa huyết động giữ trong sourceAnnotations. Nhãn ghép tách thành các mục riêng; 'other organs' không xác định tạng cụ thể."
+      ],
+      "reviewed_text_and_image": true
     },
     {
       "pdf_page": 54,
-      "type": "plate",
-      "status": "pending"
+      "type": "bonus_plate",
+      "status": "imported_draft",
+      "plate": "BP 15",
+      "labels": 22,
+      "label_occurrences": 22,
+      "mapped_terms": 21,
+      "rows_added": 17,
+      "linked_existing": 4,
+      "issues": [
+        "Tỷ lệ và chức năng các thành phần giữ riêng ở sourceAnnotations, không thay bằng khoảng tham chiếu hiện hành. Các tên hóa sinh là từ vựng bổ trợ, không phải cấu trúc đại thể."
+      ],
+      "reviewed_text_and_image": true
     },
     {
       "pdf_page": 55,
-      "type": "plate",
-      "status": "pending"
+      "type": "bonus_plate",
+      "status": "imported_draft",
+      "plate": "BP 16",
+      "labels": 22,
+      "label_occurrences": 22,
+      "mapped_terms": 22,
+      "rows_added": 17,
+      "linked_existing": 5,
+      "issues": [
+        "Giữ nhãn atherophil theo nguồn, ánh xạ vào tế bào cơ trơn; chưa xác minh cách dùng từ riêng này. Lamina propria được giữ theo hình."
+      ],
+      "reviewed_text_and_image": true
     },
     {
       "pdf_page": 56,
@@ -446,13 +496,19 @@
     },
     {
       "pdf_page": 57,
-      "type": "other",
-      "status": "pending"
+      "type": "section_navigation",
+      "status": "reviewed_navigation_or_front_matter",
+      "reviewed_text_and_image": true,
+      "section": "Head and Neck",
+      "note": "Mục lục chương, xem trước BP17–BP24; không có nhãn giải phẫu độc lập cần nhập. Các Plate gốc sẽ xử lý tại trang tương ứng."
     },
     {
       "pdf_page": 58,
-      "type": "other",
-      "status": "pending"
+      "type": "section_navigation",
+      "status": "reviewed_navigation_or_front_matter",
+      "reviewed_text_and_image": true,
+      "section": "Head and Neck",
+      "note": "Xem trước BP25–BP32; không nhập lặp tiêu đề. Các Plate gốc sẽ xử lý tại trang tương ứng."
     },
     {
       "pdf_page": 59,
