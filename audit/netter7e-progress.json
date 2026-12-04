@@ -5,7 +5,7 @@
   "plate_bonus": 117,
   "read_text_extraction_errors": 0,
   "scope": "Page-by-page inventory and incremental vocabulary import; no source PDF or illustrations published. Front matter checked for page type only, not full scholarly content review. Translation drafts require verification.",
-  "next_pdf_page": 41,
+  "next_pdf_page": 46,
   "pages": [
     {
       "pdf_page": 1,
@@ -266,28 +266,78 @@
     },
     {
       "pdf_page": 41,
-      "type": "plate",
-      "status": "pending"
+      "type": "bonus_plate",
+      "status": "imported_draft",
+      "plate": "BP 2",
+      "labels": 13,
+      "label_occurrences": 13,
+      "mapped_terms": 13,
+      "rows_added": 6,
+      "linked_existing": 7,
+      "issues": [
+        "Dermal papilla trong hình ánh xạ tới nhú nang lông, không phải nhú chân bì nói chung. Tên riêng cần thẩm định."
+      ],
+      "reviewed_text_and_image": true
     },
     {
       "pdf_page": 42,
-      "type": "plate",
-      "status": "pending"
+      "type": "bonus_plate",
+      "status": "imported_draft",
+      "plate": "BP 3",
+      "labels": 12,
+      "label_occurrences": 14,
+      "mapped_terms": 12,
+      "rows_added": 12,
+      "linked_existing": 0,
+      "issues": [
+        "Khoang chậu tạm thuộc nhóm Bụng (bụng–chậu); các khoang chung chưa gán hệ riêng."
+      ],
+      "reviewed_text_and_image": true
     },
     {
       "pdf_page": 43,
-      "type": "plate",
-      "status": "pending"
+      "type": "bonus_plate",
+      "status": "imported_draft",
+      "plate": "BP 4",
+      "labels": 37,
+      "label_occurrences": 38,
+      "mapped_terms": 37,
+      "rows_added": 32,
+      "linked_existing": 5,
+      "issues": [
+        "Giữ số đếm nguyên nguồn, không tự sửa về 206. Âm Hán Việt 髋 và 髌 chưa xác minh."
+      ],
+      "reviewed_text_and_image": true
     },
     {
       "pdf_page": 44,
-      "type": "plate",
-      "status": "pending"
+      "type": "bonus_plate",
+      "status": "imported_draft",
+      "plate": "BP 5",
+      "labels": 26,
+      "label_occurrences": 27,
+      "mapped_terms": 25,
+      "rows_added": 19,
+      "linked_existing": 6,
+      "issues": [
+        "Các chú thích dài giữ trong ánh xạ nguồn. Âm Hán Việt 骺 và 髋 chưa xác minh."
+      ],
+      "reviewed_text_and_image": true
     },
     {
       "pdf_page": 45,
-      "type": "plate",
-      "status": "pending"
+      "type": "bonus_plate",
+      "status": "imported_draft",
+      "plate": "BP 6",
+      "labels": 29,
+      "label_occurrences": 31,
+      "mapped_terms": 28,
+      "rows_added": 22,
+      "linked_existing": 6,
+      "issues": [
+        "Thuật ngữ vi thể cần thẩm định; chú thích tổng hợp được giữ ở ánh xạ nguồn."
+      ],
+      "reviewed_text_and_image": true
     },
     {
       "pdf_page": 46,

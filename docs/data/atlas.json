@@ -6173,6 +6173,282 @@
             "lín bā jié",
             "lâm ba kết",
             "lasika granthi"
+          ],
+          [
+            "Hair bulb",
+            "毛球",
+            "もうきゅう",
+            "Mōkyū",
+            "털망울",
+            "teolmangul",
+            "毛球",
+            "máo qiú",
+            "mao cầu",
+            "baal ka bulb"
+          ],
+          [
+            "Cranial cavity",
+            "頭蓋腔",
+            "とうがいくう",
+            "Tōgaikū",
+            "머리뼈안",
+            "meorippyeoan",
+            "颅腔",
+            "lú qiāng",
+            "lô khang",
+            "kapal guha"
+          ],
+          [
+            "Thoracic cavity",
+            "胸腔",
+            "きょうくう",
+            "Kyōkū",
+            "가슴안",
+            "gaseuman",
+            "胸腔",
+            "xiōng qiāng",
+            "hung khang",
+            "vaksh guha"
+          ],
+          [
+            "Pleural cavity",
+            "胸膜腔",
+            "きょうまくくう",
+            "Kyōmakukū",
+            "가슴막안",
+            "gaseummagan",
+            "胸膜腔",
+            "xiōng mó qiāng",
+            "hung mạc khang",
+            "pleural guha"
+          ],
+          [
+            "Pericardial cavity",
+            "心膜腔",
+            "しんまくくう",
+            "Shinmakukū",
+            "심장막안",
+            "simjangmagan",
+            "心包腔",
+            "xīn bāo qiāng",
+            "tâm bao khang",
+            "perikardiyal guha"
+          ],
+          [
+            "Abdominal cavity",
+            "腹腔",
+            "ふくくう",
+            "Fukukū",
+            "배안",
+            "baean",
+            "腹腔",
+            "fù qiāng",
+            "phúc khang",
+            "udara guha"
+          ],
+          [
+            "Pelvic cavity",
+            "骨盤腔",
+            "こつばんくう",
+            "Kotsubankū",
+            "골반안",
+            "golbanan",
+            "盆腔",
+            "pén qiāng",
+            "bồn khang",
+            "shroni guha"
+          ],
+          [
+            "Respiratory diaphragm",
+            "横隔膜",
+            "おうかくまく",
+            "Ōkakumaku",
+            "가로막",
+            "garomak",
+            "膈",
+            "gé",
+            "cách",
+            "dayafram"
+          ],
+          [
+            "Axial skeleton",
+            "体軸骨格",
+            "たいじくこっかく",
+            "Taijiku kokkaku",
+            "몸통뼈대",
+            "momtongppyeodae",
+            "中轴骨骼",
+            "zhōng zhóu gǔ gé",
+            "trung trục cốt cách",
+            "akshiya kankal"
+          ],
+          [
+            "Appendicular skeleton",
+            "付属肢骨格",
+            "ふぞくしこっかく",
+            "Fuzokushi kokkaku",
+            "팔다리뼈대",
+            "paldarippyeodae",
+            "附肢骨骼",
+            "fù zhī gǔ gé",
+            "phụ chi cốt cách",
+            "upangi kankal"
+          ],
+          [
+            "Skull",
+            "頭蓋骨",
+            "とうがいこつ",
+            "Tōgaikotsu",
+            "머리뼈",
+            "meorippyeo",
+            "颅骨",
+            "lú gǔ",
+            "lô cốt",
+            "kapal asthi"
+          ],
+          [
+            "Vertebrae",
+            "椎骨",
+            "ついこつ",
+            "Tsuikotsu",
+            "척추뼈",
+            "cheokchuppyeo",
+            "椎骨",
+            "zhuī gǔ",
+            "chuy cốt",
+            "kasherukayen"
+          ],
+          [
+            "Femur",
+            "大腿骨",
+            "だいたいこつ",
+            "Daitaikotsu",
+            "넙다리뼈",
+            "neopdarippyeo",
+            "股骨",
+            "gǔ gǔ",
+            "cổ cốt",
+            "fimar asthi"
+          ],
+          [
+            "Tibia",
+            "脛骨",
+            "けいこつ",
+            "Keikotsu",
+            "정강뼈",
+            "jeonggangppyeo",
+            "胫骨",
+            "jìng gǔ",
+            "hĩnh cốt",
+            "tibiya asthi"
+          ],
+          [
+            "Fibula",
+            "腓骨",
+            "ひこつ",
+            "Hikotsu",
+            "종아리뼈",
+            "jongarippyeo",
+            "腓骨",
+            "féi gǔ",
+            "phì cốt",
+            "fibula asthi"
+          ],
+          [
+            "Articular cartilage",
+            "関節軟骨",
+            "かんせつなんこつ",
+            "Kansetsu nankotsu",
+            "관절연골",
+            "gwanjeolyeongol",
+            "关节软骨",
+            "guān jié ruǎn gǔ",
+            "quan tiết nhuyễn cốt",
+            "sandhi upasthi"
+          ],
+          [
+            "Synovium",
+            "滑膜",
+            "かつまく",
+            "Katsumaku",
+            "윤활막",
+            "yunhwalmak",
+            "滑膜",
+            "huá mó",
+            "hoạt mạc",
+            "sinoviyal jhilli"
+          ],
+          [
+            "Joint capsule",
+            "関節包",
+            "かんせつほう",
+            "Kansetsuhō",
+            "관절주머니",
+            "gwanjeoljumeoni",
+            "关节囊",
+            "guān jié náng",
+            "quan tiết nang",
+            "sandhi samput"
+          ],
+          [
+            "Loose connective tissue",
+            "疎性結合組織",
+            "そせいけつごうそしき",
+            "Sosei ketsugō soshiki",
+            "성긴결합조직",
+            "seonggingyeolhapjojik",
+            "疏松结缔组织",
+            "shū sōng jié dì zǔ zhī",
+            "sơ tùng kết đế tổ chức",
+            "dhila sanyoji ootak"
+          ],
+          [
+            "Dense connective tissue",
+            "密性結合組織",
+            "みっせいけつごうそしき",
+            "Missei ketsugō soshiki",
+            "치밀결합조직",
+            "chimilgyeolhapjojik",
+            "致密结缔组织",
+            "zhì mì jié dì zǔ zhī",
+            "trí mật kết đế tổ chức",
+            "ghana sanyoji ootak"
+          ],
+          [
+            "Collagen fibers",
+            "膠原線維",
+            "こうげんせんい",
+            "Kōgen sen'i",
+            "아교섬유",
+            "agyoseomyu",
+            "胶原纤维",
+            "jiāo yuán xiān wéi",
+            "giao nguyên tiêm duy",
+            "kolajen tantu"
+          ],
+          [
+            "Capillary",
+            "毛細血管",
+            "もうさいけっかん",
+            "Mōsai kekkan",
+            "모세혈관",
+            "mosehyeolgwan",
+            "毛细血管",
+            "máo xì xuè guǎn",
+            "mao tế huyết quản",
+            "keshika"
+          ],
+          [
+            "Red blood cell",
+            "赤血球",
+            "せっけっきゅう",
+            "Sekkekkyū",
+            "적혈구",
+            "jeokhyeolgu",
+            "红细胞",
+            "hóng xì bāo",
+            "hồng tế bào",
+            "laal rakt koshika"
           ]
         ],
         "id": "vocab-0",
@@ -6464,6 +6740,163 @@
             "systems": [
               "sensory"
             ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "sensory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [],
+            "regions": [
+              "thorax"
+            ]
+          },
+          {
+            "systems": [
+              "respiratory"
+            ],
+            "regions": [
+              "thorax"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "thorax"
+            ]
+          },
+          {
+            "systems": [],
+            "regions": [
+              "abdomen"
+            ]
+          },
+          {
+            "systems": [],
+            "regions": [
+              "abdomen"
+            ]
+          },
+          {
+            "systems": [
+              "muscular",
+              "respiratory"
+            ],
+            "regions": [
+              "thorax",
+              "abdomen"
+            ]
+          },
+          {
+            "systems": [
+              "skeletal"
+            ],
+            "regions": [
+              "head",
+              "thorax",
+              "back"
+            ]
+          },
+          {
+            "systems": [
+              "skeletal"
+            ],
+            "regions": [
+              "upper",
+              "lower"
+            ]
+          },
+          {
+            "systems": [
+              "skeletal"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "skeletal"
+            ],
+            "regions": [
+              "back"
+            ]
+          },
+          {
+            "systems": [
+              "skeletal"
+            ],
+            "regions": [
+              "lower"
+            ]
+          },
+          {
+            "systems": [
+              "skeletal"
+            ],
+            "regions": [
+              "lower"
+            ]
+          },
+          {
+            "systems": [
+              "skeletal"
+            ],
+            "regions": [
+              "lower"
+            ]
+          },
+          {
+            "systems": [
+              "skeletal"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "skeletal"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "skeletal"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [],
+            "regions": []
+          },
+          {
+            "systems": [],
+            "regions": []
+          },
+          {
+            "systems": [],
             "regions": []
           },
           {
@@ -8764,6 +9197,102 @@
       "維": {
         "hv": "duy",
         "meaning": "sợi, giữ"
+      },
+      "球": {
+        "hv": "cầu",
+        "meaning": "hình cầu"
+      },
+      "蓋": {
+        "hv": "cái",
+        "meaning": "nắp, phủ"
+      },
+      "腔": {
+        "hv": "khang",
+        "meaning": "khoang"
+      },
+      "隔": {
+        "hv": "cách",
+        "meaning": "ngăn cách"
+      },
+      "縦": {
+        "hv": "tung",
+        "meaning": "dọc"
+      },
+      "腹": {
+        "hv": "phúc",
+        "meaning": "bụng"
+      },
+      "盤": {
+        "hv": "bàn",
+        "meaning": "chậu, mâm"
+      },
+      "付": {
+        "hv": "phó",
+        "meaning": "gắn, phụ"
+      },
+      "属": {
+        "hv": "thuộc",
+        "meaning": "thuộc về"
+      },
+      "肢": {
+        "hv": "chi",
+        "meaning": "chi"
+      },
+      "軸": {
+        "hv": "trục",
+        "meaning": "trục"
+      },
+      "椎": {
+        "hv": "chuy",
+        "meaning": "đốt sống"
+      },
+      "脛": {
+        "hv": "hĩnh",
+        "meaning": "cẳng chân"
+      },
+      "腓": {
+        "hv": "phì",
+        "meaning": "bắp chân; trong 腓骨 chỉ xương mác"
+      },
+      "軟": {
+        "hv": "nhuyễn",
+        "meaning": "mềm"
+      },
+      "組": {
+        "hv": "tổ",
+        "meaning": "tổ, kết hợp"
+      },
+      "織": {
+        "hv": "chức",
+        "meaning": "dệt, mô"
+      },
+      "疎": {
+        "hv": "sơ",
+        "meaning": "thưa"
+      },
+      "密": {
+        "hv": "mật",
+        "meaning": "đặc, dày"
+      },
+      "膠": {
+        "hv": "giao",
+        "meaning": "keo"
+      },
+      "原": {
+        "hv": "nguyên",
+        "meaning": "nguồn, gốc"
+      },
+      "細": {
+        "hv": "tế",
+        "meaning": "nhỏ"
+      },
+      "赤": {
+        "hv": "xích",
+        "meaning": "đỏ"
+      },
+      "体": {
+        "hv": "thể",
+        "meaning": "cơ thể"
       }
     },
     "rootGlossaryStatus": "learning_components_draft",
@@ -9089,6 +9618,141 @@
         "Ritsumōkin wa mōhō ni fuchaku suru.",
         "Cơ dựng lông bám vào nang lông.",
         "Baal khada karne wali peshi rom koop se judi hoti hai."
+      ],
+      [
+        "Nang lông",
+        "The hair bulb lies at the base of the hair follicle.",
+        "毛球は毛包の底部にある。",
+        "もうきゅうはもうほうのていぶにある。",
+        "Mōkyū wa mōhō no teibu ni aru.",
+        "Hành lông nằm ở đáy nang lông.",
+        "Baal ka bulb rom koop ke aadhaar par hota hai."
+      ],
+      [
+        "Nang lông",
+        "The inner root sheath surrounds the hair root.",
+        "内根鞘は毛根を取り囲む。",
+        "ないこんしょうはもうこんをとりかこむ。",
+        "Naikonshō wa mōkon o torikakomu.",
+        "Bao rễ trong bao quanh rễ lông.",
+        "Antarik mool avaran baal ki jad ko gherata hai."
+      ],
+      [
+        "Nang lông",
+        "The sebaceous gland opens into the hair follicle.",
+        "皮脂腺は毛包に開口する。",
+        "ひしせんはもうほうにかいこうする。",
+        "Hishisen wa mōhō ni kaikō suru.",
+        "Tuyến bã đổ vào nang lông (như hình).",
+        "Tail granthi rom koop mein khulti hai."
+      ],
+      [
+        "Khoang cơ thể",
+        "The diaphragm separates the thoracic and abdominal cavities.",
+        "横隔膜は胸腔と腹腔を隔てる。",
+        "おうかくまくはきょうくうとふくくうをへだてる。",
+        "Ōkakumaku wa kyōkū to fukukū o hedateru.",
+        "Cơ hoành ngăn cách khoang ngực và khoang bụng.",
+        "Dayafram vaksh aur udara guha ko alag karta hai."
+      ],
+      [
+        "Khoang cơ thể",
+        "The pericardial cavity is located within the mediastinum.",
+        "心膜腔は縦隔内にある。",
+        "しんまくくうはじゅうかくないにある。",
+        "Shinmakukū wa jūkakunai ni aru.",
+        "Khoang màng ngoài tim nằm trong trung thất.",
+        "Perikardiyal guha mediastinum ke andar hoti hai."
+      ],
+      [
+        "Khoang cơ thể",
+        "The cranial cavity and vertebral canal form the dorsal body cavity.",
+        "頭蓋腔と脊柱管は背側体腔を構成する。",
+        "とうがいくうとせきちゅうかんははいそくたいくうをこうせいする。",
+        "Tōgaikū to sekichūkan wa haisoku taikū o kōsei suru.",
+        "Khoang sọ và ống sống tạo thành khoang phía lưng của cơ thể.",
+        "Kapal guha aur merudand nahar prishthiya sharir guha banate hain."
+      ],
+      [
+        "Bộ xương",
+        "The axial skeleton includes the skull, vertebral column and thoracic cage.",
+        "体軸骨格には頭蓋骨、脊柱、胸郭が含まれる。",
+        "たいじくこっかくにはとうがいこつ、せきちゅう、きょうかくがふくまれる。",
+        "Taijiku kokkaku ni wa tōgaikotsu, sekichū, kyōkaku ga fukumareru.",
+        "Bộ xương trục gồm xương sọ, cột sống và lồng ngực.",
+        "Akshiya kankal mein kapal, merudand aur vaksh pinjara shamil hain."
+      ],
+      [
+        "Bộ xương",
+        "The pectoral girdle consists of the clavicles and scapulae.",
+        "上肢帯は鎖骨と肩甲骨からなる。",
+        "じょうしたいはさこつとけんこうこつからなる。",
+        "Jōshitai wa sakotsu to kenkōkotsu kara naru.",
+        "Đai vai gồm xương đòn và xương vai.",
+        "Ans mekhala hansali aur skapula se bani hai."
+      ],
+      [
+        "Bộ xương",
+        "The tibia and fibula are the bones of the leg.",
+        "脛骨と腓骨は下腿の骨である。",
+        "けいこつとひこつはかたいのほねである。",
+        "Keikotsu to hikotsu wa katai no hone de aru.",
+        "Xương chày và xương mác là các xương của cẳng chân.",
+        "Tibiya aur fibula nichli taang ki asthiyan hain."
+      ],
+      [
+        "Khớp hoạt dịch",
+        "The hip joint is a ball-and-socket joint.",
+        "股関節は球関節である。",
+        "こかんせつはきゅうかんせつである。",
+        "Kokansetsu wa kyū kansetsu de aru.",
+        "Khớp háng là khớp chỏm cầu.",
+        "Koolha sandhi gend-katora sandhi hai."
+      ],
+      [
+        "Khớp hoạt dịch",
+        "The acromioclavicular joint is a plane joint.",
+        "肩鎖関節は平面関節である。",
+        "けんさかんせつはへいめんかんせつである。",
+        "Kensa kansetsu wa heimen kansetsu de aru.",
+        "Khớp cùng vai–đòn là khớp phẳng.",
+        "Akromiyoklavikular sandhi samatal sandhi hai."
+      ],
+      [
+        "Khớp hoạt dịch",
+        "Articular cartilage covers the articular surfaces.",
+        "関節軟骨は関節面を覆う。",
+        "かんせつなんこつはかんせつめんをおおう。",
+        "Kansetsu nankotsu wa kansetsumen o ōu.",
+        "Sụn khớp phủ các mặt khớp.",
+        "Sandhi upasthi sandhi satahon ko dhakti hai."
+      ],
+      [
+        "Mô liên kết",
+        "Fibroblasts are cells of connective tissue.",
+        "線維芽細胞は結合組織の細胞である。",
+        "せんいがさいぼうはけつごうそしきのさいぼうである。",
+        "Sen'iga saibō wa ketsugō soshiki no saibō de aru.",
+        "Nguyên bào sợi là tế bào của mô liên kết.",
+        "Faibroblast sanyoji ootak ki koshikaen hain."
+      ],
+      [
+        "Mô liên kết",
+        "Tendons contain longitudinal bundles of collagen fibers.",
+        "腱には膠原線維の縦走束がある。",
+        "けんにはこうげんせんいのじゅうそうそくがある。",
+        "Ken ni wa kōgen sen'i no jūsōsoku ga aru.",
+        "Gân chứa các bó sợi collagen chạy dọc.",
+        "Kandara mein kolajen tantuon ke anudairghya guchchhe hote hain."
+      ],
+      [
+        "Mô liên kết",
+        "Subchondral bone lies beneath articular cartilage.",
+        "軟骨下骨は関節軟骨の下にある。",
+        "なんこつかこつはかんせつなんこつのしたにある。",
+        "Nankotsukakotsu wa kansetsu nankotsu no shita ni aru.",
+        "Xương dưới sụn nằm dưới sụn khớp.",
+        "Upasthi ke neeche ki asthi sandhi upasthi ke neeche hoti hai."
       ]
     ],
     "notes": [],
@@ -9380,6 +10044,129 @@
         ],
         "regions": [],
         "plate": "BP 1"
+      },
+      {
+        "systems": [
+          "sensory"
+        ],
+        "regions": [],
+        "plate": "BP 2"
+      },
+      {
+        "systems": [
+          "sensory"
+        ],
+        "regions": [],
+        "plate": "BP 2"
+      },
+      {
+        "systems": [
+          "sensory"
+        ],
+        "regions": [],
+        "plate": "BP 2"
+      },
+      {
+        "systems": [
+          "muscular",
+          "respiratory"
+        ],
+        "regions": [
+          "thorax",
+          "abdomen"
+        ],
+        "plate": "BP 3"
+      },
+      {
+        "systems": [
+          "circulatory"
+        ],
+        "regions": [
+          "thorax"
+        ],
+        "plate": "BP 3"
+      },
+      {
+        "systems": [],
+        "regions": [
+          "head",
+          "back"
+        ],
+        "plate": "BP 3"
+      },
+      {
+        "systems": [
+          "skeletal"
+        ],
+        "regions": [
+          "head",
+          "thorax",
+          "back"
+        ],
+        "plate": "BP 4"
+      },
+      {
+        "systems": [
+          "skeletal"
+        ],
+        "regions": [
+          "upper",
+          "thorax"
+        ],
+        "plate": "BP 4"
+      },
+      {
+        "systems": [
+          "skeletal"
+        ],
+        "regions": [
+          "lower"
+        ],
+        "plate": "BP 4"
+      },
+      {
+        "systems": [
+          "skeletal"
+        ],
+        "regions": [
+          "lower"
+        ],
+        "plate": "BP 5"
+      },
+      {
+        "systems": [
+          "skeletal"
+        ],
+        "regions": [
+          "upper"
+        ],
+        "plate": "BP 5"
+      },
+      {
+        "systems": [
+          "skeletal"
+        ],
+        "regions": [],
+        "plate": "BP 5"
+      },
+      {
+        "systems": [],
+        "regions": [],
+        "plate": "BP 6"
+      },
+      {
+        "systems": [
+          "muscular"
+        ],
+        "regions": [],
+        "plate": "BP 6"
+      },
+      {
+        "systems": [
+          "skeletal"
+        ],
+        "regions": [],
+        "plate": "BP 6"
       }
     ]
   },
@@ -16130,6 +16917,2944 @@
       ],
       "translationStatus": "draft",
       "classificationNote": "Thiết đồ không xác định vùng cơ thể, giữ Phân vùng chưa chọn. Nhãn Cuticle giữ nguyên, phân biệt với Hair cuticle; thuật ngữ chuyên biệt cần thẩm định."
+    },
+    "notePolicy": "anatomy-only-v1"
+  },
+  {
+    "id": "netterbp2",
+    "label": "BP 2 · Đơn vị nang lông – tuyến bã",
+    "title": "Đơn vị nang lông – tuyến bã",
+    "desc": "Bonus Plate BP 2 · PDF 41",
+    "groups": [
+      {
+        "id": "netterbp2-0",
+        "title": "Cấu trúc nang lông và tuyến bã",
+        "headers": [
+          "English",
+          "Kanji / Kana",
+          "Hiragana",
+          "Romaji",
+          "Korean (Hangul)",
+          "Korean Romanization",
+          "Chinese (Hanzi)",
+          "Pinyin",
+          "Hán Việt",
+          "Hindi (Latin)"
+        ],
+        "rows": [
+          [
+            "Sebaceous gland and its duct",
+            "皮脂腺とその導管",
+            "ひしせんとそのどうかん",
+            "Hishisen to sono dōkan",
+            "기름샘과 그 관",
+            "gireumsaemgwa geu gwan",
+            "皮脂腺及其导管",
+            "pí zhī xiàn jí qí dǎo guǎn",
+            "bì chi tuyến cập kỳ đạo quản",
+            "tail granthi aur uski nalika"
+          ],
+          [
+            "Hair cortex",
+            "毛皮質",
+            "もうひしつ",
+            "Mōhishitsu",
+            "털겉질",
+            "teolgeotjil",
+            "毛皮质",
+            "máo pí zhì",
+            "mao bì chất",
+            "baal ka cortex"
+          ],
+          [
+            "Hair medulla",
+            "毛髄質",
+            "もうずいしつ",
+            "Mōzuishitsu",
+            "털속질",
+            "teolsokjil",
+            "毛髓质",
+            "máo suǐ zhì",
+            "mao tủy chất",
+            "baal ka medulla"
+          ],
+          [
+            "Huxley layer",
+            "ハクスリー層",
+            "はくすりーそう",
+            "Hakusurī sō",
+            "헉슬리층",
+            "heokseullicheung",
+            "赫胥黎层",
+            "hè xū lí céng",
+            "hách tư lê tằng",
+            "Huxley parat"
+          ],
+          [
+            "Henle layer",
+            "ヘンレ層",
+            "へんれそう",
+            "Henre sō",
+            "헨레층",
+            "henrecheung",
+            "亨勒层",
+            "hēng lè céng",
+            "hanh lặc tằng",
+            "Henle parat"
+          ],
+          [
+            "Hair bulb",
+            "毛球",
+            "もうきゅう",
+            "Mōkyū",
+            "털망울",
+            "teolmangul",
+            "毛球",
+            "máo qiú",
+            "mao cầu",
+            "baal ka bulb"
+          ]
+        ],
+        "classification": [
+          {
+            "systems": [
+              "sensory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "sensory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "sensory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "sensory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "sensory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "sensory"
+            ],
+            "regions": []
+          }
+        ],
+        "multilingual": true,
+        "koStatus": "draft",
+        "hiStatus": "draft_mixed_loanwords",
+        "hvStatus": "draft_reading_from_hanzi"
+      }
+    ],
+    "linkedRows": [
+      {
+        "group": "vocab-0",
+        "key": "vocab-0-40",
+        "classification": {
+          "systems": [
+            "sensory"
+          ],
+          "regions": []
+        },
+        "sourceLabel": "Epidermis"
+      },
+      {
+        "group": "netterbp1-appendages",
+        "key": "netterbp1-appendages-1",
+        "classification": {
+          "systems": [
+            "sensory"
+          ],
+          "regions": []
+        },
+        "sourceLabel": "Hair shaft"
+      },
+      {
+        "group": "netterbp1-appendages",
+        "key": "netterbp1-appendages-2",
+        "classification": {
+          "systems": [
+            "muscular",
+            "sensory"
+          ],
+          "regions": []
+        },
+        "sourceLabel": "Arrector pili muscle"
+      },
+      {
+        "group": "netterbp1-appendages",
+        "key": "netterbp1-appendages-10",
+        "classification": {
+          "systems": [
+            "sensory"
+          ],
+          "regions": []
+        },
+        "sourceLabel": "Hair cuticle"
+      },
+      {
+        "group": "netterbp1-appendages",
+        "key": "netterbp1-appendages-5",
+        "classification": {
+          "systems": [
+            "sensory"
+          ],
+          "regions": []
+        },
+        "sourceLabel": "Internal root sheath"
+      },
+      {
+        "group": "netterbp1-appendages",
+        "key": "netterbp1-appendages-7",
+        "classification": {
+          "systems": [
+            "sensory"
+          ],
+          "regions": []
+        },
+        "sourceLabel": "External root sheath"
+      },
+      {
+        "group": "netterbp1-appendages",
+        "key": "netterbp1-appendages-13",
+        "classification": {
+          "systems": [
+            "sensory"
+          ],
+          "regions": []
+        },
+        "sourceLabel": "Dermal papilla"
+      }
+    ],
+    "notes": [
+      "Hình thể hiện thân, vỏ, tủy lông và các bao rễ lông.",
+      "Lớp Huxley và Henle thuộc bao rễ trong.",
+      "Tuyến bã liên quan với nang lông."
+    ],
+    "source": {
+      "edition": "Netter 7e (2019)",
+      "pdfPage": 41,
+      "plate": "BP 2",
+      "sourceLabels": 13,
+      "labelOccurrences": 13,
+      "uniqueMappedTerms": 13,
+      "importedRows": 6,
+      "linkedRows": 7,
+      "labelMap": [
+        {
+          "label": "Epidermis",
+          "key": "vocab-0-40",
+          "kind": "linked"
+        },
+        {
+          "label": "Hair shaft",
+          "key": "netterbp1-appendages-1",
+          "kind": "linked"
+        },
+        {
+          "label": "Sebaceous gland and its duct",
+          "key": "netterbp2-0-0",
+          "kind": "new"
+        },
+        {
+          "label": "Arrector pili muscle",
+          "key": "netterbp1-appendages-2",
+          "kind": "linked"
+        },
+        {
+          "label": "Hair cortex",
+          "key": "netterbp2-0-1",
+          "kind": "new"
+        },
+        {
+          "label": "Hair medulla",
+          "key": "netterbp2-0-2",
+          "kind": "new"
+        },
+        {
+          "label": "Hair cuticle",
+          "key": "netterbp1-appendages-10",
+          "kind": "linked"
+        },
+        {
+          "label": "Huxley layer",
+          "key": "netterbp2-0-3",
+          "kind": "new"
+        },
+        {
+          "label": "Internal root sheath",
+          "key": "netterbp1-appendages-5",
+          "kind": "linked"
+        },
+        {
+          "label": "Henle layer",
+          "key": "netterbp2-0-4",
+          "kind": "new"
+        },
+        {
+          "label": "External root sheath",
+          "key": "netterbp1-appendages-7",
+          "kind": "linked"
+        },
+        {
+          "label": "Dermal papilla",
+          "key": "netterbp1-appendages-13",
+          "kind": "linked"
+        },
+        {
+          "label": "Hair bulb",
+          "key": "netterbp2-0-5",
+          "kind": "new"
+        }
+      ],
+      "translationStatus": "draft",
+      "issues": [
+        "Dermal papilla trong hình ánh xạ tới nhú nang lông, không phải nhú chân bì nói chung. Tên riêng cần thẩm định."
+      ]
+    },
+    "notePolicy": "anatomy-only-v1"
+  },
+  {
+    "id": "netterbp3",
+    "label": "BP 3 · Các khoang chính của cơ thể",
+    "title": "Các khoang chính của cơ thể",
+    "desc": "Bonus Plate BP 3 · PDF 42",
+    "groups": [
+      {
+        "id": "netterbp3-0",
+        "title": "Khoang cơ thể",
+        "headers": [
+          "English",
+          "Kanji / Kana",
+          "Hiragana",
+          "Romaji",
+          "Korean (Hangul)",
+          "Korean Romanization",
+          "Chinese (Hanzi)",
+          "Pinyin",
+          "Hán Việt",
+          "Hindi (Latin)"
+        ],
+        "rows": [
+          [
+            "Cranial cavity",
+            "頭蓋腔",
+            "とうがいくう",
+            "Tōgaikū",
+            "머리뼈안",
+            "meorippyeoan",
+            "颅腔",
+            "lú qiāng",
+            "lô khang",
+            "kapal guha"
+          ],
+          [
+            "Vertebral cavity",
+            "脊柱管",
+            "せきちゅうかん",
+            "Sekichūkan",
+            "척주관",
+            "cheokjugwan",
+            "椎管",
+            "zhuī guǎn",
+            "chuy quản",
+            "merudand nahar"
+          ],
+          [
+            "Superior mediastinum",
+            "上縦隔",
+            "じょうじゅうかく",
+            "Jōjūkaku",
+            "위세로칸",
+            "wiserokan",
+            "上纵隔",
+            "shàng zòng gé",
+            "thượng tung cách",
+            "urdhva mediastinum"
+          ],
+          [
+            "Dorsal body cavity",
+            "背側体腔",
+            "はいそくたいくう",
+            "Haisoku taikū",
+            "등쪽몸안",
+            "deungjjokmoman",
+            "背侧体腔",
+            "bèi cè tǐ qiāng",
+            "bối trắc thể khang",
+            "prishthiya sharir guha"
+          ],
+          [
+            "Thoracic cavity",
+            "胸腔",
+            "きょうくう",
+            "Kyōkū",
+            "가슴안",
+            "gaseuman",
+            "胸腔",
+            "xiōng qiāng",
+            "hung khang",
+            "vaksh guha"
+          ],
+          [
+            "Pleural cavity",
+            "胸膜腔",
+            "きょうまくくう",
+            "Kyōmakukū",
+            "가슴막안",
+            "gaseummagan",
+            "胸膜腔",
+            "xiōng mó qiāng",
+            "hung mạc khang",
+            "pleural guha"
+          ],
+          [
+            "Pericardial cavity",
+            "心膜腔",
+            "しんまくくう",
+            "Shinmakukū",
+            "심장막안",
+            "simjangmagan",
+            "心包腔",
+            "xīn bāo qiāng",
+            "tâm bao khang",
+            "perikardiyal guha"
+          ],
+          [
+            "Thoracic and abdominopelvic cavities",
+            "胸腔と腹骨盤腔",
+            "きょうくうとふくこつばんくう",
+            "Kyōkū to fukukotsubankū",
+            "가슴안과 배골반안",
+            "gaseumangwa baegolbanan",
+            "胸腔和腹盆腔",
+            "xiōng qiāng hé fù pén qiāng",
+            "hung khang hòa phúc bồn khang",
+            "vaksh aur udara-shroni guhaen"
+          ],
+          [
+            "Respiratory diaphragm",
+            "横隔膜",
+            "おうかくまく",
+            "Ōkakumaku",
+            "가로막",
+            "garomak",
+            "膈",
+            "gé",
+            "cách",
+            "dayafram"
+          ],
+          [
+            "Abdominal cavity",
+            "腹腔",
+            "ふくくう",
+            "Fukukū",
+            "배안",
+            "baean",
+            "腹腔",
+            "fù qiāng",
+            "phúc khang",
+            "udara guha"
+          ],
+          [
+            "Abdominopelvic cavity",
+            "腹骨盤腔",
+            "ふくこつばんくう",
+            "Fukukotsubankū",
+            "배골반안",
+            "baegolbanan",
+            "腹盆腔",
+            "fù pén qiāng",
+            "phúc bồn khang",
+            "udara-shroni guha"
+          ],
+          [
+            "Pelvic cavity",
+            "骨盤腔",
+            "こつばんくう",
+            "Kotsubankū",
+            "골반안",
+            "golbanan",
+            "盆腔",
+            "pén qiāng",
+            "bồn khang",
+            "shroni guha"
+          ]
+        ],
+        "classification": [
+          {
+            "systems": [],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [],
+            "regions": [
+              "back"
+            ]
+          },
+          {
+            "systems": [],
+            "regions": [
+              "thorax"
+            ]
+          },
+          {
+            "systems": [],
+            "regions": [
+              "head",
+              "back"
+            ]
+          },
+          {
+            "systems": [],
+            "regions": [
+              "thorax"
+            ]
+          },
+          {
+            "systems": [
+              "respiratory"
+            ],
+            "regions": [
+              "thorax"
+            ]
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": [
+              "thorax"
+            ]
+          },
+          {
+            "systems": [],
+            "regions": [
+              "thorax",
+              "abdomen"
+            ]
+          },
+          {
+            "systems": [
+              "muscular",
+              "respiratory"
+            ],
+            "regions": [
+              "thorax",
+              "abdomen"
+            ]
+          },
+          {
+            "systems": [],
+            "regions": [
+              "abdomen"
+            ]
+          },
+          {
+            "systems": [],
+            "regions": [
+              "abdomen"
+            ]
+          },
+          {
+            "systems": [],
+            "regions": [
+              "abdomen"
+            ]
+          }
+        ],
+        "multilingual": true,
+        "koStatus": "draft",
+        "hiStatus": "draft_mixed_loanwords",
+        "hvStatus": "draft_reading_from_hanzi"
+      }
+    ],
+    "linkedRows": [],
+    "notes": [
+      "Hình phân biệt khoang phía lưng với các khoang ngực và bụng–chậu.",
+      "Khoang màng ngoài tim nằm trong trung thất; khoang màng phổi nằm hai bên.",
+      "Cơ hoành ngăn cách khoang ngực và khoang bụng."
+    ],
+    "source": {
+      "edition": "Netter 7e (2019)",
+      "pdfPage": 42,
+      "plate": "BP 3",
+      "sourceLabels": 12,
+      "labelOccurrences": 14,
+      "uniqueMappedTerms": 12,
+      "importedRows": 12,
+      "linkedRows": 0,
+      "labelMap": [
+        {
+          "label": "Cranial cavity",
+          "key": "netterbp3-0-0",
+          "kind": "new"
+        },
+        {
+          "label": "Cranial cavity",
+          "key": "netterbp3-0-0",
+          "kind": "repeated_or_contextual"
+        },
+        {
+          "label": "Vertebral cavity",
+          "key": "netterbp3-0-1",
+          "kind": "new"
+        },
+        {
+          "label": "Vertebral cavity",
+          "key": "netterbp3-0-1",
+          "kind": "repeated_or_contextual"
+        },
+        {
+          "label": "Superior mediastinum",
+          "key": "netterbp3-0-2",
+          "kind": "new"
+        },
+        {
+          "label": "Dorsal body cavity",
+          "key": "netterbp3-0-3",
+          "kind": "new"
+        },
+        {
+          "label": "Thoracic cavity",
+          "key": "netterbp3-0-4",
+          "kind": "new"
+        },
+        {
+          "label": "Pleural cavity",
+          "key": "netterbp3-0-5",
+          "kind": "new"
+        },
+        {
+          "label": "Pericardial cavity within the mediastinum",
+          "key": "netterbp3-0-6",
+          "kind": "new"
+        },
+        {
+          "label": "Thoracic and abdominopelvic cavities",
+          "key": "netterbp3-0-7",
+          "kind": "new"
+        },
+        {
+          "label": "Respiratory diaphragm",
+          "key": "netterbp3-0-8",
+          "kind": "new"
+        },
+        {
+          "label": "Abdominal cavity",
+          "key": "netterbp3-0-9",
+          "kind": "new"
+        },
+        {
+          "label": "Abdominopelvic cavity",
+          "key": "netterbp3-0-10",
+          "kind": "new"
+        },
+        {
+          "label": "Pelvic cavity",
+          "key": "netterbp3-0-11",
+          "kind": "new"
+        }
+      ],
+      "translationStatus": "draft",
+      "issues": [
+        "Khoang chậu tạm thuộc nhóm Bụng (bụng–chậu); các khoang chung chưa gán hệ riêng."
+      ]
+    },
+    "notePolicy": "anatomy-only-v1"
+  },
+  {
+    "id": "netterbp4",
+    "label": "BP 4 · Bộ xương trục và bộ xương chi",
+    "title": "Bộ xương trục và bộ xương chi",
+    "desc": "Bonus Plate BP 4 · PDF 43",
+    "groups": [
+      {
+        "id": "netterbp4-0",
+        "title": "Bộ xương và các nhóm xương",
+        "headers": [
+          "English",
+          "Kanji / Kana",
+          "Hiragana",
+          "Romaji",
+          "Korean (Hangul)",
+          "Korean Romanization",
+          "Chinese (Hanzi)",
+          "Pinyin",
+          "Hán Việt",
+          "Hindi (Latin)"
+        ],
+        "rows": [
+          [
+            "Appendicular skeleton",
+            "付属肢骨格",
+            "ふぞくしこっかく",
+            "Fuzokushi kokkaku",
+            "팔다리뼈대",
+            "paldarippyeodae",
+            "附肢骨骼",
+            "fù zhī gǔ gé",
+            "phụ chi cốt cách",
+            "upangi kankal"
+          ],
+          [
+            "Axial skeleton",
+            "体軸骨格",
+            "たいじくこっかく",
+            "Taijiku kokkaku",
+            "몸통뼈대",
+            "momtongppyeodae",
+            "中轴骨骼",
+            "zhōng zhóu gǔ gé",
+            "trung trục cốt cách",
+            "akshiya kankal"
+          ],
+          [
+            "Skull",
+            "頭蓋骨",
+            "とうがいこつ",
+            "Tōgaikotsu",
+            "머리뼈",
+            "meorippyeo",
+            "颅骨",
+            "lú gǔ",
+            "lô cốt",
+            "kapal asthi"
+          ],
+          [
+            "Cranium",
+            "脳頭蓋",
+            "のうとうがい",
+            "Nōtōgai",
+            "뇌머리뼈",
+            "noemeorippyeo",
+            "脑颅",
+            "nǎo lú",
+            "não lô",
+            "mastishk kapal"
+          ],
+          [
+            "Facial skeleton",
+            "顔面頭蓋",
+            "がんめんとうがい",
+            "Ganmentōgai",
+            "얼굴뼈대",
+            "eolgulppyeodae",
+            "面颅",
+            "miàn lú",
+            "diện lô",
+            "aanan kankal"
+          ],
+          [
+            "Skull and associated bones",
+            "頭蓋骨と関連骨",
+            "とうがいこつとかんれんこつ",
+            "Tōgaikotsu to kanrenkotsu",
+            "머리뼈와 관련 뼈",
+            "meorippyeowa gwallyeon ppyeo",
+            "颅骨及相关骨",
+            "lú gǔ jí xiāng guān gǔ",
+            "lô cốt cập tương quan cốt",
+            "kapal aur sambandhit asthiyan"
+          ],
+          [
+            "Associated bones of skull",
+            "頭蓋の関連骨",
+            "とうがいのかんれんこつ",
+            "Tōgai no kanrenkotsu",
+            "머리뼈의 관련 뼈",
+            "meorippyeoui gwallyeon ppyeo",
+            "颅相关骨",
+            "lú xiāng guān gǔ",
+            "lô tương quan cốt",
+            "kapal se sambandhit asthiyan"
+          ],
+          [
+            "Auditory ossicles",
+            "耳小骨",
+            "じしょうこつ",
+            "Jishōkotsu",
+            "귓속뼈",
+            "gwitsokppyeo",
+            "听小骨",
+            "tīng xiǎo gǔ",
+            "thính tiểu cốt",
+            "shravan asthikayen"
+          ],
+          [
+            "Pectoral girdle",
+            "上肢帯",
+            "じょうしたい",
+            "Jōshitai",
+            "팔이음뼈",
+            "parieumppyeo",
+            "肩带",
+            "jiān dài",
+            "kiên đới",
+            "ans mekhala"
+          ],
+          [
+            "Sternum",
+            "胸骨",
+            "きょうこつ",
+            "Kyōkotsu",
+            "복장뼈",
+            "bokjangppyeo",
+            "胸骨",
+            "xiōng gǔ",
+            "hung cốt",
+            "urosthi"
+          ],
+          [
+            "Thoracic cage",
+            "胸郭",
+            "きょうかく",
+            "Kyōkaku",
+            "가슴우리",
+            "gaseumuri",
+            "胸廓",
+            "xiōng kuò",
+            "hung quách",
+            "vaksh pinjara"
+          ],
+          [
+            "Ribs",
+            "肋骨",
+            "ろっこつ",
+            "Rokkotsu",
+            "갈비뼈",
+            "galbippyeo",
+            "肋骨",
+            "lè gǔ",
+            "lặc cốt",
+            "pasliyan"
+          ],
+          [
+            "Vertebrae",
+            "椎骨",
+            "ついこつ",
+            "Tsuikotsu",
+            "척추뼈",
+            "cheokchuppyeo",
+            "椎骨",
+            "zhuī gǔ",
+            "chuy cốt",
+            "kasherukayen"
+          ],
+          [
+            "Radius",
+            "橈骨",
+            "とうこつ",
+            "Tōkotsu",
+            "노뼈",
+            "noppyeo",
+            "桡骨",
+            "ráo gǔ",
+            "nhiêu cốt",
+            "rediyas asthi"
+          ],
+          [
+            "Vertebral column",
+            "脊柱",
+            "せきちゅう",
+            "Sekichū",
+            "척주",
+            "cheokju",
+            "脊柱",
+            "jǐ zhù",
+            "tích trụ",
+            "merudand"
+          ],
+          [
+            "Sacrum",
+            "仙骨",
+            "せんこつ",
+            "Senkotsu",
+            "엉치뼈",
+            "eongchippyeo",
+            "骶骨",
+            "dǐ gǔ",
+            "để cốt",
+            "trikasthi"
+          ],
+          [
+            "Coccyx",
+            "尾骨",
+            "びこつ",
+            "Bikotsu",
+            "꼬리뼈",
+            "kkorippyeo",
+            "尾骨",
+            "wěi gǔ",
+            "vĩ cốt",
+            "puchchhasthi"
+          ],
+          [
+            "Upper limbs",
+            "上肢",
+            "じょうし",
+            "Jōshi",
+            "팔",
+            "pal",
+            "上肢",
+            "shàng zhī",
+            "thượng chi",
+            "oopri ang"
+          ],
+          [
+            "Carpal bones",
+            "手根骨",
+            "しゅこんこつ",
+            "Shukonkotsu",
+            "손목뼈",
+            "sonmokppyeo",
+            "腕骨",
+            "wàn gǔ",
+            "uyển cốt",
+            "karpal asthiyan"
+          ],
+          [
+            "Metacarpal bones",
+            "中手骨",
+            "ちゅうしゅこつ",
+            "Chūshukotsu",
+            "손허리뼈",
+            "sonheorippyeo",
+            "掌骨",
+            "zhǎng gǔ",
+            "chưởng cốt",
+            "metakarpal asthiyan"
+          ],
+          [
+            "Phalanges of hand",
+            "指骨",
+            "しこつ",
+            "Shikotsu",
+            "손가락뼈",
+            "sonkarakppyeo",
+            "指骨",
+            "zhǐ gǔ",
+            "chỉ cốt",
+            "haath ki ungliyon ki asthiyan"
+          ],
+          [
+            "Sesamoid bones",
+            "種子骨",
+            "しゅしこつ",
+            "Shushikotsu",
+            "종자뼈",
+            "jongjappyeo",
+            "籽骨",
+            "zǐ gǔ",
+            "tử cốt",
+            "sesamoid asthiyan"
+          ],
+          [
+            "Pelvic girdle",
+            "下肢帯",
+            "かしたい",
+            "Kashitai",
+            "다리이음뼈",
+            "darieumppyeo",
+            "骨盆带",
+            "gǔ pén dài",
+            "cốt bồn đới",
+            "shroni mekhala"
+          ],
+          [
+            "Coxal bone",
+            "寛骨",
+            "かんこつ",
+            "Kankotsu",
+            "볼기뼈",
+            "bolgippyeo",
+            "髋骨",
+            "kuān gǔ",
+            "[髋?] cốt",
+            "koolhe ki asthi"
+          ],
+          [
+            "Femur",
+            "大腿骨",
+            "だいたいこつ",
+            "Daitaikotsu",
+            "넙다리뼈",
+            "neopdarippyeo",
+            "股骨",
+            "gǔ gǔ",
+            "cổ cốt",
+            "fimar asthi"
+          ],
+          [
+            "Patella",
+            "膝蓋骨",
+            "しつがいこつ",
+            "Shitsugaikotsu",
+            "무릎뼈",
+            "mureuppyeo",
+            "髌骨",
+            "bìn gǔ",
+            "[髌?] cốt",
+            "patela"
+          ],
+          [
+            "Tibia",
+            "脛骨",
+            "けいこつ",
+            "Keikotsu",
+            "정강뼈",
+            "jeonggangppyeo",
+            "胫骨",
+            "jìng gǔ",
+            "hĩnh cốt",
+            "tibiya asthi"
+          ],
+          [
+            "Lower limbs",
+            "下肢",
+            "かし",
+            "Kashi",
+            "다리",
+            "dari",
+            "下肢",
+            "xià zhī",
+            "hạ chi",
+            "nichle ang"
+          ],
+          [
+            "Fibula",
+            "腓骨",
+            "ひこつ",
+            "Hikotsu",
+            "종아리뼈",
+            "jongarippyeo",
+            "腓骨",
+            "féi gǔ",
+            "phì cốt",
+            "fibula asthi"
+          ],
+          [
+            "Tarsal bones",
+            "足根骨",
+            "そっこんこつ",
+            "Sokkonkotsu",
+            "발목뼈",
+            "balmokppyeo",
+            "跗骨",
+            "fū gǔ",
+            "phu cốt",
+            "tarsal asthiyan"
+          ],
+          [
+            "Metatarsal bones",
+            "中足骨",
+            "ちゅうそくこつ",
+            "Chūsokukotsu",
+            "발허리뼈",
+            "balheorippyeo",
+            "跖骨",
+            "zhí gǔ",
+            "chích cốt",
+            "metatarsal asthiyan"
+          ],
+          [
+            "Phalanges of foot",
+            "趾骨",
+            "しこつ",
+            "Shikotsu",
+            "발가락뼈",
+            "balgarakppyeo",
+            "趾骨",
+            "zhǐ gǔ",
+            "chỉ cốt",
+            "paon ki ungliyon ki asthiyan"
+          ]
+        ],
+        "classification": [
+          {
+            "systems": [
+              "skeletal"
+            ],
+            "regions": [
+              "upper",
+              "lower"
+            ]
+          },
+          {
+            "systems": [
+              "skeletal"
+            ],
+            "regions": [
+              "head",
+              "thorax",
+              "back"
+            ]
+          },
+          {
+            "systems": [
+              "skeletal"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "skeletal"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "skeletal"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "skeletal"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "skeletal"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "skeletal"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "skeletal"
+            ],
+            "regions": [
+              "upper",
+              "thorax"
+            ]
+          },
+          {
+            "systems": [
+              "skeletal"
+            ],
+            "regions": [
+              "thorax"
+            ]
+          },
+          {
+            "systems": [
+              "skeletal"
+            ],
+            "regions": [
+              "thorax"
+            ]
+          },
+          {
+            "systems": [
+              "skeletal"
+            ],
+            "regions": [
+              "thorax"
+            ]
+          },
+          {
+            "systems": [
+              "skeletal"
+            ],
+            "regions": [
+              "back"
+            ]
+          },
+          {
+            "systems": [
+              "skeletal"
+            ],
+            "regions": [
+              "upper"
+            ]
+          },
+          {
+            "systems": [
+              "skeletal"
+            ],
+            "regions": [
+              "back"
+            ]
+          },
+          {
+            "systems": [
+              "skeletal"
+            ],
+            "regions": [
+              "back",
+              "abdomen"
+            ]
+          },
+          {
+            "systems": [
+              "skeletal"
+            ],
+            "regions": [
+              "back",
+              "abdomen"
+            ]
+          },
+          {
+            "systems": [
+              "skeletal"
+            ],
+            "regions": [
+              "upper"
+            ]
+          },
+          {
+            "systems": [
+              "skeletal"
+            ],
+            "regions": [
+              "upper"
+            ]
+          },
+          {
+            "systems": [
+              "skeletal"
+            ],
+            "regions": [
+              "upper"
+            ]
+          },
+          {
+            "systems": [
+              "skeletal"
+            ],
+            "regions": [
+              "upper"
+            ]
+          },
+          {
+            "systems": [
+              "skeletal"
+            ],
+            "regions": [
+              "upper",
+              "lower"
+            ]
+          },
+          {
+            "systems": [
+              "skeletal"
+            ],
+            "regions": [
+              "abdomen",
+              "lower"
+            ]
+          },
+          {
+            "systems": [
+              "skeletal"
+            ],
+            "regions": [
+              "abdomen",
+              "lower"
+            ]
+          },
+          {
+            "systems": [
+              "skeletal"
+            ],
+            "regions": [
+              "lower"
+            ]
+          },
+          {
+            "systems": [
+              "skeletal"
+            ],
+            "regions": [
+              "lower"
+            ]
+          },
+          {
+            "systems": [
+              "skeletal"
+            ],
+            "regions": [
+              "lower"
+            ]
+          },
+          {
+            "systems": [
+              "skeletal"
+            ],
+            "regions": [
+              "lower"
+            ]
+          },
+          {
+            "systems": [
+              "skeletal"
+            ],
+            "regions": [
+              "lower"
+            ]
+          },
+          {
+            "systems": [
+              "skeletal"
+            ],
+            "regions": [
+              "lower"
+            ]
+          },
+          {
+            "systems": [
+              "skeletal"
+            ],
+            "regions": [
+              "lower"
+            ]
+          },
+          {
+            "systems": [
+              "skeletal"
+            ],
+            "regions": [
+              "lower"
+            ]
+          }
+        ],
+        "multilingual": true,
+        "koStatus": "draft",
+        "hiStatus": "draft_mixed_loanwords",
+        "hvStatus": "draft_reading_from_hanzi"
+      }
+    ],
+    "linkedRows": [
+      {
+        "group": "tongue68-9",
+        "key": "tongue68-9-4",
+        "classification": {
+          "systems": [
+            "skeletal"
+          ],
+          "regions": [
+            "head"
+          ]
+        },
+        "sourceLabel": "Hyoid (1)"
+      },
+      {
+        "group": "axilla-3",
+        "key": "axilla-3-0",
+        "classification": {
+          "systems": [
+            "skeletal"
+          ],
+          "regions": [
+            "upper",
+            "thorax"
+          ]
+        },
+        "sourceLabel": "Clavicle (2)"
+      },
+      {
+        "group": "vocab-1",
+        "key": "vocab-1-2",
+        "classification": {
+          "systems": [
+            "skeletal"
+          ],
+          "regions": [
+            "upper"
+          ]
+        },
+        "sourceLabel": "Scapula (2)"
+      },
+      {
+        "group": "arm-3",
+        "key": "arm-3-0",
+        "classification": {
+          "systems": [
+            "skeletal"
+          ],
+          "regions": [
+            "upper"
+          ]
+        },
+        "sourceLabel": "Humerus (2)"
+      },
+      {
+        "group": "arm-3",
+        "key": "arm-3-1",
+        "classification": {
+          "systems": [
+            "skeletal"
+          ],
+          "regions": [
+            "upper"
+          ]
+        },
+        "sourceLabel": "Ulna (2)"
+      }
+    ],
+    "notes": [
+      "Số đếm trên hình: bộ xương trục 80, bộ xương chi 134. Hình tính 4 xương vừng ở mỗi nhóm chi trên và chi dưới.",
+      "Không dùng tổng 214 của cách đếm này thay cho số lượng xương chuẩn thường được mô tả.",
+      "Phân biệt xương đai chi và xương chi tự do."
+    ],
+    "source": {
+      "edition": "Netter 7e (2019)",
+      "pdfPage": 43,
+      "plate": "BP 4",
+      "sourceLabels": 37,
+      "labelOccurrences": 38,
+      "uniqueMappedTerms": 37,
+      "importedRows": 32,
+      "linkedRows": 5,
+      "labelMap": [
+        {
+          "label": "Appendicular skeleton (134)",
+          "key": "netterbp4-0-0",
+          "kind": "new",
+          "sourceCount": 134
+        },
+        {
+          "label": "Axial skeleton (80)",
+          "key": "netterbp4-0-1",
+          "kind": "new",
+          "sourceCount": 80
+        },
+        {
+          "label": "Skull (22)",
+          "key": "netterbp4-0-2",
+          "kind": "new",
+          "sourceCount": 22
+        },
+        {
+          "label": "Cranium (8)",
+          "key": "netterbp4-0-3",
+          "kind": "new",
+          "sourceCount": 8
+        },
+        {
+          "label": "Face (14)",
+          "key": "netterbp4-0-4",
+          "kind": "new",
+          "sourceCount": 14
+        },
+        {
+          "label": "Skull and associated bones (29)",
+          "key": "netterbp4-0-5",
+          "kind": "new",
+          "sourceCount": 29
+        },
+        {
+          "label": "Associated bones (7)",
+          "key": "netterbp4-0-6",
+          "kind": "new",
+          "sourceCount": 7
+        },
+        {
+          "label": "Auditory ossicles (6)",
+          "key": "netterbp4-0-7",
+          "kind": "new",
+          "sourceCount": 6
+        },
+        {
+          "label": "Hyoid (1)",
+          "key": "tongue68-9-4",
+          "kind": "linked",
+          "sourceCount": 1
+        },
+        {
+          "label": "Pectoral girdle (4)",
+          "key": "netterbp4-0-8",
+          "kind": "new",
+          "sourceCount": 4
+        },
+        {
+          "label": "Clavicle (2)",
+          "key": "axilla-3-0",
+          "kind": "linked",
+          "sourceCount": 2
+        },
+        {
+          "label": "Scapula (2)",
+          "key": "vocab-1-2",
+          "kind": "linked",
+          "sourceCount": 2
+        },
+        {
+          "label": "Sternum (1)",
+          "key": "netterbp4-0-9",
+          "kind": "new",
+          "sourceCount": 1
+        },
+        {
+          "label": "Thoracic cage (25)",
+          "key": "netterbp4-0-10",
+          "kind": "new",
+          "sourceCount": 25
+        },
+        {
+          "label": "Ribs (24)",
+          "key": "netterbp4-0-11",
+          "kind": "new",
+          "sourceCount": 24
+        },
+        {
+          "label": "Humerus (2)",
+          "key": "arm-3-0",
+          "kind": "linked",
+          "sourceCount": 2
+        },
+        {
+          "label": "Vertebrae (24)",
+          "key": "netterbp4-0-12",
+          "kind": "new",
+          "sourceCount": 24
+        },
+        {
+          "label": "Radius (2)",
+          "key": "netterbp4-0-13",
+          "kind": "new",
+          "sourceCount": 2
+        },
+        {
+          "label": "Vertebral column (26)",
+          "key": "netterbp4-0-14",
+          "kind": "new",
+          "sourceCount": 26
+        },
+        {
+          "label": "Sacrum (1)",
+          "key": "netterbp4-0-15",
+          "kind": "new",
+          "sourceCount": 1
+        },
+        {
+          "label": "Ulna (2)",
+          "key": "arm-3-1",
+          "kind": "linked",
+          "sourceCount": 2
+        },
+        {
+          "label": "Coccyx (1)",
+          "key": "netterbp4-0-16",
+          "kind": "new",
+          "sourceCount": 1
+        },
+        {
+          "label": "Upper limbs (64)",
+          "key": "netterbp4-0-17",
+          "kind": "new",
+          "sourceCount": 64
+        },
+        {
+          "label": "Carpal bones (16)",
+          "key": "netterbp4-0-18",
+          "kind": "new",
+          "sourceCount": 16
+        },
+        {
+          "label": "Metacarpal bones (10)",
+          "key": "netterbp4-0-19",
+          "kind": "new",
+          "sourceCount": 10
+        },
+        {
+          "label": "Phalanges (proximal, middle, distal) (28)",
+          "key": "netterbp4-0-20",
+          "kind": "new",
+          "sourceCount": 28
+        },
+        {
+          "label": "Sesamoid bones (4)",
+          "key": "netterbp4-0-21",
+          "kind": "new",
+          "sourceCount": 4,
+          "sourceRegion": "upper"
+        },
+        {
+          "label": "Pelvic girdle (2)",
+          "key": "netterbp4-0-22",
+          "kind": "new",
+          "sourceCount": 2
+        },
+        {
+          "label": "Coxal bone (2)",
+          "key": "netterbp4-0-23",
+          "kind": "new",
+          "sourceCount": 2
+        },
+        {
+          "label": "Femur (2)",
+          "key": "netterbp4-0-24",
+          "kind": "new",
+          "sourceCount": 2
+        },
+        {
+          "label": "Patella (2)",
+          "key": "netterbp4-0-25",
+          "kind": "new",
+          "sourceCount": 2
+        },
+        {
+          "label": "Tibia (2)",
+          "key": "netterbp4-0-26",
+          "kind": "new",
+          "sourceCount": 2
+        },
+        {
+          "label": "Lower limbs (64)",
+          "key": "netterbp4-0-27",
+          "kind": "new",
+          "sourceCount": 64
+        },
+        {
+          "label": "Fibula (2)",
+          "key": "netterbp4-0-28",
+          "kind": "new",
+          "sourceCount": 2
+        },
+        {
+          "label": "Tarsal bones (14)",
+          "key": "netterbp4-0-29",
+          "kind": "new",
+          "sourceCount": 14
+        },
+        {
+          "label": "Metatarsal bones (10)",
+          "key": "netterbp4-0-30",
+          "kind": "new",
+          "sourceCount": 10
+        },
+        {
+          "label": "Phalanges (28)",
+          "key": "netterbp4-0-31",
+          "kind": "new",
+          "sourceCount": 28
+        },
+        {
+          "label": "Sesamoid bones (4)",
+          "key": "netterbp4-0-21",
+          "kind": "repeated_or_contextual",
+          "sourceCount": 4,
+          "sourceRegion": "lower"
+        }
+      ],
+      "translationStatus": "draft",
+      "issues": [
+        "Giữ số đếm nguyên nguồn, không tự sửa về 206. Âm Hán Việt 髋 và 髌 chưa xác minh."
+      ]
+    },
+    "notePolicy": "anatomy-only-v1"
+  },
+  {
+    "id": "netterbp5",
+    "label": "BP 5 · Các loại khớp hoạt dịch",
+    "title": "Các loại khớp hoạt dịch",
+    "desc": "Bonus Plate BP 5 · PDF 44",
+    "groups": [
+      {
+        "id": "netterbp5-0",
+        "title": "Thành phần và phân loại khớp",
+        "headers": [
+          "English",
+          "Kanji / Kana",
+          "Hiragana",
+          "Romaji",
+          "Korean (Hangul)",
+          "Korean Romanization",
+          "Chinese (Hanzi)",
+          "Pinyin",
+          "Hán Việt",
+          "Hindi (Latin)"
+        ],
+        "rows": [
+          [
+            "Metaphyseal bone",
+            "骨幹端の骨",
+            "こっかんたんのほね",
+            "Kokkantan no hone",
+            "뼈몸통끝의 뼈",
+            "ppyeomomtongkkeutui ppyeo",
+            "干骺端骨",
+            "gàn hóu duān gǔ",
+            "can [骺?] đoan cốt",
+            "metafiziyal asthi"
+          ],
+          [
+            "Subchondral bone",
+            "軟骨下骨",
+            "なんこつかこつ",
+            "Nankotsukakotsu",
+            "연골밑뼈",
+            "yeongolmitppyeo",
+            "软骨下骨",
+            "ruǎn gǔ xià gǔ",
+            "nhuyễn cốt hạ cốt",
+            "upasthi ke neeche ki asthi"
+          ],
+          [
+            "Articular cartilage",
+            "関節軟骨",
+            "かんせつなんこつ",
+            "Kansetsu nankotsu",
+            "관절연골",
+            "gwanjeolyeongol",
+            "关节软骨",
+            "guān jié ruǎn gǔ",
+            "quan tiết nhuyễn cốt",
+            "sandhi upasthi"
+          ],
+          [
+            "Synovium",
+            "滑膜",
+            "かつまく",
+            "Katsumaku",
+            "윤활막",
+            "yunhwalmak",
+            "滑膜",
+            "huá mó",
+            "hoạt mạc",
+            "sinoviyal jhilli"
+          ],
+          [
+            "Meniscus",
+            "半月板",
+            "はんげつばん",
+            "Hangetsuban",
+            "반달연골",
+            "bandaryeongol",
+            "半月板",
+            "bàn yuè bǎn",
+            "bán nguyệt bản",
+            "meniskas"
+          ],
+          [
+            "Fibrous capsule",
+            "線維性関節包",
+            "せんいせいかんせつほう",
+            "Sen'isei kansetsuhō",
+            "섬유성 관절주머니",
+            "seomyuseong gwanjeoljumeoni",
+            "纤维性关节囊",
+            "xiān wéi xìng guān jié náng",
+            "tiêm duy tính quan tiết nang",
+            "tantumay sandhi samput"
+          ],
+          [
+            "Dens",
+            "歯突起",
+            "しとっき",
+            "Shitokki",
+            "치아돌기",
+            "chiadolgi",
+            "齿突",
+            "chǐ tū",
+            "xỉ đột",
+            "dens pravardh"
+          ],
+          [
+            "Atlas",
+            "環椎",
+            "かんつい",
+            "Kantsui",
+            "고리뼈",
+            "gorippyeo",
+            "寰椎",
+            "huán zhuī",
+            "hoàn chuy",
+            "atlas kasheruka"
+          ],
+          [
+            "Axis (C2 vertebra)",
+            "軸椎",
+            "じくつい",
+            "Jikutsui",
+            "중쇠뼈",
+            "jungsoeppyeo",
+            "枢椎",
+            "shū zhuī",
+            "xu chuy",
+            "aksis kasheruka"
+          ],
+          [
+            "Hinge joint",
+            "蝶番関節",
+            "ちょうつがいかんせつ",
+            "Chōtsugai kansetsu",
+            "경첩관절",
+            "gyeongcheopgwanjeol",
+            "滑车关节",
+            "huá chē guān jié",
+            "hoạt xa quan tiết",
+            "hinge sandhi"
+          ],
+          [
+            "Pivot joint",
+            "車軸関節",
+            "しゃじくかんせつ",
+            "Shajiku kansetsu",
+            "중쇠관절",
+            "jungsoegwanjeol",
+            "车轴关节",
+            "chē zhóu guān jié",
+            "xa trục quan tiết",
+            "dhuri sandhi"
+          ],
+          [
+            "First metacarpal bone",
+            "第1中手骨",
+            "だいいちちゅうしゅこつ",
+            "Daiichi chūshukotsu",
+            "첫째손허리뼈",
+            "cheotjaesonheorippyeo",
+            "第一掌骨",
+            "dì yī zhǎng gǔ",
+            "đệ nhất chưởng cốt",
+            "pahli metakarpal asthi"
+          ],
+          [
+            "Trapezium",
+            "大菱形骨",
+            "だいりょうけいこつ",
+            "Dairyōkeikotsu",
+            "큰마름뼈",
+            "keunmareumppyeo",
+            "大多角骨",
+            "dà duō jiǎo gǔ",
+            "đại đa giác cốt",
+            "trapeziyam asthi"
+          ],
+          [
+            "Saddle joint",
+            "鞍関節",
+            "あんかんせつ",
+            "An kansetsu",
+            "안장관절",
+            "anjang gwanjeol",
+            "鞍状关节",
+            "ān zhuàng guān jié",
+            "an trạng quan tiết",
+            "saddle sandhi"
+          ],
+          [
+            "Condyloid joint",
+            "顆状関節",
+            "かじょうかんせつ",
+            "Kajō kansetsu",
+            "융기관절",
+            "yunggigwanjeol",
+            "髁状关节",
+            "kē zhuàng guān jié",
+            "khỏa trạng quan tiết",
+            "kondyloid sandhi"
+          ],
+          [
+            "Acetabulum",
+            "寛骨臼",
+            "かんこつきゅう",
+            "Kankotsukyū",
+            "절구",
+            "jeolgu",
+            "髋臼",
+            "kuān jiù",
+            "[髋?] cữu",
+            "asetabyulam"
+          ],
+          [
+            "Acromioclavicular joint",
+            "肩鎖関節",
+            "けんさかんせつ",
+            "Kensa kansetsu",
+            "봉우리빗장관절",
+            "bonguribitjanggwanjeol",
+            "肩锁关节",
+            "jiān suǒ guān jié",
+            "kiên tỏa quan tiết",
+            "akromiyoklavikular sandhi"
+          ],
+          [
+            "Ball-and-socket joint",
+            "球関節",
+            "きゅうかんせつ",
+            "Kyū kansetsu",
+            "절구관절",
+            "jeolgugwanjeol",
+            "球窝关节",
+            "qiú wō guān jié",
+            "cầu oa quan tiết",
+            "gend-katora sandhi"
+          ],
+          [
+            "Plane joint",
+            "平面関節",
+            "へいめんかんせつ",
+            "Heimen kansetsu",
+            "평면관절",
+            "pyeongmyeongwanjeol",
+            "平面关节",
+            "píng miàn guān jié",
+            "bình diện quan tiết",
+            "samatal sandhi"
+          ]
+        ],
+        "classification": [
+          {
+            "systems": [
+              "skeletal"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "skeletal"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "skeletal"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "skeletal"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "skeletal"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "skeletal"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "skeletal"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "skeletal"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "skeletal"
+            ],
+            "regions": [
+              "head"
+            ]
+          },
+          {
+            "systems": [
+              "skeletal"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "skeletal"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "skeletal"
+            ],
+            "regions": [
+              "upper"
+            ]
+          },
+          {
+            "systems": [
+              "skeletal"
+            ],
+            "regions": [
+              "upper"
+            ]
+          },
+          {
+            "systems": [
+              "skeletal"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "skeletal"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "skeletal"
+            ],
+            "regions": [
+              "lower"
+            ]
+          },
+          {
+            "systems": [
+              "skeletal"
+            ],
+            "regions": [
+              "upper"
+            ]
+          },
+          {
+            "systems": [
+              "skeletal"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "skeletal"
+            ],
+            "regions": []
+          }
+        ],
+        "multilingual": true,
+        "koStatus": "draft",
+        "hiStatus": "draft_mixed_loanwords",
+        "hvStatus": "draft_reading_from_hanzi"
+      }
+    ],
+    "linkedRows": [
+      {
+        "group": "arm-3",
+        "key": "arm-3-0",
+        "classification": {
+          "systems": [
+            "skeletal"
+          ],
+          "regions": [
+            "upper"
+          ]
+        },
+        "sourceLabel": "Humerus"
+      },
+      {
+        "group": "arm-3",
+        "key": "arm-3-1",
+        "classification": {
+          "systems": [
+            "skeletal"
+          ],
+          "regions": [
+            "upper"
+          ]
+        },
+        "sourceLabel": "Ulna of the elbow’s hinge joint"
+      },
+      {
+        "group": "netterbp4-0",
+        "key": "netterbp4-0-24",
+        "classification": {
+          "systems": [
+            "skeletal"
+          ],
+          "regions": [
+            "lower"
+          ]
+        },
+        "sourceLabel": "Femur"
+      },
+      {
+        "group": "netterbp4-0",
+        "key": "netterbp4-0-26",
+        "classification": {
+          "systems": [
+            "skeletal"
+          ],
+          "regions": [
+            "lower"
+          ]
+        },
+        "sourceLabel": "Tibia of the knee’s condyloid joint"
+      },
+      {
+        "group": "axilla-3",
+        "key": "axilla-3-2",
+        "classification": {
+          "systems": [
+            "skeletal"
+          ],
+          "regions": [
+            "upper"
+          ]
+        },
+        "sourceLabel": "Acromion"
+      },
+      {
+        "group": "axilla-3",
+        "key": "axilla-3-0",
+        "classification": {
+          "systems": [
+            "skeletal"
+          ],
+          "regions": [
+            "upper",
+            "thorax"
+          ]
+        },
+        "sourceLabel": "Clavicle"
+      }
+    ],
+    "notes": [
+      "Hình nêu sáu loại khớp: bản lề, trụ, yên, lồi cầu, chỏm cầu và phẳng.",
+      "Ví dụ: khuỷu, đội–trục, cổ tay–bàn tay ngón cái, gối, háng và cùng vai–đòn.",
+      "Khớp gối được mô tả là condyloid theo hình; cách phân loại có thể khác giữa tài liệu."
+    ],
+    "source": {
+      "edition": "Netter 7e (2019)",
+      "pdfPage": 44,
+      "plate": "BP 5",
+      "sourceLabels": 26,
+      "labelOccurrences": 27,
+      "uniqueMappedTerms": 25,
+      "importedRows": 19,
+      "linkedRows": 6,
+      "labelMap": [
+        {
+          "label": "Metaphyseal bone",
+          "key": "netterbp5-0-0",
+          "kind": "new"
+        },
+        {
+          "label": "Subchondral bone",
+          "key": "netterbp5-0-1",
+          "kind": "new"
+        },
+        {
+          "label": "Articular cartilage",
+          "key": "netterbp5-0-2",
+          "kind": "new"
+        },
+        {
+          "label": "Synovium",
+          "key": "netterbp5-0-3",
+          "kind": "new"
+        },
+        {
+          "label": "Meniscus",
+          "key": "netterbp5-0-4",
+          "kind": "new"
+        },
+        {
+          "label": "Fibrous capsule",
+          "key": "netterbp5-0-5",
+          "kind": "new"
+        },
+        {
+          "label": "Articular cartilage",
+          "key": "netterbp5-0-2",
+          "kind": "repeated_or_contextual"
+        },
+        {
+          "label": "Humerus",
+          "key": "arm-3-0",
+          "kind": "linked"
+        },
+        {
+          "label": "Ulna of the elbow’s hinge joint",
+          "key": "arm-3-1",
+          "kind": "linked"
+        },
+        {
+          "label": "Dens",
+          "key": "netterbp5-0-6",
+          "kind": "new"
+        },
+        {
+          "label": "Atlas",
+          "key": "netterbp5-0-7",
+          "kind": "new"
+        },
+        {
+          "label": "Axis of the atlantoaxial pivot joint",
+          "key": "netterbp5-0-8",
+          "kind": "new"
+        },
+        {
+          "label": "A. Hinge",
+          "key": "netterbp5-0-9",
+          "kind": "new"
+        },
+        {
+          "label": "B. Pivot",
+          "key": "netterbp5-0-10",
+          "kind": "new"
+        },
+        {
+          "label": "Metacarpal of the thumb’s saddle joint",
+          "key": "netterbp5-0-11",
+          "kind": "new"
+        },
+        {
+          "label": "Femur",
+          "key": "netterbp4-0-24",
+          "kind": "linked"
+        },
+        {
+          "label": "Trapezium bone",
+          "key": "netterbp5-0-12",
+          "kind": "new"
+        },
+        {
+          "label": "Tibia of the knee’s condyloid joint",
+          "key": "netterbp4-0-26",
+          "kind": "linked"
+        },
+        {
+          "label": "C. Saddle",
+          "key": "netterbp5-0-13",
+          "kind": "new"
+        },
+        {
+          "label": "D. Condyloid",
+          "key": "netterbp5-0-14",
+          "kind": "new"
+        },
+        {
+          "label": "Acetabulum",
+          "key": "netterbp5-0-15",
+          "kind": "new"
+        },
+        {
+          "label": "Acromioclavicular plane joint at the shoulder: plane joint between the acromion of the scapula and clavicle",
+          "key": "netterbp5-0-16",
+          "kind": "new"
+        },
+        {
+          "label": "Acromion",
+          "key": "axilla-3-2",
+          "kind": "linked"
+        },
+        {
+          "label": "Clavicle",
+          "key": "axilla-3-0",
+          "kind": "linked"
+        },
+        {
+          "label": "Femur of the hip’s ball-and-socket joint: acetabulum of the coxal bone forms the “socket” of this joint",
+          "key": "netterbp4-0-24",
+          "kind": "repeated_or_contextual"
+        },
+        {
+          "label": "E. Ball-and-socket",
+          "key": "netterbp5-0-17",
+          "kind": "new"
+        },
+        {
+          "label": "F. Plane",
+          "key": "netterbp5-0-18",
+          "kind": "new"
+        }
+      ],
+      "translationStatus": "draft",
+      "issues": [
+        "Các chú thích dài giữ trong ánh xạ nguồn. Âm Hán Việt 骺 và 髋 chưa xác minh."
+      ]
+    },
+    "notePolicy": "anatomy-only-v1"
+  },
+  {
+    "id": "netterbp6",
+    "label": "BP 6 · Mô liên kết và sụn khớp",
+    "title": "Mô liên kết và sụn khớp",
+    "desc": "Bonus Plate BP 6 · PDF 45",
+    "groups": [
+      {
+        "id": "netterbp6-0",
+        "title": "Tế bào, sợi và cấu trúc khớp",
+        "headers": [
+          "English",
+          "Kanji / Kana",
+          "Hiragana",
+          "Romaji",
+          "Korean (Hangul)",
+          "Korean Romanization",
+          "Chinese (Hanzi)",
+          "Pinyin",
+          "Hán Việt",
+          "Hindi (Latin)"
+        ],
+        "rows": [
+          [
+            "Amorphous matrix",
+            "無定形基質",
+            "むていけいきしつ",
+            "Muteikei kishitsu",
+            "무정형기질",
+            "mujeonghyeonggijil",
+            "无定形基质",
+            "wú dìng xíng jī zhì",
+            "vô định hình cơ chất",
+            "aakarrahit matriks"
+          ],
+          [
+            "Fibroblast",
+            "線維芽細胞",
+            "せんいがさいぼう",
+            "Sen'iga saibō",
+            "섬유모세포",
+            "seomyumosepo",
+            "成纤维细胞",
+            "chéng xiān wéi xì bāo",
+            "thành tiêm duy tế bào",
+            "faibroblast"
+          ],
+          [
+            "Collagen fibers",
+            "膠原線維",
+            "こうげんせんい",
+            "Kōgen sen'i",
+            "아교섬유",
+            "agyoseomyu",
+            "胶原纤维",
+            "jiāo yuán xiān wéi",
+            "giao nguyên tiêm duy",
+            "kolajen tantu"
+          ],
+          [
+            "Macrophage",
+            "マクロファージ",
+            "まくろふぁーじ",
+            "Makurofāji",
+            "큰포식세포",
+            "keunposiksepo",
+            "巨噬细胞",
+            "jù shì xì bāo",
+            "cự phệ tế bào",
+            "makrofej"
+          ],
+          [
+            "Reticular fibers",
+            "細網線維",
+            "さいもうせんい",
+            "Saimō sen'i",
+            "그물섬유",
+            "geumulseomyu",
+            "网状纤维",
+            "wǎng zhuàng xiān wéi",
+            "võng trạng tiêm duy",
+            "jaalidar tantu"
+          ],
+          [
+            "Lymphocyte",
+            "リンパ球",
+            "りんぱきゅう",
+            "Rinpa kyū",
+            "림프구",
+            "rimpeugu",
+            "淋巴细胞",
+            "lín bā xì bāo",
+            "lâm ba tế bào",
+            "limfosait"
+          ],
+          [
+            "Monocyte",
+            "単球",
+            "たんきゅう",
+            "Tankyū",
+            "단핵구",
+            "danhaekgu",
+            "单核细胞",
+            "dān hé xì bāo",
+            "đơn hạch tế bào",
+            "monosait"
+          ],
+          [
+            "Capillary",
+            "毛細血管",
+            "もうさいけっかん",
+            "Mōsai kekkan",
+            "모세혈관",
+            "mosehyeolgwan",
+            "毛细血管",
+            "máo xì xuè guǎn",
+            "mao tế huyết quản",
+            "keshika"
+          ],
+          [
+            "Red blood cell",
+            "赤血球",
+            "せっけっきゅう",
+            "Sekkekkyū",
+            "적혈구",
+            "jeokhyeolgu",
+            "红细胞",
+            "hóng xì bāo",
+            "hồng tế bào",
+            "laal rakt koshika"
+          ],
+          [
+            "Mast cell",
+            "肥満細胞",
+            "ひまんさいぼう",
+            "Himan saibō",
+            "비만세포",
+            "bimansepo",
+            "肥大细胞",
+            "féi dà xì bāo",
+            "phì đại tế bào",
+            "mast sel"
+          ],
+          [
+            "Endothelial cell",
+            "内皮細胞",
+            "ないひさいぼう",
+            "Naihi saibō",
+            "내피세포",
+            "naepisepo",
+            "内皮细胞",
+            "nèi pí xì bāo",
+            "nội bì tế bào",
+            "endotheliyal koshika"
+          ],
+          [
+            "Fat cells",
+            "脂肪細胞",
+            "しぼうさいぼう",
+            "Shibō saibō",
+            "지방세포",
+            "jibangsepo",
+            "脂肪细胞",
+            "zhī fáng xì bāo",
+            "chi phương tế bào",
+            "vasa koshikayen"
+          ],
+          [
+            "Pericyte",
+            "周皮細胞",
+            "しゅうひさいぼう",
+            "Shūhi saibō",
+            "혈관주위세포",
+            "hyeolgwanjuwisepo",
+            "周细胞",
+            "zhōu xì bāo",
+            "chu tế bào",
+            "perisait"
+          ],
+          [
+            "Loose connective tissue",
+            "疎性結合組織",
+            "そせいけつごうそしき",
+            "Sosei ketsugō soshiki",
+            "성긴결합조직",
+            "seonggingyeolhapjojik",
+            "疏松结缔组织",
+            "shū sōng jié dì zǔ zhī",
+            "sơ tùng kết đế tổ chức",
+            "dhila sanyoji ootak"
+          ],
+          [
+            "Eosinophil",
+            "好酸球",
+            "こうさんきゅう",
+            "Kōsankyū",
+            "호산구",
+            "hosangu",
+            "嗜酸性粒细胞",
+            "shì suān xìng lì xì bāo",
+            "thị toan tính lạp tế bào",
+            "eosinofil"
+          ],
+          [
+            "Plasma cell",
+            "形質細胞",
+            "けいしつさいぼう",
+            "Keishitsu saibō",
+            "형질세포",
+            "hyeongjilsepo",
+            "浆细胞",
+            "jiāng xì bāo",
+            "tương tế bào",
+            "plazma sel"
+          ],
+          [
+            "Longitudinal bundles of collagen and/or elastic fibers",
+            "膠原線維および弾性線維の縦走束",
+            "こうげんせんいおよびだんせいせんいのじゅうそうそく",
+            "Kōgen sen'i oyobi dansei sen'i no jūsōsoku",
+            "아교섬유 및 탄력섬유의 세로 다발",
+            "agyoseomyu mit tallyeokseomyuui sero dabal",
+            "胶原和或弹性纤维的纵行束",
+            "jiāo yuán hé huò tán xìng xiān wéi de zòng xíng shù",
+            "giao nguyên hòa hoặc đàn tính tiêm duy đích tung hành thúc",
+            "kolajen aur ya lachile tantuon ke anudairghya guchchhe"
+          ],
+          [
+            "Dense connective tissue",
+            "密性結合組織",
+            "みっせいけつごうそしき",
+            "Missei ketsugō soshiki",
+            "치밀결합조직",
+            "chimilgyeolhapjojik",
+            "致密结缔组织",
+            "zhì mì jié dì zǔ zhī",
+            "trí mật kết đế tổ chức",
+            "ghana sanyoji ootak"
+          ],
+          [
+            "Fibroblast nuclei",
+            "線維芽細胞の核",
+            "せんいがさいぼうのかく",
+            "Sen'iga saibō no kaku",
+            "섬유모세포의 핵",
+            "seomyumosepoui haek",
+            "成纤维细胞核",
+            "chéng xiān wéi xì bāo hé",
+            "thành tiêm duy tế bào hạch",
+            "faibroblast ke kendra"
+          ],
+          [
+            "Transverse fibers of loose connective tissue",
+            "疎性結合組織の横走線維",
+            "そせいけつごうそしきのおうそうせんい",
+            "Sosei ketsugō soshiki no ōsō sen'i",
+            "성긴결합조직의 가로섬유",
+            "seonggingyeolhapjojigui garoseomyu",
+            "疏松结缔组织的横行纤维",
+            "shū sōng jié dì zǔ zhī de héng xíng xiān wéi",
+            "sơ tùng kết đế tổ chức đích hoành hành tiêm duy",
+            "dhile sanyoji ootak ke anuprasth tantu"
+          ],
+          [
+            "Joint capsule",
+            "関節包",
+            "かんせつほう",
+            "Kansetsuhō",
+            "관절주머니",
+            "gwanjeoljumeoni",
+            "关节囊",
+            "guān jié náng",
+            "quan tiết nang",
+            "sandhi samput"
+          ],
+          [
+            "Articular surface",
+            "関節面",
+            "かんせつめん",
+            "Kansetsumen",
+            "관절면",
+            "gwanjeolmyeon",
+            "关节面",
+            "guān jié miàn",
+            "quan tiết diện",
+            "sandhi satah"
+          ]
+        ],
+        "classification": [
+          {
+            "systems": [],
+            "regions": []
+          },
+          {
+            "systems": [],
+            "regions": []
+          },
+          {
+            "systems": [],
+            "regions": []
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [],
+            "regions": []
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [],
+            "regions": []
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [],
+            "regions": []
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [],
+            "regions": []
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "circulatory"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [],
+            "regions": []
+          },
+          {
+            "systems": [],
+            "regions": []
+          },
+          {
+            "systems": [],
+            "regions": []
+          },
+          {
+            "systems": [],
+            "regions": []
+          },
+          {
+            "systems": [
+              "skeletal"
+            ],
+            "regions": []
+          },
+          {
+            "systems": [
+              "skeletal"
+            ],
+            "regions": []
+          }
+        ],
+        "multilingual": true,
+        "koStatus": "draft",
+        "hiStatus": "draft_mixed_loanwords",
+        "hvStatus": "draft_reading_from_hanzi"
+      }
+    ],
+    "linkedRows": [
+      {
+        "group": "vocab-0",
+        "key": "vocab-0-45",
+        "classification": {
+          "systems": [
+            "sensory"
+          ],
+          "regions": []
+        },
+        "sourceLabel": "Elastic fibers"
+      },
+      {
+        "group": "netterbp5-0",
+        "key": "netterbp5-0-2",
+        "classification": {
+          "systems": [
+            "skeletal"
+          ],
+          "regions": []
+        },
+        "sourceLabel": "Articular cartilage"
+      },
+      {
+        "group": "netterbp5-0",
+        "key": "netterbp5-0-1",
+        "classification": {
+          "systems": [
+            "skeletal"
+          ],
+          "regions": []
+        },
+        "sourceLabel": "Subchondral bone"
+      },
+      {
+        "group": "arm-4",
+        "key": "arm-4-0",
+        "classification": {
+          "systems": [
+            "muscular"
+          ],
+          "regions": []
+        },
+        "sourceLabel": "Tendon sectioned longitudinally and transversely"
+      },
+      {
+        "group": "netterbp5-0",
+        "key": "netterbp5-0-3",
+        "classification": {
+          "systems": [
+            "skeletal"
+          ],
+          "regions": []
+        },
+        "sourceLabel": "Synovial membrane"
+      },
+      {
+        "group": "vocab-1",
+        "key": "vocab-1-8",
+        "classification": {
+          "systems": [
+            "skeletal"
+          ],
+          "regions": [
+            "lower"
+          ]
+        },
+        "sourceLabel": "Hip joint and articular surface"
+      }
+    ],
+    "notes": [
+      "Hình phân biệt mô liên kết thưa và đặc qua tế bào, chất nền và các bó sợi.",
+      "Gân minh họa mô liên kết đặc.",
+      "Sụn khớp phủ mặt khớp và liên quan với xương dưới sụn; hình thể hiện bao khớp và màng hoạt dịch."
+    ],
+    "source": {
+      "edition": "Netter 7e (2019)",
+      "pdfPage": 45,
+      "plate": "BP 6",
+      "sourceLabels": 29,
+      "labelOccurrences": 31,
+      "uniqueMappedTerms": 28,
+      "importedRows": 22,
+      "linkedRows": 6,
+      "labelMap": [
+        {
+          "label": "Amorphous matrix",
+          "key": "netterbp6-0-0",
+          "kind": "new"
+        },
+        {
+          "label": "Fibroblast",
+          "key": "netterbp6-0-1",
+          "kind": "new"
+        },
+        {
+          "label": "Collagen fibers",
+          "key": "netterbp6-0-2",
+          "kind": "new"
+        },
+        {
+          "label": "Macrophage",
+          "key": "netterbp6-0-3",
+          "kind": "new"
+        },
+        {
+          "label": "Elastic fibers",
+          "key": "vocab-0-45",
+          "kind": "linked"
+        },
+        {
+          "label": "Reticular fibers",
+          "key": "netterbp6-0-4",
+          "kind": "new"
+        },
+        {
+          "label": "Lymphocyte",
+          "key": "netterbp6-0-5",
+          "kind": "new"
+        },
+        {
+          "label": "Monocyte",
+          "key": "netterbp6-0-6",
+          "kind": "new"
+        },
+        {
+          "label": "Capillary",
+          "key": "netterbp6-0-7",
+          "kind": "new"
+        },
+        {
+          "label": "Red blood cell",
+          "key": "netterbp6-0-8",
+          "kind": "new"
+        },
+        {
+          "label": "Mast cell",
+          "key": "netterbp6-0-9",
+          "kind": "new"
+        },
+        {
+          "label": "Endothelial cell",
+          "key": "netterbp6-0-10",
+          "kind": "new"
+        },
+        {
+          "label": "Fat cells",
+          "key": "netterbp6-0-11",
+          "kind": "new"
+        },
+        {
+          "label": "Pericyte",
+          "key": "netterbp6-0-12",
+          "kind": "new"
+        },
+        {
+          "label": "Macrophage",
+          "key": "netterbp6-0-3",
+          "kind": "repeated_or_contextual"
+        },
+        {
+          "label": "Section of loose connective tissue",
+          "key": "netterbp6-0-13",
+          "kind": "new"
+        },
+        {
+          "label": "Eosinophil",
+          "key": "netterbp6-0-14",
+          "kind": "new"
+        },
+        {
+          "label": "Plasma cell",
+          "key": "netterbp6-0-15",
+          "kind": "new"
+        },
+        {
+          "label": "Articular cartilage",
+          "key": "netterbp5-0-2",
+          "kind": "linked"
+        },
+        {
+          "label": "Longitudinal bundles of collagen and/or elastic fibers",
+          "key": "netterbp6-0-16",
+          "kind": "new"
+        },
+        {
+          "label": "Subchondral bone",
+          "key": "netterbp5-0-1",
+          "kind": "linked"
+        },
+        {
+          "label": "Tendon sectioned longitudinally and transversely",
+          "key": "arm-4-0",
+          "kind": "linked"
+        },
+        {
+          "label": "Dense connective tissue",
+          "key": "netterbp6-0-17",
+          "kind": "new"
+        },
+        {
+          "label": "Fibroblast nuclei",
+          "key": "netterbp6-0-18",
+          "kind": "new"
+        },
+        {
+          "label": "Transverse fibers of loose connective tissue",
+          "key": "netterbp6-0-19",
+          "kind": "new"
+        },
+        {
+          "label": "Articular cartilage",
+          "key": "netterbp5-0-2",
+          "kind": "repeated_or_contextual"
+        },
+        {
+          "label": "Synovial membrane",
+          "key": "netterbp5-0-3",
+          "kind": "linked"
+        },
+        {
+          "label": "Joint capsule",
+          "key": "netterbp6-0-20",
+          "kind": "new"
+        },
+        {
+          "label": "Hip joint and articular surface",
+          "key": "vocab-1-8",
+          "kind": "linked"
+        },
+        {
+          "label": "Joint with cartilage-covered articular surfaces",
+          "key": "netterbp6-0-21",
+          "kind": "new"
+        },
+        {
+          "label": "Architecture of articular cartilage and subchondral bone",
+          "key": "netterbp5-0-2",
+          "kind": "repeated_or_contextual"
+        }
+      ],
+      "translationStatus": "draft",
+      "issues": [
+        "Thuật ngữ vi thể cần thẩm định; chú thích tổng hợp được giữ ở ánh xạ nguồn."
+      ]
     },
     "notePolicy": "anatomy-only-v1"
   }
