@@ -20,7 +20,7 @@ const norm=s=>String(s).normalize('NFD').replace(/\p{M}/gu,'').toLowerCase().rep
 function el(tag,cls,txt){const e=document.createElement(tag);if(cls)e.className=cls;if(txt!==undefined)e.textContent=txt;return e;}
 function match(values){let words=norm(q.value.trim()).split(/\s+/).filter(Boolean);let hay=norm(values.join(' '));return words.every(w=>hay.includes(w));}
 function save(){try{localStorage.setItem('anatomy-jp-atlas-stars-v1',JSON.stringify([...saved]));}catch(e){storageOK=false;}}
-function tabButtons(){tabs.replaceChildren();[{id:'dictionary',label:'Từ điển'},{id:'systems',label:'Hệ cơ quan'},{id:'regions',label:'Phân vùng'},{id:'flash',label:'Ôn tập Flashcard'},...data,{id:'contribute',label:'📷 Đóng góp hình ảnh'},{id:'saved',label:'☆ Đã lưu ('+saved.size+')'}].forEach(t=>{let b=el('button','tab',t.label);b.type='button';b.id='tab-'+t.id;b.setAttribute('role','tab');b.setAttribute('aria-controls','main');b.setAttribute('aria-selected',String(active===t.id));b.onclick=()=>{active=t.id;all.checked=active==='dictionary';q.value='';render();window.scrollTo({top:0,behavior:'auto'});document.getElementById('tab-'+t.id)?.scrollIntoView({block:'nearest',inline:'nearest'});};tabs.append(b);});}
+function tabButtons(){tabs.replaceChildren();[{id:'dictionary',label:'Từ điển'},{id:'systems',label:'Hệ cơ quan'},{id:'regions',label:'Phân vùng'},{id:'flash',label:'Ôn tập Flashcard'},...data.filter(t=>!numberedPlate(t)),{id:'contribute',label:'📷 Đóng góp hình ảnh'},{id:'saved',label:'☆ Đã lưu ('+saved.size+')'}].forEach(t=>{let b=el('button','tab',t.label);b.type='button';b.id='tab-'+t.id;b.setAttribute('role','tab');b.setAttribute('aria-controls','main');b.setAttribute('aria-selected',String(active===t.id));b.onclick=()=>{active=t.id;all.checked=active==='dictionary';q.value='';render();window.scrollTo({top:0,behavior:'auto'});document.getElementById('tab-'+t.id)?.scrollIntoView({block:'nearest',inline:'nearest'});};tabs.append(b);});}
 function header(t){let h=el('div','intro');h.append(el('h2','',t.title));if(t.jp)h.append(el('div','jp',t.jp),el('p','reading',t.reading));if(t.desc)h.append(el('p','sub',t.desc));main.append(h);}
 function notes(t){if(t.notes?.length){let n=el('aside','notes');n.append(el('h3','','Điểm cần nhớ'));t.notes.forEach(s=>n.append(el('p','',s)));main.append(n);}if(t.referenceNotes?.length){let n=el('details','notes');n.append(el('summary','','Ghi chú thuật ngữ, nguồn và kiểm chứng'));t.referenceNotes.forEach(s=>n.append(el('p','',s)));main.append(n);}}
 function cards(t){if(!t.intro)return;let c=el('div','kanjicards');t.intro.forEach(r=>{let b=el('div','kanjicard');b.append(el('div','big',r[0]),el('p','',r[1]),el('p','small',r[2]));c.append(b);});main.append(c);}
@@ -35,21 +35,53 @@ function table(t,g,rows){if(!rows.length)return;let section=el('section','sectio
 function phrase(p,i,onlySaved){let key='phrase-'+i;if(onlySaved&&!saved.has(key)||!match(p))return 0;let b=el('article','phrase');let top=el('div','tag',p[0]);top.append(starButton(key));b.append(top);let h=el('h3');masked(h,p[1],mode.value==='en');b.append(h);let jp=el('p','jp');masked(jp,p[2],mode.value==='jp');b.append(jp);let kana=el('p','small');masked(kana,p[3],mode.value==='jp'||mode.value==='reading');b.append(kana);let rom=el('p','romaji');masked(rom,p[4],mode.value==='jp'||mode.value==='reading');b.append(rom,el('p','vi',p[5]));main.append(b);return 1;}
 
 const taxonomy={systems:[["skeletal","Hệ Xương khớp"],["muscular","Hệ Cơ"],["nervous","Hệ Thần kinh"],["circulatory","Hệ Tuần hoàn"],["respiratory","Hệ Hô hấp"],["digestive","Hệ Tiêu hóa"],["urinary","Hệ Tiết niệu"],["reproductive","Hệ Sinh dục"],["endocrine","Hệ Nội tiết"],["sensory","Giác quan - Da"]],regions:[["head","Đầu - Mặt - Cổ"],["thorax","Ngực"],["abdomen","Bụng"],["back","Lưng"],["upper","Chi trên"],["lower","Chi dưới"],["perineum","Đáy chậu"]]};
-let classSelection={systems:'all',regions:'all'};
+let classSelection={systems:{category:'all',other:'all',plate:'all',full:false},regions:{category:'all',other:'all',plate:'all',full:false}};
+function numberedPlate(t){return Number.isFinite(Number((String(t.label||'').match(/^\s*(\d+)\s*·/)||[])[1]));}
+function plateNumber(t){return Number((String(t.label||'').match(/^\s*(\d+)\s*·/)||[])[1])||0;}
 function renderClassification(){
- const axis=active==='systems'?'systems':'regions', other=axis==='systems'?'regions':'systems';
- header({title:axis==='systems'?'Hệ cơ quan':'Phân vùng',desc:'Chọn danh mục để lọc các thuật ngữ hiện có. Một cấu trúc có thể thuộc nhiều danh mục; dữ liệu gốc và Plate được giữ nguyên.'});
- const records=data.flatMap(t=>t.groups.filter(g=>g.multilingual).flatMap(g=>g.rows.map((r,i)=>({t,g,r,key:g.id+'-'+i,c:g.classification?.[i]??{systems:[],regions:[]}}))));
- const eligible=records.filter(x=>classSelection[other]==='all'||x.c[other].includes(classSelection[other]));
+ const axis=active==='systems'?'systems':'regions',other=axis==='systems'?'regions':'systems',state=classSelection[axis];
+ const plates=data.filter(numberedPlate).sort((a,b)=>plateNumber(a)-plateNumber(b));
+ const groupMap=new Map(data.flatMap(t=>t.groups.map(g=>[g.id,g])));
+ const records=plates.flatMap(t=>{
+   const own=t.groups.filter(g=>g.multilingual).flatMap(g=>g.rows.map((r,i)=>({t,g,r,key:g.id+'-'+i,c:g.classification?.[i]??{systems:[],regions:[]}})));
+   const linked=t.linkedRows||[];
+   const linkedGroup={id:t.id+'-linked',title:'Cấu trúc tham chiếu từ Plate khác',headers:['English','Kanji / Kana','Hiragana','Romaji','Korean (Hangul)','Korean Romanization','Chinese (Hanzi)','Pinyin'],multilingual:true};
+   const refs=linked.flatMap(ref=>{const src=groupMap.get(ref.group);if(!src)return [];const ix=Number(ref.key.slice(src.id.length+1));return src.rows[ix]?[{t,g:linkedGroup,r:src.rows[ix].slice(0,8),key:ref.key,c:src.classification?.[ix]??{systems:[],regions:[]}}]:[];});
+   return [...own,...refs];
+ });
+ header({title:axis==='systems'?'Hệ cơ quan':'Phân vùng',desc:'Chọn danh mục → chọn Plate. Có thể xem riêng các cấu trúc phù hợp hoặc mở toàn bộ Plate. Các bản ghi gốc được dùng chung.'});
  const panel=el('section','classification-panel');main.append(panel);
+ const eligible=records.filter(x=>state.other==='all'||x.c[other].includes(state.other));
  const label=el('label','control',other==='systems'?'Lọc thêm theo hệ cơ quan: ':'Lọc thêm theo phân vùng: ');
- const sel=el('select');[['all','Tất cả'],...taxonomy[other]].forEach(([id,name])=>{let o=el('option','',name);o.value=id;sel.append(o)});sel.value=classSelection[other];sel.onchange=()=>{classSelection[other]=sel.value;render()};label.append(sel);panel.append(label);
+ const sel=el('select');[['all','Tất cả'],...taxonomy[other]].forEach(([id,name])=>{let o=el('option','',name);o.value=id;sel.append(o)});sel.value=state.other;sel.onchange=()=>{state.other=sel.value;state.plate='all';state.full=false;render()};label.append(sel);panel.append(label);
  const nav=el('div','classification-menu');panel.append(nav);
- [['all','Tất cả đã phân loại'],...taxonomy[axis],['unclassified','Chưa phân loại']].forEach(([id,name])=>{const n=eligible.filter(x=>id==='all'?x.c[axis].length:id==='unclassified'?!x.c[axis].length:x.c[axis].includes(id)).length;const button=el('button','tab',name+' ('+n+')');button.type='button';button.setAttribute('aria-pressed',String(classSelection[axis]===id));button.onclick=()=>{classSelection[axis]=id;render()};nav.append(button)});
- const selected=classSelection[axis], filtered=eligible.filter(x=>(selected==='all'?x.c[axis].length:selected==='unclassified'?!x.c[axis].length:x.c[axis].includes(selected))&&match([...x.r,x.t.title,x.g.title]));
- main.append(el('p','resultline',filtered.length+' dòng phù hợp · Có thể lặp thuật ngữ giữa các Plate'));
- if(!filtered.length){main.append(el('div','empty','Chưa có thuật ngữ phù hợp trong danh mục này.'));return;}
- for(const t of data){const rows=filtered.filter(x=>x.t.id===t.id);if(!rows.length)continue;main.append(el('h2','resultgroup',t.title));for(const g of t.groups){const list=rows.filter(x=>x.g.id===g.id);if(list.length)table(t,g,list);}}
+ const categoryMatch=(x,id)=>id==='all'?true:id==='unclassified'?!x.c[axis].length:x.c[axis].includes(id);
+ [['all','Tất cả'],...taxonomy[axis],['unclassified','Chưa phân loại']].forEach(([id,name])=>{const n=eligible.filter(x=>categoryMatch(x,id)).length;const button=el('button','tab',name+' ('+n+')');button.type='button';button.setAttribute('aria-pressed',String(state.category===id));button.onclick=()=>{state.category=id;state.plate='all';state.full=false;render()};nav.append(button)});
+ const matching=eligible.filter(x=>categoryMatch(x,state.category));
+ const available=plates.filter(t=>matching.some(x=>x.t.id===t.id));
+ if(state.plate!=='all'&&!available.some(t=>t.id===state.plate)){state.plate='all';state.full=false;}
+ const plateBox=el('div','plate-selector');panel.append(plateBox);
+ const plateLabel=el('label','control','Chọn trang Atlas (Plate): ');
+ const plateSelect=el('select');plateSelect.setAttribute('aria-label','Chọn trang Atlas');
+ const opt=el('option','','Tất cả Plate phù hợp ('+available.length+')');opt.value='all';plateSelect.append(opt);
+ available.forEach(t=>{const o=el('option','',t.label+' ('+matching.filter(x=>x.t.id===t.id).length+' dòng)');o.value=t.id;plateSelect.append(o);});
+ plateSelect.value=state.plate;plateSelect.onchange=()=>{state.plate=plateSelect.value;state.full=false;render()};plateLabel.append(plateSelect);plateBox.append(plateLabel);
+ if(state.plate!=='all'){const fullLabel=el('label','control');const check=el('input');check.type='checkbox';check.checked=state.full;check.onchange=()=>{state.full=check.checked;render()};fullLabel.append(check,document.createTextNode(' Xem toàn bộ Plate (bỏ lọc hệ/vùng)'));plateBox.append(fullLabel);}
+ const filtered=(state.full&&state.plate!=='all'?records:matching).filter(x=>(state.plate==='all'||x.t.id===state.plate)&&match([...x.r,x.t.title,x.t.label,x.g.title]));
+ const single=state.plate!=='all',topic=single?plates.find(t=>t.id===state.plate):null;
+ if(topic){header(topic);if(!q.value.trim()){cards(topic);notes(topic);}}
+ main.append(el('p','resultline',filtered.length+' dòng thuật ngữ phù hợp'+(state.full?' · Đang xem toàn bộ Plate':'')+' · Có thể có tham chiếu chung giữa các Plate'));
+ if(!filtered.length&&!topic){main.append(el('div','empty','Chưa có thuật ngữ phù hợp trong danh mục này.'));return;}
+ for(const t of plates){
+   if(single&&t.id!==state.plate)continue;
+   const rows=filtered.filter(x=>x.t.id===t.id);
+   if(!rows.length&&!(single&&state.full))continue;
+   if(!single){const heading=el('h2','resultgroup',t.title+' · Plate '+plateNumber(t));main.append(heading);const open=el('button','tab','Mở Plate '+plateNumber(t));open.type='button';open.onclick=()=>{state.plate=t.id;state.full=false;render();};main.append(open);}
+   const groups=[...new Map(rows.map(x=>[x.g.id,x.g])).values()];
+   for(const g of groups){const list=rows.filter(x=>x.g.id===g.id);if(list.length)table(t,g,list);}
+   if(single&&state.full){for(const g of t.groups.filter(g=>!g.multilingual)){const list=entries(t,g,false);if(list.length)table(t,g,list);}}
+ }
+ if(!filtered.length&&topic&&!state.full)main.append(el('div','empty','Không tìm thấy thuật ngữ phù hợp trong Plate này.'));
 }
 
 function render(){tabButtons();main.replaceChildren();main.setAttribute('aria-labelledby','tab-'+active);document.querySelector('.controls').style.display=['contribute','flash'].includes(active)?'none':'';if(active==='contribute'){renderContribution();return;}if(active==='flash'){renderFlash();return;}if(active==='systems'||active==='regions'){renderClassification();return;}let global=active==='dictionary'||(all.checked&&q.value.trim()), onlySaved=active==='saved', single=!global&&!onlySaved, list=single?data.filter(t=>t.id===active):data;let total=0;let line=el('div','resultline');if(single){let t=list[0];header(t);if(!q.value.trim()){cards(t);notes(t);if(t.groups.length){let jump=el('div','jump');t.groups.forEach(g=>{let a=el('a','',g.title);a.href='#'+g.id;jump.append(a);});main.append(jump);}}}else header({title:onlySaved?'Thuật ngữ và mẫu câu đã lưu':active==='dictionary'?'Từ điển giải phẫu đa ngôn ngữ':'Kết quả tìm kiếm toàn bộ',desc:onlySaved?'Nhấn ★ để bỏ lưu. '+(!storageOK?'Trình duyệt hiện không hỗ trợ lưu lâu dài.':''):active==='dictionary'?'Dữ liệu học tập; một cấu trúc có thể xuất hiện ở nhiều vùng. Bản dịch và phiên âm chưa được thẩm định đầy đủ.':'Tìm kiếm trên tất cả chủ đề.'});main.append(line,el('p','mobilehint','Vuốt ngang bảng để xem đủ các cột.'));
