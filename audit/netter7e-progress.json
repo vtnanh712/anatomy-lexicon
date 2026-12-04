@@ -289,8 +289,7 @@
     {
       "pdf_page": 56,
       "type": "other",
-      "status": "pending",
-      "issue": "no_text_layer_visual_review_required"
+      "status": "blank_confirmed"
     },
     {
       "pdf_page": 57,
@@ -2872,8 +2871,7 @@
     {
       "pdf_page": 572,
       "type": "other",
-      "status": "pending",
-      "issue": "no_text_layer_visual_review_required"
+      "status": "blank_confirmed"
     },
     {
       "pdf_page": 573,
