@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": "2026-12-04-hindi-latin",
+  "revision": "2026-12-04-han-viet-columns",
   "status": "learning_draft_unreviewed",
   "term_rows": 360,
   "specialized_rows": 27,
@@ -9,6 +9,8 @@
   "taxonomy_version": 1,
   "navigation": "system-region-nested-plates",
   "languages": 5,
-  "primary_columns": 9,
-  "hindi_status": "draft_mixed_loanwords"
+  "primary_columns": 10,
+  "hindi_status": "draft_mixed_loanwords",
+  "han_viet_status": "draft_reading_from_hanzi",
+  "han_viet_flagged_rows": 7
 }
