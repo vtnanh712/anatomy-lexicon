@@ -1,0 +1,243 @@
+{
+  "source": "Netter 7e, PDF pages 59–98",
+  "method": "exact extracted labels and conservative same-column continuation; draft; no complete plate certification",
+  "pages_reviewed": 40,
+  "updated_plates": 30,
+  "new_terms": 42,
+  "links": 74,
+  "new_vocab": [
+    "Jugular foramen",
+    "Hypoglossal canal",
+    "External acoustic meatus",
+    "Optic canal",
+    "Greater occipital nerve",
+    "Sella turcica"
+  ],
+  "phrase_count": 3,
+  "counts": [
+    {
+      "plate": "8",
+      "pdf": 59,
+      "new": 10,
+      "linked": 0
+    },
+    {
+      "plate": "9",
+      "pdf": 60,
+      "new": 8,
+      "linked": 0
+    },
+    {
+      "plate": "11",
+      "pdf": 62,
+      "new": 6,
+      "linked": 3
+    },
+    {
+      "plate": "12",
+      "pdf": 63,
+      "new": 2,
+      "linked": 1
+    },
+    {
+      "plate": "13",
+      "pdf": 64,
+      "new": 7,
+      "linked": 5
+    },
+    {
+      "plate": "14",
+      "pdf": 65,
+      "new": 2,
+      "linked": 1
+    },
+    {
+      "plate": "15",
+      "pdf": 66,
+      "new": 6,
+      "linked": 6
+    },
+    {
+      "plate": "17",
+      "pdf": 68,
+      "new": 0,
+      "linked": 5
+    },
+    {
+      "plate": "18",
+      "pdf": 69,
+      "new": 0,
+      "linked": 3
+    },
+    {
+      "plate": "19",
+      "pdf": 70,
+      "new": 0,
+      "linked": 1
+    },
+    {
+      "plate": "20",
+      "pdf": 71,
+      "new": 0,
+      "linked": 5
+    },
+    {
+      "plate": "21",
+      "pdf": 72,
+      "new": 0,
+      "linked": 2
+    },
+    {
+      "plate": "22",
+      "pdf": 73,
+      "new": 0,
+      "linked": 1
+    },
+    {
+      "plate": "23",
+      "pdf": 74,
+      "new": 0,
+      "linked": 4
+    },
+    {
+      "plate": "24",
+      "pdf": 75,
+      "new": 0,
+      "linked": 1
+    },
+    {
+      "plate": "25",
+      "pdf": 76,
+      "new": 0,
+      "linked": 2
+    },
+    {
+      "plate": "26",
+      "pdf": 77,
+      "new": 0,
+      "linked": 1
+    },
+    {
+      "plate": "32",
+      "pdf": 83,
+      "new": 0,
+      "linked": 1
+    },
+    {
+      "plate": "33",
+      "pdf": 84,
+      "new": 0,
+      "linked": 1
+    },
+    {
+      "plate": "34",
+      "pdf": 85,
+      "new": 0,
+      "linked": 1
+    },
+    {
+      "plate": "37",
+      "pdf": 88,
+      "new": 0,
+      "linked": 1
+    },
+    {
+      "plate": "38",
+      "pdf": 89,
+      "new": 0,
+      "linked": 2
+    },
+    {
+      "plate": "39",
+      "pdf": 90,
+      "new": 1,
+      "linked": 5
+    },
+    {
+      "plate": "40",
+      "pdf": 91,
+      "new": 0,
+      "linked": 4
+    },
+    {
+      "plate": "42",
+      "pdf": 93,
+      "new": 0,
+      "linked": 3
+    },
+    {
+      "plate": "43",
+      "pdf": 94,
+      "new": 0,
+      "linked": 1
+    },
+    {
+      "plate": "44",
+      "pdf": 95,
+      "new": 0,
+      "linked": 5
+    },
+    {
+      "plate": "45",
+      "pdf": 96,
+      "new": 0,
+      "linked": 6
+    },
+    {
+      "plate": "46",
+      "pdf": 97,
+      "new": 0,
+      "linked": 2
+    },
+    {
+      "plate": "47",
+      "pdf": 98,
+      "new": 0,
+      "linked": 1
+    }
+  ],
+  "terms": [
+    "Infraorbital margin",
+    "Supraorbital notch",
+    "Superciliary arch",
+    "Glabella",
+    "Antitragus",
+    "Ala of nose",
+    "Commissure of lips",
+    "Philtrum",
+    "Nasolabial sulcus",
+    "Mental protuberance",
+    "Supratrochlear nerve",
+    "Infratrochlear nerve",
+    "Zygomaticofacial nerve",
+    "Zygomaticotemporal nerve",
+    "Lesser occipital nerve",
+    "Great auricular nerve",
+    "Transverse cervical nerve",
+    "Supraclavicular nerves",
+    "Nasion",
+    "Anterior nasal spine",
+    "Superior orbital fissure",
+    "Optic canal",
+    "Inferior orbital fissure",
+    "Infraorbital groove",
+    "Mastoid cells",
+    "Ethmoidal sinus",
+    "Pterion",
+    "External acoustic meatus",
+    "Asterion",
+    "Pterygomaxillary fissure",
+    "Mandibular fossa",
+    "Pterygopalatine fossa",
+    "Sphenopalatine foramen",
+    "Sella turcica",
+    "Palatine process",
+    "Internal acoustic meatus",
+    "Crista galli",
+    "Cribriform plate",
+    "Jugular foramen",
+    "Hypoglossal canal",
+    "Occipital condyle",
+    "Greater occipital nerve"
+  ]
+}
