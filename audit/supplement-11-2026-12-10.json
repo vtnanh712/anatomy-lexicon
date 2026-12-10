@@ -1,0 +1,128 @@
+{
+  "pages": [
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131,
+    132,
+    133,
+    134,
+    135,
+    136,
+    137,
+    138
+  ],
+  "updated": 11,
+  "new_terms": [
+    "Lesser palatine nerves",
+    "Greater palatine nerve",
+    "Nasal vestibule",
+    "Nasal septal cartilage",
+    "Pharyngeal recess",
+    "Middle nasal meatus",
+    "Inferior nasal meatus",
+    "Optic tract",
+    "Interpeduncular fossa",
+    "Semilunar hiatus",
+    "Uncinate process"
+  ],
+  "links": 11,
+  "counts": [
+    {
+      "plate": "48",
+      "pdf": 99,
+      "new": 2,
+      "linked": 1
+    },
+    {
+      "plate": "49",
+      "pdf": 100,
+      "new": 3,
+      "linked": 0
+    },
+    {
+      "plate": "50",
+      "pdf": 101,
+      "new": 4,
+      "linked": 0
+    },
+    {
+      "plate": "51",
+      "pdf": 102,
+      "new": 2,
+      "linked": 0
+    },
+    {
+      "plate": "52",
+      "pdf": 103,
+      "new": 0,
+      "linked": 1
+    },
+    {
+      "plate": "61",
+      "pdf": 112,
+      "new": 0,
+      "linked": 4
+    },
+    {
+      "plate": "66",
+      "pdf": 117,
+      "new": 0,
+      "linked": 1
+    },
+    {
+      "plate": "72",
+      "pdf": 123,
+      "new": 0,
+      "linked": 1
+    },
+    {
+      "plate": "75",
+      "pdf": 126,
+      "new": 0,
+      "linked": 1
+    },
+    {
+      "plate": "78",
+      "pdf": 129,
+      "new": 0,
+      "linked": 1
+    },
+    {
+      "plate": "79",
+      "pdf": 130,
+      "new": 0,
+      "linked": 1
+    }
+  ],
+  "method": "exact extracted labels; conservative aligned continuation; partial only"
+}
