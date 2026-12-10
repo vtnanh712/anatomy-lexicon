@@ -1,0 +1,79 @@
+{
+  "pages": [
+    139,
+    140,
+    141,
+    142,
+    143,
+    144,
+    145,
+    146,
+    147,
+    148,
+    149,
+    150,
+    151,
+    152,
+    153,
+    154,
+    155,
+    156,
+    157,
+    158,
+    159,
+    160,
+    161,
+    162,
+    163,
+    164,
+    165,
+    166,
+    167,
+    168,
+    169,
+    170,
+    171,
+    172,
+    173,
+    174,
+    175,
+    176,
+    177,
+    178
+  ],
+  "updated": 6,
+  "links": 10,
+  "counts": [
+    {
+      "plate": "88",
+      "pdf": 139,
+      "linked": 1
+    },
+    {
+      "plate": "91",
+      "pdf": 142,
+      "linked": 1
+    },
+    {
+      "plate": "95",
+      "pdf": 146,
+      "linked": 1
+    },
+    {
+      "plate": "97",
+      "pdf": 148,
+      "linked": 2
+    },
+    {
+      "plate": "98",
+      "pdf": 149,
+      "linked": 4
+    },
+    {
+      "plate": "104",
+      "pdf": 155,
+      "linked": 1
+    }
+  ],
+  "method": "exact extracted labels; conservative aligned continuation; existing multilingual terms only; partial"
+}
