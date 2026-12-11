@@ -3,7 +3,13 @@ async function bootstrap(){
 const mainEl=document.getElementById('main');
 try{
 const [dataset,config]=await Promise.all([
-fetch('./data/atlas.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('atlas.json '+r.status);return r.json();}),
+fetch('./data/atlas.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('atlas.json '+r.status);return r.json();}).catch(async () => {
+  const response = await fetch('./data/atlas-recovery.b64', {cache:'no-cache'});
+  if (!response.ok) throw Error('Atlas recovery ' + response.status);
+  const bytes = Uint8Array.from(atob(await response.text()), c => c.charCodeAt(0));
+  const stream = new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'));
+  return new Response(stream).json();
+}),
 fetch('./config.json',{cache:'no-cache'}).then(r=>r.ok?r.json():{}).catch(()=>({}))
 ]);
 if(!Array.isArray(dataset)||dataset.some(t=>!Array.isArray(t.groups)))throw Error('Dữ liệu sai cấu trúc.');
