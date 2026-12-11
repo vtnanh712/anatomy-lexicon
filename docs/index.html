@@ -1,9 +1,12 @@
 <!doctype html>
-<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><title>ANATOMY LEXICON</title>
-<link rel="stylesheet" href="./assets/style.css"></head><body>
-<header class="hero"><div class="wrap"><div class="eyebrow">解剖学 · 해부학 · 解剖学</div><h1>ANATOMY LEXICON</h1><p>English · 日本語 · 한국어 · 中文 · Hindi (Latin)</p></div></header>
-<div class="toolbar"><div class="wrap"><nav class="tabs" id="tabs" role="tablist" aria-label="Chủ đề"></nav><div class="controls"><div class="search"><span aria-hidden="true">⌕</span><input id="query" type="search" aria-label="Tìm thuật ngữ" placeholder="Tìm English, Nhật, Hàn, Trung, Hindi hoặc phiên âm…"><button class="clear" id="clear" aria-label="Xóa tìm kiếm">×</button></div><label class="control"><input type="checkbox" id="all" checked> Tất cả tab</label><label class="control">Ôn tập <select id="mode" aria-label="Chế độ ôn tập"><option value="none">Hiện tất cả</option><option value="jp">Ẩn tiếng Nhật</option><option value="en">Ẩn tiếng Anh</option><option value="ko">Ẩn tiếng Hàn</option><option value="zh">Ẩn tiếng Trung</option><option value="hi">Ẩn Hindi</option><option value="hv">Ẩn Hán Việt</option><option value="reading">Ẩn cách đọc</option></select></label><details class="column-picker" id="column-picker"><summary id="column-summary">Cột hiển thị (10/10)</summary><div class="column-panel" id="column-panel"></div></details><button id="print" title="In hoặc lưu PDF tab hiện tại">In</button></div></div></div>
-<main class="wrap main" id="main" role="tabpanel" tabindex="0"><p>Đang tải từ điển…</p></main>
-
-
-<script src="./assets/app.js" defer></script></body></html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ANATOMY LEXICON</title><style>
+*{box-sizing:border-box}body{margin:0;background:#f2f6f4;color:#183833;font:1rem/1.6 Inter,Arial,sans-serif}header{background:#163b34;color:white;padding:1rem max(5vw,1rem);display:flex;justify-content:space-between;align-items:center;gap:1rem}header b{letter-spacing:.12em}select{font:inherit;padding:.4rem;border-radius:.4rem}main{max-width:48rem;margin:clamp(2rem,10vh,6rem) auto;padding:0 1rem}article{background:white;border:1px solid #cbdad2;border-radius:1rem;padding:clamp(1.5rem,5vw,4rem)}h1{font:500 clamp(2.7rem,7vw,4.8rem)/1.05 Georgia,serif;margin:0 0 1.8rem}p{max-width:38rem}nav{display:flex;gap:.75rem;flex-wrap:wrap;margin-top:2rem}a{display:block;text-decoration:none;background:#11634f;color:white;font-weight:650;padding:.7rem 1.15rem;border-radius:.5rem}a.secondary{background:#e9f1ed;color:#184c3f}a:focus-visible,select:focus-visible{outline:3px solid #cb871e;outline-offset:3px}
+</style></head><body><header><b>ANATOMY LEXICON</b><select id="lang" aria-label="Ngôn ngữ giao diện / Interface language"><option value="vi">Tiếng Việt</option><option value="en">English</option></select></header><main><article><h1 id="title">Từ điển giải phẫu</h1><p id="intro">Đăng nhập để chọn vùng giải phẫu và ngôn ngữ thuật ngữ bạn muốn xem.</p><nav><a id="signin" href="https://anatomy-lexicon.vtnanh-712.chatgpt.site/">Đăng nhập</a><a class="secondary" id="dictionary" href="./dictionary.html">Mở từ điển công khai</a></nav></article></main>
+<script>
+const picker=document.getElementById('lang');
+const labels={vi:['Từ điển giải phẫu','Đăng nhập để chọn vùng giải phẫu và ngôn ngữ thuật ngữ bạn muốn xem.','Đăng nhập','Mở từ điển công khai'],en:['Anatomy lexicon','Sign in to choose an anatomical region and the terminology languages you want to see.','Sign in','Open public dictionary']};
+function show(lang){picker.value=lang;document.documentElement.lang=lang;['title','intro','signin','dictionary'].forEach((id,i)=>document.getElementById(id).textContent=labels[lang][i])}
+try{show(localStorage.getItem('atlas-ui')==='en'?'en':'vi')}catch{}
+picker.onchange=()=>{show(picker.value);try{localStorage.setItem('atlas-ui',picker.value)}catch{}};
+</script></body></html>
