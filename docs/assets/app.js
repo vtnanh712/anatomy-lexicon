@@ -13,6 +13,23 @@ fetch('./data/atlas.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('atl
 fetch('./config.json',{cache:'no-cache'}).then(r=>r.ok?r.json():{}).catch(()=>({}))
 ]);
 if(!Array.isArray(dataset)||dataset.some(t=>!Array.isArray(t.groups)))throw Error('Dữ liệu sai cấu trúc.');
+const linksResponse = await fetch('./data/verified-links-20261211.json');
+if (!linksResponse.ok) throw Error('Atlas links ' + linksResponse.status);
+const verifiedLinks = await linksResponse.json();
+for (const topic of dataset) {
+  const additions = verifiedLinks[topic.id];
+  if (!additions) continue;
+  topic.linkedRows ??= [];
+  const existing = new Set(topic.linkedRows.map(row => row.key));
+  topic.source.labelMap ??= [];
+  for (const {label, ...row} of additions) {
+    if (existing.has(row.key)) continue;
+    topic.linkedRows.push(row);
+    topic.source.labelMap.push({label, key:row.key, kind:'linked'});
+    existing.add(row.key);
+  }
+  topic.source.linkedRows = topic.linkedRows.length;
+}
 const totalRows=dataset.flatMap(t=>t.groups).reduce((n,g)=>n+g.rows.length,0);
 const termRows=dataset.flatMap(t=>t.groups).filter(g=>g.multilingual).reduce((n,g)=>n+g.rows.length,0);
 const phraseRows=dataset.reduce((n,t)=>n+(t.phrases?.length??0),0);
