@@ -1,0 +1,82 @@
+{
+  "pages": 279,
+  "missing": [
+    572
+  ],
+  "mismatch": [],
+  "checked": 247,
+  "newLinks": 2,
+  "updatedPlates": 2,
+  "totalLinks": 239,
+  "ambiguous": 0,
+  "dangling": 0,
+  "sample": [
+    {
+      "id": "netter338",
+      "plate": "338",
+      "pdf": 491,
+      "label": "Supraspinous ligament",
+      "group": "netter29-netter1212",
+      "key": "netter29-netter1212-0",
+      "classification": {
+        "systems": [
+          "skeletal"
+        ],
+        "regions": [
+          "back"
+        ]
+      }
+    },
+    {
+      "id": "netter347",
+      "plate": "347",
+      "pdf": 500,
+      "label": "Inferior epigastric artery",
+      "group": "netter258-netter1212",
+      "key": "netter258-netter1212-0",
+      "classification": {
+        "systems": [
+          "circulatory"
+        ],
+        "regions": [
+          "abdomen"
+        ]
+      }
+    }
+  ],
+  "delta": [
+    {
+      "id": "netter338",
+      "plate": "338",
+      "pdf": 491,
+      "label": "Supraspinous ligament",
+      "group": "netter29-netter1212",
+      "key": "netter29-netter1212-0",
+      "classification": {
+        "systems": [
+          "skeletal"
+        ],
+        "regions": [
+          "back"
+        ]
+      }
+    },
+    {
+      "id": "netter347",
+      "plate": "347",
+      "pdf": 500,
+      "label": "Inferior epigastric artery",
+      "group": "netter258-netter1212",
+      "key": "netter258-netter1212-0",
+      "classification": {
+        "systems": [
+          "circulatory"
+        ],
+        "regions": [
+          "abdomen"
+        ]
+      }
+    }
+  ],
+  "method": "PDF text exact single-cell match, anatomical region check; no visual completeness certification"
+}
