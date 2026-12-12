@@ -1,0 +1,512 @@
+{
+  "pages": 200,
+  "missing": [],
+  "mismatch": [
+    221,
+    223,
+    224,
+    225,
+    226,
+    229,
+    230,
+    231,
+    232,
+    233,
+    234,
+    235,
+    236,
+    268
+  ],
+  "checked": 170,
+  "newLinks": 18,
+  "updatedPlates": 10,
+  "totalLinks": 235,
+  "partial": 627,
+  "ambiguousCandidatesSkipped": 0,
+  "dangling": [],
+  "sample": [
+    {
+      "plate": "18",
+      "pdf": 69,
+      "id": "netter18",
+      "label": "Groove for superior sagittal sinus",
+      "group": "netter16-skull-dec12",
+      "key": "netter16-skull-dec12-4",
+      "classification": {
+        "systems": [
+          "skeletal"
+        ],
+        "regions": [
+          "head"
+        ]
+      }
+    },
+    {
+      "plate": "18",
+      "pdf": 69,
+      "id": "netter18",
+      "label": "Frontal crest",
+      "group": "netter16-skull-dec12",
+      "key": "netter16-skull-dec12-3",
+      "classification": {
+        "systems": [
+          "skeletal"
+        ],
+        "regions": [
+          "head"
+        ]
+      }
+    },
+    {
+      "plate": "18",
+      "pdf": 69,
+      "id": "netter18",
+      "label": "Groove for superior petrosal sinus",
+      "group": "netter15-skull-dec12",
+      "key": "netter15-skull-dec12-3",
+      "classification": {
+        "systems": [
+          "skeletal"
+        ],
+        "regions": [
+          "head"
+        ]
+      }
+    },
+    {
+      "plate": "18",
+      "pdf": 69,
+      "id": "netter18",
+      "label": "Groove for sigmoid sinus",
+      "group": "netter15-skull-dec12",
+      "key": "netter15-skull-dec12-5",
+      "classification": {
+        "systems": [
+          "skeletal"
+        ],
+        "regions": [
+          "head"
+        ]
+      }
+    },
+    {
+      "plate": "18",
+      "pdf": 69,
+      "id": "netter18",
+      "label": "Groove for inferior petrosal sinus",
+      "group": "netter15-skull-dec12",
+      "key": "netter15-skull-dec12-4",
+      "classification": {
+        "systems": [
+          "skeletal"
+        ],
+        "regions": [
+          "head"
+        ]
+      }
+    },
+    {
+      "plate": "18",
+      "pdf": 69,
+      "id": "netter18",
+      "label": "Groove for transverse sinus",
+      "group": "netter15-skull-dec12",
+      "key": "netter15-skull-dec12-6",
+      "classification": {
+        "systems": [
+          "skeletal"
+        ],
+        "regions": [
+          "head"
+        ]
+      }
+    },
+    {
+      "plate": "23",
+      "pdf": 74,
+      "id": "netter23",
+      "label": "Occipital condyle",
+      "group": "netter15-skull-dec12",
+      "key": "netter15-skull-dec12-9",
+      "classification": {
+        "systems": [
+          "skeletal"
+        ],
+        "regions": [
+          "head"
+        ]
+      }
+    },
+    {
+      "plate": "23",
+      "pdf": 74,
+      "id": "netter23",
+      "label": "Pterygoid fossa",
+      "group": "netter17-skull-dec12",
+      "key": "netter17-skull-dec12-2",
+      "classification": {
+        "systems": [
+          "skeletal"
+        ],
+        "regions": [
+          "head"
+        ]
+      }
+    },
+    {
+      "plate": "26",
+      "pdf": 77,
+      "id": "netter26",
+      "label": "Transverse process",
+      "group": "netter27-terms",
+      "key": "netter27-terms-0",
+      "classification": {
+        "systems": [
+          "skeletal"
+        ],
+        "regions": [
+          "head"
+        ]
+      }
+    },
+    {
+      "plate": "29",
+      "pdf": 80,
+      "id": "netter29",
+      "label": "Transverse process",
+      "group": "netter27-terms",
+      "key": "netter27-terms-0",
+      "classification": {
+        "systems": [
+          "skeletal"
+        ],
+        "regions": [
+          "head"
+        ]
+      }
+    },
+    {
+      "plate": "29",
+      "pdf": 80,
+      "id": "netter29",
+      "label": "Spinous process of C7 vertebra",
+      "group": "netter161-supplement-9",
+      "key": "netter161-supplement-9-2",
+      "classification": {
+        "systems": [
+          "skeletal"
+        ],
+        "regions": [
+          "back"
+        ]
+      }
+    },
+    {
+      "plate": "42",
+      "pdf": 93,
+      "id": "netter42",
+      "label": "Intermaxillary suture",
+      "group": "netter17-skull-dec12",
+      "key": "netter17-skull-dec12-1",
+      "classification": {
+        "systems": [
+          "skeletal"
+        ],
+        "regions": [
+          "head"
+        ]
+      }
+    }
+  ],
+  "delta": [
+    {
+      "plate": "18",
+      "pdf": 69,
+      "id": "netter18",
+      "label": "Groove for superior sagittal sinus",
+      "group": "netter16-skull-dec12",
+      "key": "netter16-skull-dec12-4",
+      "classification": {
+        "systems": [
+          "skeletal"
+        ],
+        "regions": [
+          "head"
+        ]
+      }
+    },
+    {
+      "plate": "18",
+      "pdf": 69,
+      "id": "netter18",
+      "label": "Frontal crest",
+      "group": "netter16-skull-dec12",
+      "key": "netter16-skull-dec12-3",
+      "classification": {
+        "systems": [
+          "skeletal"
+        ],
+        "regions": [
+          "head"
+        ]
+      }
+    },
+    {
+      "plate": "18",
+      "pdf": 69,
+      "id": "netter18",
+      "label": "Groove for superior petrosal sinus",
+      "group": "netter15-skull-dec12",
+      "key": "netter15-skull-dec12-3",
+      "classification": {
+        "systems": [
+          "skeletal"
+        ],
+        "regions": [
+          "head"
+        ]
+      }
+    },
+    {
+      "plate": "18",
+      "pdf": 69,
+      "id": "netter18",
+      "label": "Groove for sigmoid sinus",
+      "group": "netter15-skull-dec12",
+      "key": "netter15-skull-dec12-5",
+      "classification": {
+        "systems": [
+          "skeletal"
+        ],
+        "regions": [
+          "head"
+        ]
+      }
+    },
+    {
+      "plate": "18",
+      "pdf": 69,
+      "id": "netter18",
+      "label": "Groove for inferior petrosal sinus",
+      "group": "netter15-skull-dec12",
+      "key": "netter15-skull-dec12-4",
+      "classification": {
+        "systems": [
+          "skeletal"
+        ],
+        "regions": [
+          "head"
+        ]
+      }
+    },
+    {
+      "plate": "18",
+      "pdf": 69,
+      "id": "netter18",
+      "label": "Groove for transverse sinus",
+      "group": "netter15-skull-dec12",
+      "key": "netter15-skull-dec12-6",
+      "classification": {
+        "systems": [
+          "skeletal"
+        ],
+        "regions": [
+          "head"
+        ]
+      }
+    },
+    {
+      "plate": "23",
+      "pdf": 74,
+      "id": "netter23",
+      "label": "Occipital condyle",
+      "group": "netter15-skull-dec12",
+      "key": "netter15-skull-dec12-9",
+      "classification": {
+        "systems": [
+          "skeletal"
+        ],
+        "regions": [
+          "head"
+        ]
+      }
+    },
+    {
+      "plate": "23",
+      "pdf": 74,
+      "id": "netter23",
+      "label": "Pterygoid fossa",
+      "group": "netter17-skull-dec12",
+      "key": "netter17-skull-dec12-2",
+      "classification": {
+        "systems": [
+          "skeletal"
+        ],
+        "regions": [
+          "head"
+        ]
+      }
+    },
+    {
+      "plate": "26",
+      "pdf": 77,
+      "id": "netter26",
+      "label": "Transverse process",
+      "group": "netter27-terms",
+      "key": "netter27-terms-0",
+      "classification": {
+        "systems": [
+          "skeletal"
+        ],
+        "regions": [
+          "head"
+        ]
+      }
+    },
+    {
+      "plate": "29",
+      "pdf": 80,
+      "id": "netter29",
+      "label": "Transverse process",
+      "group": "netter27-terms",
+      "key": "netter27-terms-0",
+      "classification": {
+        "systems": [
+          "skeletal"
+        ],
+        "regions": [
+          "head"
+        ]
+      }
+    },
+    {
+      "plate": "29",
+      "pdf": 80,
+      "id": "netter29",
+      "label": "Spinous process of C7 vertebra",
+      "group": "netter161-supplement-9",
+      "key": "netter161-supplement-9-2",
+      "classification": {
+        "systems": [
+          "skeletal"
+        ],
+        "regions": [
+          "back"
+        ]
+      }
+    },
+    {
+      "plate": "42",
+      "pdf": 93,
+      "id": "netter42",
+      "label": "Intermaxillary suture",
+      "group": "netter17-skull-dec12",
+      "key": "netter17-skull-dec12-1",
+      "classification": {
+        "systems": [
+          "skeletal"
+        ],
+        "regions": [
+          "head"
+        ]
+      }
+    },
+    {
+      "plate": "45",
+      "pdf": 96,
+      "id": "netter45",
+      "label": "Greater palatine foramen",
+      "group": "netter17-skull-dec12",
+      "key": "netter17-skull-dec12-3",
+      "classification": {
+        "systems": [
+          "skeletal"
+        ],
+        "regions": [
+          "head"
+        ]
+      }
+    },
+    {
+      "plate": "46",
+      "pdf": 97,
+      "id": "netter46",
+      "label": "External nasal branch of anterior ethmoidal nerve (CN V1)",
+      "group": "netter9-terms",
+      "key": "netter9-terms-4",
+      "classification": {
+        "systems": [
+          "nervous"
+        ],
+        "regions": [
+          "head"
+        ]
+      }
+    },
+    {
+      "plate": "49",
+      "pdf": 100,
+      "id": "netter49",
+      "label": "Styloid process",
+      "group": "netter13-labels-0",
+      "key": "netter13-labels-0-0",
+      "classification": {
+        "systems": [
+          "skeletal"
+        ],
+        "regions": [
+          "head"
+        ]
+      }
+    },
+    {
+      "plate": "75",
+      "pdf": 126,
+      "id": "netter75",
+      "label": "Pharyngeal tubercle",
+      "group": "netter17-skull-dec12",
+      "key": "netter17-skull-dec12-16",
+      "classification": {
+        "systems": [
+          "skeletal"
+        ],
+        "regions": [
+          "head"
+        ]
+      }
+    },
+    {
+      "plate": "75",
+      "pdf": 126,
+      "id": "netter75",
+      "label": "Styloid process",
+      "group": "netter13-labels-0",
+      "key": "netter13-labels-0-0",
+      "classification": {
+        "systems": [
+          "skeletal"
+        ],
+        "regions": [
+          "head"
+        ]
+      }
+    },
+    {
+      "plate": "82",
+      "pdf": 133,
+      "id": "netter82",
+      "label": "Buccal nerve (CN V3)",
+      "group": "netter9-terms",
+      "key": "netter9-terms-7",
+      "classification": {
+        "systems": [
+          "nervous"
+        ],
+        "regions": [
+          "head"
+        ]
+      }
+    }
+  ],
+  "method": "PDF text layer; exact whole labels, explicit aliases, region compatibility; no visual completion certification"
+}
