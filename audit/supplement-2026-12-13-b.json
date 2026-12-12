@@ -1,0 +1,80 @@
+{
+  "pages": 200,
+  "missing": [],
+  "mismatch": [],
+  "checked": 185,
+  "newLinks": 2,
+  "updatedPlates": 2,
+  "totalLinks": 237,
+  "ambiguous": 0,
+  "dangling": 0,
+  "sample": [
+    {
+      "id": "netter309",
+      "plate": "309",
+      "pdf": 427,
+      "label": "Right greater thoracic splanchnic nerve",
+      "group": "netter243-netter1212",
+      "key": "netter243-netter1212-0",
+      "classification": {
+        "systems": [
+          "nervous"
+        ],
+        "regions": [
+          "thorax"
+        ]
+      }
+    },
+    {
+      "id": "netter317",
+      "plate": "317",
+      "pdf": 435,
+      "label": "Inferior vesical artery",
+      "group": "netter316-netter1212",
+      "key": "netter316-netter1212-0",
+      "classification": {
+        "systems": [
+          "circulatory"
+        ],
+        "regions": [
+          "perineum"
+        ]
+      }
+    }
+  ],
+  "delta": [
+    {
+      "id": "netter309",
+      "plate": "309",
+      "pdf": 427,
+      "label": "Right greater thoracic splanchnic nerve",
+      "group": "netter243-netter1212",
+      "key": "netter243-netter1212-0",
+      "classification": {
+        "systems": [
+          "nervous"
+        ],
+        "regions": [
+          "thorax"
+        ]
+      }
+    },
+    {
+      "id": "netter317",
+      "plate": "317",
+      "pdf": 435,
+      "label": "Inferior vesical artery",
+      "group": "netter316-netter1212",
+      "key": "netter316-netter1212-0",
+      "classification": {
+        "systems": [
+          "circulatory"
+        ],
+        "regions": [
+          "perineum"
+        ]
+      }
+    }
+  ],
+  "method": "PDF text exact single-cell match, anatomical region check; no visual completeness certification"
+}
