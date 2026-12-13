@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "revision": "2026-12-13-netter7e-supplement-d",
+  "revision": "2026-12-13-netter7e-supplement-e",
   "status": "learning_draft_unreviewed",
-  "term_rows": 1682,
+  "term_rows": 1694,
   "specialized_rows": 27,
   "phrase_rows": 124,
   "note_policy": "anatomy-only-v1",
@@ -10,7 +10,7 @@
   "navigation": "system-region-nested-plates",
   "languages": 5,
   "primary_columns": 10,
-  "hindi_status": "draft_mixed_loanwords",
+  "hindi_status": "draft_mixed_loanwords_with_unverified_entries_blank",
   "han_viet_status": "draft_reading_from_hanzi",
   "han_viet_flagged_rows": 19,
   "root_glossary_chars": 221,
@@ -61,13 +61,18 @@
     ],
     "ledger": "audit/netter7e-progress.json",
     "ledger_status": "legacy_incremental_ledger_not_current_coverage",
-    "latest_audit": "audit/supplement-2026-12-13-d.json",
+    "latest_audit": "audit/supplement-2026-12-13-e.json",
     "technical_scan_pages": 787,
     "technical_read_errors": 0,
     "source_pages_with_records": 652,
-    "latest_text_audit_pages": 76,
+    "latest_text_audit_pages": 148,
     "verified_blank_page_572": true,
-    "linked_rows": 7881,
-    "coverage_complete": false
+    "linked_rows": 7910,
+    "coverage_complete": false,
+    "latest_verified_plate_pages": 131,
+    "latest_non_plate_pages": 17,
+    "latest_new_terms": 12,
+    "latest_new_links": 29,
+    "next_text_audit_pdf_page": 282
   }
 }
