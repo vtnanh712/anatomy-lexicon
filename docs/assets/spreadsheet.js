@@ -38,4 +38,27 @@ function render(){const s=sheets[active];if(!s)return;$('system').disabled=!s.fi
 async function load(){try{const stamp=Date.now(),r=await fetch('./data/atlas.json?t='+stamp,{cache:'no-store'});if(!r.ok)throw Error('Atlas JSON: '+r.status);const d=await r.json();if(!Array.isArray(d))throw Error('Dữ liệu không đúng cấu trúc');const v=await fetch('./version.json?t='+stamp,{cache:'no-store'}).then(r=>r.ok?r.json():{}).catch(()=>({}));build(d,v);opts('system',systems,'Tất cả hệ cơ quan');opts('region',regions,'Tất cả phân vùng');tabs();render()}catch(e){$('status').classList.add('error');$('status').textContent='Không tải được dữ liệu mới: '+e.message;}}
 for(const id of ['query','system','region','limit'])$(id).addEventListener(id==='query'?'input':'change',()=>{page=0;render()});$('prev').onclick=()=>{page--;render()};$('next').onclick=()=>{page++;render()};$('refresh').onclick=load;
 $('csv').onclick=()=>{const s=sheets[active];if(!s)return;const esc=v=>'"'+str(v).replace(/^[=+@-]/,"'$&").replaceAll('"','""')+'"';const csv='\uFEFF'+[s.headers,...filtered().map(r=>r.cells)].map(r=>r.map(esc).join(',')).join('\r\n');const u=URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}));const a=document.createElement('a');a.href=u;a.download='ANATOMY_LEXICON-'+active+'.csv';a.click();setTimeout(()=>URL.revokeObjectURL(u),1000)};
+let excelLibrary;
+function getExcelLibrary(){
+ if(window.ExcelJS)return Promise.resolve(window.ExcelJS);
+ if(!excelLibrary)excelLibrary=new Promise((resolve,reject)=>{
+ const script=document.createElement('script');script.src='https://cdn.jsdelivr.net/npm/exceljs@4.4.0/dist/exceljs.min.js';script.onload=()=>window.ExcelJS?resolve(window.ExcelJS):reject(Error('Không tải được thư viện Excel'));script.onerror=()=>reject(Error('Không tải được thư viện Excel'));document.head.append(script);
+ }).catch(e=>{excelLibrary=null;throw e});
+ return excelLibrary;
+}
+$('xlsx').onclick=async()=>{
+ const b=$('xlsx');b.disabled=true;b.textContent='Đang xuất…';
+ try{
+  const ExcelJS=await getExcelLibrary(),wb=new ExcelJS.Workbook();
+  for(const [name,s] of Object.entries(sheets)){
+   const ws=wb.addWorksheet(name,{views:[{state:'frozen',ySplit:1}]});
+   ws.addRow(s.headers);ws.addRows(s.rows.map(r=>r.cells.map(v=>v==null?'':typeof v==='object'?str(v):v)));
+   ws.columns.forEach((c,i)=>c.width=Math.min(38,Math.max(16,s.headers[i].length+4)));
+   ws.getRow(1).height=26;ws.getRow(1).eachCell(c=>{c.font={bold:true,color:{argb:'FFFFFFFF'}};c.fill={type:'pattern',pattern:'solid',fgColor:{argb:'FF174F39'}};c.alignment={vertical:'middle',wrapText:true}});
+   ws.autoFilter={from:{row:1,column:1},to:{row:1,column:s.headers.length}};
+  }
+  const bytes=await wb.xlsx.writeBuffer(),u=URL.createObjectURL(new Blob([bytes],{type:'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet'})),a=document.createElement('a');a.href=u;a.download='ANATOMY_LEXICON.xlsx';a.click();setTimeout(()=>URL.revokeObjectURL(u),1000);
+ }catch(e){$('status').classList.add('error');$('status').textContent='Lỗi xuất Excel: '+e.message+'. Có thể dùng nút xuất CSV.';}
+ finally{b.disabled=false;b.textContent='Tải Excel (.xlsx)';}
+};
 load();setInterval(()=>{if(!document.hidden)load()},60000);document.addEventListener('visibilitychange',()=>{if(!document.hidden)load()});
