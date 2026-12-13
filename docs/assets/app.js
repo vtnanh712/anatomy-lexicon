@@ -38,7 +38,11 @@ const phraseRows=dataset.reduce((n,t)=>n+(t.phrases?.length??0),0);
 'use strict';
 const data=dataset, main=document.getElementById('main'), tabs=document.getElementById('tabs'), q=document.getElementById('query'), all=document.getElementById('all'), mode=document.getElementById('mode');
 let active="dictionary", saved=new Set(), storageOK=true;
-let dictionarySort={column:'English',direction:1};
+function defaultOrder(headers){
+ const column=headers.find(h=>/^english(?:\s|$|\()/i.test(h.trim()))||headers.find(h=>/^tiếng anh/i.test(h.trim()))||headers[0];
+ return {column,direction:1};
+}
+let dictionarySort=defaultOrder(['English']);
 const dictionaryLocales={'English':'en','Kanji / Kana':'ja','Hiragana':'ja','Romaji':'en','Korean (Hangul)':'ko','Korean Romanization':'en','Chinese (Hanzi)':'zh-u-co-pinyin','Pinyin':'zh-Latn','Hán Việt':'vi','Hindi (Latin)':'en'};
 function orderTerms(items,header,english,value,direction,locale){
  const options={sensitivity:'base',numeric:true};
@@ -54,14 +58,14 @@ function orderTerms(items,header,english,value,direction,locale){
 function sortDictionaryRows(rows,headers=primaryColumns,sort=dictionarySort){
  const col=headers.indexOf(sort.column);
  if(col<0)return rows;
- return orderTerms(rows,col,headers.indexOf('English'),(item,i)=>item.r[i],sort.direction,dictionaryLocales[sort.column]);
+ return orderTerms(rows,col,headers.indexOf(defaultOrder(headers).column),(item,i)=>item.r[i],sort.direction,dictionaryLocales[sort.column]||(/^english/i.test(sort.column)?'en':'vi'));
 }
 try{saved=new Set(JSON.parse(localStorage.getItem('anatomy-jp-atlas-stars-v1')||'[]'));}catch(e){storageOK=false;}
 const norm=s=>String(s).normalize('NFD').replace(/\p{M}/gu,'').toLowerCase().replace(/['’]/g,'').replace(/[-–]/g,' ');
 function el(tag,cls,txt){const e=document.createElement(tag);if(cls)e.className=cls;if(txt!==undefined)e.textContent=txt;return e;}
 function match(values){let words=norm(q.value.trim()).split(/\s+/).filter(Boolean);let hay=norm(values.join(' '));return words.every(w=>hay.includes(w));}
 function save(){try{localStorage.setItem('anatomy-jp-atlas-stars-v1',JSON.stringify([...saved]));}catch(e){storageOK=false;}}
-function tabButtons(){tabs.replaceChildren();[{id:'dictionary',label:'Từ điển'},{id:'systems',label:'Hệ cơ quan'},{id:'regions',label:'Phân vùng'},...data.filter(t=>!numberedPlate(t)),{id:'saved',label:'☆ Đã lưu ('+saved.size+')'},{id:'flash',label:'Ôn tập Flashcard'}].forEach(t=>{let b=el('button','tab',t.label);b.type='button';b.id='tab-'+t.id;b.setAttribute('role','tab');b.setAttribute('aria-controls','main');b.setAttribute('aria-selected',String(active===t.id));b.onclick=()=>{active=t.id;if(active==='dictionary')dictionarySort={column:'English',direction:1};all.checked=active==='dictionary';q.value='';render();window.scrollTo({top:0,behavior:'auto'});document.getElementById('tab-'+t.id)?.scrollIntoView({block:'nearest',inline:'nearest'});};tabs.append(b);});}
+function tabButtons(){tabs.replaceChildren();[{id:'dictionary',label:'Từ điển'},{id:'systems',label:'Hệ cơ quan'},{id:'regions',label:'Phân vùng'},...data.filter(t=>!numberedPlate(t)),{id:'saved',label:'☆ Đã lưu ('+saved.size+')'},{id:'flash',label:'Ôn tập Flashcard'}].forEach(t=>{let b=el('button','tab',t.label);b.type='button';b.id='tab-'+t.id;b.setAttribute('role','tab');b.setAttribute('aria-controls','main');b.setAttribute('aria-selected',String(active===t.id));b.onclick=()=>{active=t.id;dictionarySort=defaultOrder(primaryColumns);all.checked=active==='dictionary';q.value='';render();window.scrollTo({top:0,behavior:'auto'});document.getElementById('tab-'+t.id)?.scrollIntoView({block:'nearest',inline:'nearest'});};tabs.append(b);});}
 function header(t){let h=el('div','intro');h.append(el('h2','',t.title));if(t.jp)h.append(el('div','jp',t.jp),el('p','reading',t.reading));if(t.desc)h.append(el('p','sub',t.desc));main.append(h);}
 function notes(t){if(t.notes?.length){let n=el('aside','notes');n.append(el('h3','','Điểm cần nhớ'));t.notes.forEach(s=>n.append(el('p','',s)));main.append(n);}}
 function cards(t){if(!t.intro)return;let c=el('div','kanjicards');t.intro.forEach(r=>{let b=el('div','kanjicard');b.append(el('div','big',r[0]),el('p','',r[1]),el('p','small',r[2]));c.append(b);});main.append(c);}
@@ -98,9 +102,9 @@ function hindiAudio(container,value,status){
 }
 function table(t,g,rows){if(!rows.length)return;let section=el('section','section');section.id=g.id;if(g.id!=='dictionary-alphabetical'){let title=el('h3','',g.title);title.append(el('span','count',rows.length+' mục'));section.append(title);}let box=el('div','tablebox'),tbl=el('table',g.multilingual?'multi':'legacy'),thead=el('thead'),tr=el('tr');const columns=g.headers.map((header,i)=>({header,i})).filter(c=>!g.multilingual||visibleColumns.has(c.header));if(g.multilingual&&columns.length<primaryColumns.length){tbl.classList.add('multi-compact');box.classList.add('tablebox-compact');}
  const dictionary=g.id==='dictionary-alphabetical';
- const sortable=g.headers.includes('English');
- const sort=dictionary?dictionarySort:{column:'English',direction:1};
- if(sortable&&!dictionary)rows=sortDictionaryRows([...rows],g.headers,sort);
+ const sortable=g.headers.length>0;
+ const sort=dictionary?dictionarySort:defaultOrder(g.headers);
+ if(sortable)rows=sortDictionaryRows([...rows],g.headers,sort);
  const controls=[];
  function paint(){
   for(const {header,th,btn} of controls){
@@ -253,7 +257,6 @@ function renderPhrases(){
 function renderDictionary(){
  header({title:'Từ điển giải phẫu đa ngôn ngữ',desc:'Mặc định English A → Z. Bấm tiêu đề cột để đổi thứ tự tăng hoặc giảm.'});
  const rows=data.flatMap(t=>t.groups.filter(g=>g.multilingual).flatMap(g=>entries(t,g).map(x=>({key:x.key,r:primaryColumns.map(h=>x.r[g.headers.indexOf(h)]||'')}))));
- sortDictionaryRows(rows);
  main.append(el('div','resultline',rows.length+' mục'+(q.value.trim()?' phù hợp với tìm kiếm':'')+(mode.value!=='none'?' · Nhấn “Hiện” để kiểm tra đáp án.':'')),el('p','mobilehint','Vuốt ngang bảng để xem đủ các cột.'));
  if(!rows.length){main.append(el('div','empty','Không tìm thấy kết quả. Thử từ ngắn hơn.'));return;}
  table(null,{id:'dictionary-alphabetical',title:'',headers:primaryColumns,multilingual:true},rows);
