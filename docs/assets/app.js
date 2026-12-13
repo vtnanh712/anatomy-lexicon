@@ -154,7 +154,7 @@ function renderClassification(){
    const refs=linked.flatMap(ref=>{const src=groupMap.get(ref.group);if(!src)return [];const ix=Number(ref.key.slice(src.id.length+1));return src.rows[ix]?[{t,g:linkedGroup,r:primaryColumns.map(h=>src.rows[ix][src.headers.indexOf(h)]||''),key:ref.key,c:ref.classification??src.classification?.[ix]??{systems:[],regions:[]}}]:[];});
    return [...own,...refs];
  });
- header({title:axis==='systems'?'Hệ cơ quan':'Phân vùng',desc:'Chọn danh mục → chọn Plate. Có thể xem riêng các cấu trúc phù hợp hoặc mở toàn bộ Plate. Các bản ghi gốc được dùng chung.'});
+ header({title:axis==='systems'?'Hệ cơ quan':'Phân vùng',desc:'Chọn danh mục → chọn Plate. Có thể xem riêng các cấu trúc phù hợp hoặc mở toàn bộ Plate.'});
  const panel=el('section','classification-panel');main.append(panel);
  const eligible=records.filter(x=>state.other==='all'||x.c[other].includes(state.other));
  const label=el('label','control',other==='systems'?'Lọc thêm theo hệ cơ quan: ':'Lọc thêm theo phân vùng: ');
