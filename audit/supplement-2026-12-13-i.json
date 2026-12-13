@@ -1,0 +1,217 @@
+{
+  "revision": "2026-12-13-netter7e-supplement-i",
+  "source": "Netter Atlas of Human Anatomy 7e (2019)",
+  "method": "Targeted PDF text-layer comparison of selected low-coverage plates; manual matching to unique canonical terms; no complete visual label review.",
+  "reviewed_pdf_pages": [
+    105,
+    125,
+    136,
+    137,
+    138,
+    141,
+    142,
+    143,
+    144,
+    155,
+    177,
+    182,
+    224,
+    234,
+    244,
+    249,
+    255,
+    268,
+    278,
+    285,
+    348,
+    355,
+    356,
+    358,
+    398,
+    403,
+    433,
+    437,
+    456,
+    461,
+    462,
+    463,
+    474,
+    475,
+    479,
+    542,
+    562,
+    563,
+    565,
+    566,
+    574,
+    652,
+    660,
+    740
+  ],
+  "reviewed_count": 44,
+  "updated_pdf_pages": [
+    105,
+    125,
+    136,
+    137,
+    141,
+    142,
+    143,
+    144,
+    155,
+    177,
+    182,
+    244,
+    348,
+    403,
+    433,
+    437,
+    463,
+    474,
+    475,
+    479,
+    542,
+    740
+  ],
+  "updated_count": 22,
+  "new_term_rows": 26,
+  "new_links": 23,
+  "term_rows": 1770,
+  "specialized_rows": 27,
+  "linked_rows": 8155,
+  "broken_links": 0,
+  "blank_hindi_rows": 275,
+  "coverage_complete": false,
+  "technical_read_errors_this_batch": 0,
+  "translations": "Draft; new Hindi fields intentionally blank; no independently validated multilingual terminology.",
+  "unmodified_reviewed_pages": [
+    138,
+    224,
+    234,
+    249,
+    255,
+    268,
+    278,
+    285,
+    355,
+    356,
+    358,
+    398,
+    456,
+    461,
+    462,
+    562,
+    563,
+    565,
+    566,
+    574,
+    652,
+    660
+  ],
+  "new_terms": [
+    {
+      "pdfPage": 105,
+      "english": "Parotid duct"
+    },
+    {
+      "pdfPage": 125,
+      "english": "Dentine"
+    },
+    {
+      "pdfPage": 125,
+      "english": "Dental pulp"
+    },
+    {
+      "pdfPage": 125,
+      "english": "Periodontium"
+    },
+    {
+      "pdfPage": 136,
+      "english": "Submental nodes"
+    },
+    {
+      "pdfPage": 136,
+      "english": "Submandibular nodes"
+    },
+    {
+      "pdfPage": 141,
+      "english": "Laryngeal prominence"
+    },
+    {
+      "pdfPage": 142,
+      "english": "Aryepiglottic fold"
+    },
+    {
+      "pdfPage": 143,
+      "english": "Vestibular fold"
+    },
+    {
+      "pdfPage": 155,
+      "english": "Scleral venous sinus"
+    },
+    {
+      "pdfPage": 177,
+      "english": "Flocculonodular lobe"
+    },
+    {
+      "pdfPage": 182,
+      "english": "Optic radiation"
+    },
+    {
+      "pdfPage": 182,
+      "english": "Calcarine sulcus"
+    },
+    {
+      "pdfPage": 244,
+      "english": "Sacral hiatus"
+    },
+    {
+      "pdfPage": 244,
+      "english": "Median sacral crest"
+    },
+    {
+      "pdfPage": 403,
+      "english": "Hepatic sinusoid"
+    },
+    {
+      "pdfPage": 403,
+      "english": "Bile canaliculus"
+    },
+    {
+      "pdfPage": 403,
+      "english": "Perisinusoidal space (space of Disse)"
+    },
+    {
+      "pdfPage": 433,
+      "english": "Interlobar artery"
+    },
+    {
+      "pdfPage": 433,
+      "english": "Interlobular artery"
+    },
+    {
+      "pdfPage": 463,
+      "english": "Accessory pancreatic duct"
+    },
+    {
+      "pdfPage": 474,
+      "english": "Afferent glomerular arteriole"
+    },
+    {
+      "pdfPage": 474,
+      "english": "Efferent glomerular arteriole"
+    },
+    {
+      "pdfPage": 475,
+      "english": "Celiac nodes"
+    },
+    {
+      "pdfPage": 475,
+      "english": "Hepatic nodes"
+    },
+    {
+      "pdfPage": 479,
+      "english": "Cystic node"
+    }
+  ]
+}
