@@ -1,0 +1,202 @@
+{
+  "revision": "2026-12-13-netter7e-supplement-k",
+  "method": "Isolated exact unique multiword anatomical labels from PDF text; targeted manual source confirmation for new terms. Translation draft; no exhaustive visual review.",
+  "reviewed_pdf_pages": [
+    425,
+    426,
+    427,
+    428,
+    429,
+    430,
+    431,
+    432,
+    433,
+    434,
+    435,
+    436,
+    437,
+    438,
+    439,
+    440,
+    441,
+    442,
+    443,
+    444,
+    445,
+    446,
+    447,
+    448,
+    449,
+    450,
+    486,
+    487,
+    488,
+    489,
+    490,
+    491,
+    492,
+    493,
+    494,
+    495,
+    496,
+    497,
+    498,
+    499,
+    500,
+    501,
+    502,
+    503,
+    504,
+    505,
+    506,
+    507,
+    508,
+    509,
+    510,
+    511,
+    512,
+    513,
+    514,
+    515,
+    516,
+    517,
+    518,
+    519,
+    520,
+    521,
+    522,
+    523,
+    524,
+    525,
+    526,
+    527,
+    528,
+    529,
+    530,
+    531,
+    532,
+    533,
+    534,
+    535,
+    536,
+    537,
+    538,
+    539,
+    540,
+    541,
+    542,
+    543,
+    544,
+    545,
+    546,
+    547,
+    548,
+    549,
+    550,
+    551,
+    552,
+    553,
+    554
+  ],
+  "updated_pdf_pages": [
+    426,
+    427,
+    429,
+    430,
+    434,
+    435,
+    438,
+    545,
+    547
+  ],
+  "skipped_pdf_pages": [],
+  "missing_requested_pages": [],
+  "source_warnings": [],
+  "new_term_rows": 8,
+  "new_links": 7,
+  "term_rows": 1786,
+  "specialized_rows": 27,
+  "linked_rows": 8182,
+  "broken_links": 0,
+  "blank_hindi_rows": 291,
+  "coverage_complete": false,
+  "new_terms": [
+    {
+      "page": 426,
+      "term": "Submucosal plexus",
+      "label": "Submucosal (Meissner’s) plexus"
+    },
+    {
+      "page": 426,
+      "term": "Subserous neural plexus",
+      "label": "Subserous neural plexus"
+    },
+    {
+      "page": 426,
+      "term": "Periglandular plexus",
+      "label": "Periglandular plexus"
+    },
+    {
+      "page": 427,
+      "term": "Anterior hepatic plexus",
+      "label": "Anterior hepatic plexus"
+    },
+    {
+      "page": 427,
+      "term": "Posterior hepatic plexus",
+      "label": "Posterior hepatic plexus"
+    },
+    {
+      "page": 429,
+      "term": "Gastrophrenic ligament",
+      "label": "Gastrophrenic ligament"
+    },
+    {
+      "page": 430,
+      "term": "Lumbocostal ligament",
+      "label": "Lumbocostal ligament"
+    },
+    {
+      "page": 430,
+      "term": "Iliolumbar ligament",
+      "label": "Iliolumbar ligament"
+    }
+  ],
+  "linked_labels": [
+    {
+      "page": 434,
+      "term": "Superior vesical artery",
+      "label": "Superior vesical artery"
+    },
+    {
+      "page": 435,
+      "term": "Iliolumbar artery",
+      "label": "Iliolumbar artery"
+    },
+    {
+      "page": 435,
+      "term": "Lateral sacral artery",
+      "label": "Lateral sacral artery"
+    },
+    {
+      "page": 435,
+      "term": "Superior vesical artery",
+      "label": "superior vesical artery"
+    },
+    {
+      "page": 438,
+      "term": "Rectal plexus",
+      "label": "Rectal plexus"
+    },
+    {
+      "page": 545,
+      "term": "Rectal plexus",
+      "label": "Rectal plexus"
+    },
+    {
+      "page": 547,
+      "term": "Rectal plexus",
+      "label": "Rectal plexus"
+    }
+  ]
+}
