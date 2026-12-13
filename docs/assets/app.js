@@ -40,7 +40,22 @@ const data=dataset, main=document.getElementById('main'), tabs=document.getEleme
 let active="dictionary", saved=new Set(), storageOK=true;
 let dictionarySort={column:'English',direction:1};
 const dictionaryLocales={'English':'en','Kanji / Kana':'ja','Hiragana':'ja','Romaji':'en','Korean (Hangul)':'ko','Korean Romanization':'en','Chinese (Hanzi)':'zh-u-co-pinyin','Pinyin':'zh-Latn','Hán Việt':'vi','Hindi (Latin)':'en'};
-function sortDictionaryRows(rows){const i=primaryColumns.indexOf(dictionarySort.column);const collator=new Intl.Collator(dictionaryLocales[dictionarySort.column]||'en',{sensitivity:'base',numeric:true});const english=new Intl.Collator('en',{sensitivity:'base',numeric:true});return rows.sort((a,b)=>{const x=String(a.r[i]??'').trim(),y=String(b.r[i]??'').trim();const missing=v=>!v||/^[—–-]$/.test(v);if(missing(x)!==missing(y))return missing(x)?1:-1;return dictionarySort.direction*collator.compare(x,y)||english.compare(String(a.r[0]??''),String(b.r[0]??''));});}
+function orderTerms(items,header,english,value,direction,locale){
+ const options={sensitivity:'base',numeric:true};
+ const compare=new Intl.Collator(locale||'en',options).compare;
+ const tie=new Intl.Collator('en',options).compare;
+ const missing=v=>!v||/^[—–-]$/.test(v);
+ return items.sort((a,b)=>{
+  const x=String(value(a,header)??'').trim(),y=String(value(b,header)??'').trim();
+  if(missing(x)!==missing(y))return missing(x)?1:-1;
+  return direction*compare(x,y)||tie(String(value(a,english)??''),String(value(b,english)??''));
+ });
+}
+function sortDictionaryRows(rows,headers=primaryColumns,sort=dictionarySort){
+ const col=headers.indexOf(sort.column);
+ if(col<0)return rows;
+ return orderTerms(rows,col,headers.indexOf('English'),(item,i)=>item.r[i],sort.direction,dictionaryLocales[sort.column]);
+}
 try{saved=new Set(JSON.parse(localStorage.getItem('anatomy-jp-atlas-stars-v1')||'[]'));}catch(e){storageOK=false;}
 const norm=s=>String(s).normalize('NFD').replace(/\p{M}/gu,'').toLowerCase().replace(/['’]/g,'').replace(/[-–]/g,' ');
 function el(tag,cls,txt){const e=document.createElement(tag);if(cls)e.className=cls;if(txt!==undefined)e.textContent=txt;return e;}
@@ -81,7 +96,41 @@ function hindiAudio(container,value,status){
  button.onclick=()=>speakTerm(value,'hi-IN',status);
  container.append(button);
 }
-function table(t,g,rows){if(!rows.length)return;let section=el('section','section');section.id=g.id;if(g.id!=='dictionary-alphabetical'){let title=el('h3','',g.title);title.append(el('span','count',rows.length+' mục'));section.append(title);}let box=el('div','tablebox'),tbl=el('table',g.multilingual?'multi':'legacy'),thead=el('thead'),tr=el('tr');const columns=g.headers.map((header,i)=>({header,i})).filter(c=>!g.multilingual||visibleColumns.has(c.header));if(g.multilingual&&columns.length<primaryColumns.length){tbl.classList.add('multi-compact');box.classList.add('tablebox-compact');}columns.forEach(({header})=>{let th=el('th','',g.id==='dictionary-alphabetical'?'':header);th.scope='col';if(g.id==='dictionary-alphabetical'){const current=dictionarySort.column===header;th.setAttribute('aria-sort',current?(dictionarySort.direction===1?'ascending':'descending'):'none');const btn=el('button','dictionary-sort',header+' '+(current?(dictionarySort.direction===1?'↑':'↓'):'↕'));btn.type='button';btn.title='Sắp xếp '+header;btn.setAttribute('aria-label','Sắp xếp '+header+(current?(dictionarySort.direction===1?', hiện tăng dần; bấm để giảm dần':', hiện giảm dần; bấm để tăng dần'):', tăng dần'));btn.style.cssText='font:inherit;color:inherit;background:transparent;border:0;cursor:pointer;padding:4px 0;text-align:left;white-space:normal;';btn.onclick=()=>{const left=box.scrollLeft;dictionarySort={column:header,direction:current?-dictionarySort.direction:1};render();const section=document.getElementById('dictionary-alphabetical');const newBox=section?.querySelector('.tablebox');if(newBox)newBox.scrollLeft=left;const buttons=section?.querySelectorAll('.dictionary-sort');if(buttons)Array.from(buttons).find(b=>b.textContent.startsWith(header+' '))?.focus({preventScroll:true});};th.append(btn);}tr.append(th);});let th=el('th','star','Lưu');th.scope='col';tr.append(th);thead.append(tr);tbl.append(thead);let body=el('tbody'),status=el('p','audio-status','');status.setAttribute('role','status');rows.forEach(({r,key})=>{let tr=el('tr');columns.forEach(({header:hd,i})=>{const cls=hd==='English'?'en':hd.startsWith('Kanji')||hd==='Korean (Hangul)'||hd==='Chinese (Hanzi)'?'jp':hd==='Hiragana'?'kana':hd==='Romaji'||hd==='Korean Romanization'||hd==='Pinyin'||hd==='Hindi (Latin)'?'romaji':'';let td=el('td',cls);masked(td,r[i]||'—',mask(hd));if(g.multilingual&&['English','Kanji / Kana','Korean (Hangul)','Chinese (Hanzi)'].includes(hd)&&r[i]&&mode.value==='none'){let button=el('button','audio','▶');button.type='button';button.setAttribute('aria-label','Nghe '+hd);button.onclick=()=>speakTerm(hd==='Kanji / Kana'?r[2]:r[i],hd==='English'?'en':hd==='Kanji / Kana'?'ja':hd==='Korean (Hangul)'?'ko':'zh-CN',status);td.append(button);}if(g.multilingual&&hd==='Hindi (Latin)'&&!mask(hd))hindiAudio(td,r[i],status);tr.append(td);});let td=el('td','star');td.append(starButton(key));tr.append(td);body.append(tr);});tbl.append(body);box.append(tbl);section.append(box,status);main.append(section);}
+function table(t,g,rows){if(!rows.length)return;let section=el('section','section');section.id=g.id;if(g.id!=='dictionary-alphabetical'){let title=el('h3','',g.title);title.append(el('span','count',rows.length+' mục'));section.append(title);}let box=el('div','tablebox'),tbl=el('table',g.multilingual?'multi':'legacy'),thead=el('thead'),tr=el('tr');const columns=g.headers.map((header,i)=>({header,i})).filter(c=>!g.multilingual||visibleColumns.has(c.header));if(g.multilingual&&columns.length<primaryColumns.length){tbl.classList.add('multi-compact');box.classList.add('tablebox-compact');}
+ const dictionary=g.id==='dictionary-alphabetical';
+ const sortable=g.headers.includes('English');
+ const sort=dictionary?dictionarySort:{column:'English',direction:1};
+ if(sortable&&!dictionary)rows=sortDictionaryRows([...rows],g.headers,sort);
+ const controls=[];
+ function paint(){
+  for(const {header,th,btn} of controls){
+   const current=sort.column===header,asc=sort.direction===1;
+   th.setAttribute('aria-sort',current?(asc?'ascending':'descending'):'none');
+   btn.textContent=header+' '+(current?(asc?'↓':'↑'):'↕');
+   btn.title='Sắp xếp '+header+(current&&asc?' giảm dần':' tăng dần');
+   btn.setAttribute('aria-label',btn.title);
+  }
+ }
+ columns.forEach(({header})=>{
+  const th=el('th','',sortable?'':header);th.scope='col';
+  if(sortable){
+   const btn=el('button','dictionary-sort');btn.type='button';
+   btn.style.cssText='font:inherit;color:inherit;background:transparent;border:0;cursor:pointer;padding:4px 0;text-align:left;white-space:normal;';
+   btn.onclick=()=>{
+    sort.direction=sort.column===header?-sort.direction:1;sort.column=header;
+    sortDictionaryRows(rows,g.headers,sort);
+    const left=box.scrollLeft;
+    const fragment=document.createDocumentFragment();
+    for(const item of rows)fragment.append(nodes.get(item));
+    body.append(fragment);box.scrollLeft=left;box.scrollTop=0;paint();
+   };
+   controls.push({header,btn,th});th.append(btn);
+  }
+  tr.append(th);
+ });
+ paint();
+ const nodes=new Map();
+ let th=el('th','star','Lưu');th.scope='col';tr.append(th);thead.append(tr);tbl.append(thead);let body=el('tbody'),status=el('p','audio-status','');status.setAttribute('role','status');rows.forEach(item=>{const {r,key}=item;let tr=el('tr');nodes.set(item,tr);columns.forEach(({header:hd,i})=>{const cls=hd==='English'?'en':hd.startsWith('Kanji')||hd==='Korean (Hangul)'||hd==='Chinese (Hanzi)'?'jp':hd==='Hiragana'?'kana':hd==='Romaji'||hd==='Korean Romanization'||hd==='Pinyin'||hd==='Hindi (Latin)'?'romaji':'';let td=el('td',cls);masked(td,r[i]||'—',mask(hd));if(g.multilingual&&['English','Kanji / Kana','Korean (Hangul)','Chinese (Hanzi)'].includes(hd)&&r[i]&&mode.value==='none'){let button=el('button','audio','▶');button.type='button';button.setAttribute('aria-label','Nghe '+hd);button.onclick=()=>speakTerm(hd==='Kanji / Kana'?r[2]:r[i],hd==='English'?'en':hd==='Kanji / Kana'?'ja':hd==='Korean (Hangul)'?'ko':'zh-CN',status);td.append(button);}if(g.multilingual&&hd==='Hindi (Latin)'&&!mask(hd))hindiAudio(td,r[i],status);tr.append(td);});let td=el('td','star');td.append(starButton(key));tr.append(td);body.append(tr);});tbl.append(body);box.append(tbl);section.append(box,status);main.append(section);}
 function phrase(p,i,onlySaved,preMatched=false){let key='phrase-'+i;if((onlySaved&&!saved.has(key))||(!preMatched&&!match(p)))return 0;let b=el('article','phrase');let top=el('div','tag',p[0]);top.append(starButton(key));b.append(top);let h=el('h3');masked(h,p[1],mode.value==='en');b.append(h);let jp=el('p','jp');masked(jp,p[2],mode.value==='jp');b.append(jp);let kana=el('p','small');masked(kana,p[3],mode.value==='jp'||mode.value==='reading');b.append(kana);let rom=el('p','romaji');masked(rom,p[4],mode.value==='jp'||mode.value==='reading');b.append(rom,el('p','vi',p[5]));if(p[6]){const hi=el('p','romaji');masked(hi,'Hindi: '+p[6],mode.value==='hi');b.append(hi);if(mode.value!=='hi'){const status=el('p','audio-status');status.setAttribute('role','status');hindiAudio(hi,p[6],status);b.append(status);}}main.append(b);return 1;}
 
 const taxonomy={systems:[["skeletal","Hệ Xương khớp"],["muscular","Hệ Cơ"],["nervous","Hệ Thần kinh"],["circulatory","Hệ Tuần hoàn"],["respiratory","Hệ Hô hấp"],["digestive","Hệ Tiêu hóa"],["urinary","Hệ Tiết niệu"],["reproductive","Hệ Sinh dục"],["endocrine","Hệ Nội tiết"],["sensory","Giác quan - Da"]],regions:[["head","Đầu - Mặt - Cổ"],["thorax","Ngực"],["abdomen","Bụng"],["back","Lưng"],["upper","Chi trên"],["lower","Chi dưới"],["perineum","Đáy chậu"]]};
