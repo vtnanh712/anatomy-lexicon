@@ -37,7 +37,7 @@ const phraseRows=dataset.reduce((n,t)=>n+(t.phrases?.length??0),0);
 
 'use strict';
 const data=dataset, main=document.getElementById('main'), tabs=document.getElementById('tabs'), q=document.getElementById('query'), all=document.getElementById('all'), mode=document.getElementById('mode');
-let active="systems", saved=new Set(), storageOK=true;
+let active="dictionary", saved=new Set(), storageOK=true;
 let dictionarySort={column:'English',direction:1};
 const dictionaryLocales={'English':'en','Kanji / Kana':'ja','Hiragana':'ja','Romaji':'en','Korean (Hangul)':'ko','Korean Romanization':'en','Chinese (Hanzi)':'zh-u-co-pinyin','Pinyin':'zh-Latn','Hán Việt':'vi','Hindi (Latin)':'en'};
 function sortDictionaryRows(rows){const i=primaryColumns.indexOf(dictionarySort.column);const collator=new Intl.Collator(dictionaryLocales[dictionarySort.column]||'en',{sensitivity:'base',numeric:true});const english=new Intl.Collator('en',{sensitivity:'base',numeric:true});return rows.sort((a,b)=>{const x=String(a.r[i]??'').trim(),y=String(b.r[i]??'').trim();const missing=v=>!v||/^[—–-]$/.test(v);if(missing(x)!==missing(y))return missing(x)?1:-1;return dictionarySort.direction*collator.compare(x,y)||english.compare(String(a.r[0]??''),String(b.r[0]??''));});}
