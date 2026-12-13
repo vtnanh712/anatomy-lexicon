@@ -1,0 +1,460 @@
+{
+  "date": "2026-12-13",
+  "range": [
+    134,
+    281
+  ],
+  "read": 148,
+  "plateFooterVerified": [
+    134,
+    135,
+    136,
+    137,
+    138,
+    139,
+    140,
+    141,
+    142,
+    143,
+    144,
+    145,
+    146,
+    147,
+    148,
+    149,
+    150,
+    151,
+    152,
+    153,
+    154,
+    155,
+    156,
+    157,
+    158,
+    159,
+    160,
+    161,
+    162,
+    163,
+    164,
+    165,
+    166,
+    167,
+    168,
+    169,
+    170,
+    171,
+    172,
+    173,
+    174,
+    175,
+    176,
+    177,
+    178,
+    179,
+    180,
+    181,
+    182,
+    183,
+    184,
+    185,
+    186,
+    187,
+    188,
+    189,
+    190,
+    191,
+    192,
+    193,
+    194,
+    195,
+    196,
+    197,
+    198,
+    199,
+    200,
+    201,
+    202,
+    203,
+    204,
+    205,
+    206,
+    207,
+    208,
+    209,
+    210,
+    211,
+    221,
+    222,
+    223,
+    224,
+    225,
+    226,
+    227,
+    228,
+    229,
+    230,
+    231,
+    232,
+    233,
+    234,
+    235,
+    236,
+    239,
+    240,
+    241,
+    242,
+    243,
+    244,
+    245,
+    246,
+    247,
+    248,
+    249,
+    250,
+    251,
+    252,
+    253,
+    254,
+    255,
+    256,
+    257,
+    258,
+    259,
+    260,
+    261,
+    262,
+    263,
+    264,
+    268,
+    269,
+    270,
+    271,
+    272,
+    273,
+    274,
+    275,
+    276,
+    277,
+    278
+  ],
+  "nonPlate": [
+    {
+      "pdf": 212,
+      "type": "reference_table"
+    },
+    {
+      "pdf": 213,
+      "type": "reference_table"
+    },
+    {
+      "pdf": 214,
+      "type": "reference_table"
+    },
+    {
+      "pdf": 215,
+      "type": "reference_table"
+    },
+    {
+      "pdf": 216,
+      "type": "reference_table"
+    },
+    {
+      "pdf": 217,
+      "type": "reference_table"
+    },
+    {
+      "pdf": 218,
+      "type": "reference_table"
+    },
+    {
+      "pdf": 219,
+      "type": "reference_table"
+    },
+    {
+      "pdf": 220,
+      "type": "reference_table"
+    },
+    {
+      "pdf": 237,
+      "type": "reference_table"
+    },
+    {
+      "pdf": 238,
+      "type": "chapter_navigation"
+    },
+    {
+      "pdf": 265,
+      "type": "reference_table"
+    },
+    {
+      "pdf": 266,
+      "type": "reference_table"
+    },
+    {
+      "pdf": 267,
+      "type": "reference_table"
+    },
+    {
+      "pdf": 279,
+      "type": "intentional_blank"
+    },
+    {
+      "pdf": 280,
+      "type": "chapter_navigation"
+    },
+    {
+      "pdf": 281,
+      "type": "chapter_navigation"
+    }
+  ],
+  "suspect": [],
+  "ambiguousMatchesNotAdded": 5,
+  "newLinks": 29,
+  "newTerms": 12,
+  "delta": [
+    {
+      "pdf": 135,
+      "id": "netter84",
+      "label": "Nasofrontal vein",
+      "key": "netter10-source-p61-5"
+    },
+    {
+      "pdf": 135,
+      "id": "netter84",
+      "label": "Deep facial vein",
+      "key": "netter10-source-p61-8"
+    },
+    {
+      "pdf": 135,
+      "id": "netter84",
+      "label": "Common facial vein",
+      "key": "netter10-source-p61-9"
+    },
+    {
+      "pdf": 146,
+      "id": "netter95",
+      "label": "Inferior nasal meatus",
+      "key": "netter50-supplement-11-1"
+    },
+    {
+      "pdf": 150,
+      "id": "netter99",
+      "label": "Zygomaticoorbital artery",
+      "key": "netter10-source-p61-2"
+    },
+    {
+      "pdf": 150,
+      "id": "netter99",
+      "label": "Nasofrontal vein",
+      "key": "netter10-source-p61-5"
+    },
+    {
+      "pdf": 150,
+      "id": "netter99",
+      "label": "Deep facial vein",
+      "key": "netter10-source-p61-8"
+    },
+    {
+      "pdf": 157,
+      "id": "netter106",
+      "label": "External acoustic meatus",
+      "key": "netter17-skull-dec12-9"
+    },
+    {
+      "pdf": 160,
+      "id": "netter109",
+      "label": "External acoustic meatus",
+      "key": "netter17-skull-dec12-9"
+    },
+    {
+      "pdf": 162,
+      "id": "netter111",
+      "label": "Parietal emissary vein",
+      "key": "netter10-source-p61-0"
+    },
+    {
+      "pdf": 166,
+      "id": "netter115",
+      "label": "Jugular foramen",
+      "key": "netter15-skull-dec12-7"
+    },
+    {
+      "pdf": 185,
+      "id": "netter134",
+      "label": "Internal acoustic meatus",
+      "key": "netter15-skull-dec12-0"
+    },
+    {
+      "pdf": 185,
+      "id": "netter134",
+      "label": "Stylomastoid foramen",
+      "key": "netter17-skull-dec12-11"
+    },
+    {
+      "pdf": 187,
+      "id": "netter136",
+      "label": "Stylomastoid foramen",
+      "key": "netter17-skull-dec12-11"
+    },
+    {
+      "pdf": 190,
+      "id": "netter139",
+      "label": "Occipital condyle",
+      "key": "netter15-skull-dec12-9"
+    },
+    {
+      "pdf": 199,
+      "id": "netter148",
+      "label": "Foramen lacerum",
+      "key": "netter17-skull-dec12-10"
+    },
+    {
+      "pdf": 201,
+      "id": "netter150",
+      "label": "Medial geniculate body",
+      "key": "netter118-netter1212-0"
+    },
+    {
+      "pdf": 223,
+      "id": "netterbp19",
+      "label": "Hypoglossal canal",
+      "key": "netter15-skull-dec12-8"
+    },
+    {
+      "pdf": 223,
+      "id": "netterbp19",
+      "label": "Posterior nasal spine",
+      "key": "netter17-skull-dec12-5"
+    },
+    {
+      "pdf": 225,
+      "id": "netterbp21",
+      "label": "Stylomastoid foramen",
+      "key": "netter17-skull-dec12-11"
+    },
+    {
+      "pdf": 228,
+      "id": "netterbp24",
+      "label": "Mandibular condyle",
+      "key": "netter12-terms-13"
+    },
+    {
+      "pdf": 230,
+      "id": "netterbp26",
+      "label": "Superior orbital fissure",
+      "key": "netter11-terms-19"
+    },
+    {
+      "pdf": 230,
+      "id": "netterbp26",
+      "label": "Inferior orbital fissure",
+      "key": "netter11-terms-20"
+    },
+    {
+      "pdf": 232,
+      "id": "netterbp28",
+      "label": "Internal acoustic meatus",
+      "key": "netter15-skull-dec12-0"
+    },
+    {
+      "pdf": 233,
+      "id": "netterbp29",
+      "label": "Foramen lacerum",
+      "key": "netter17-skull-dec12-10"
+    },
+    {
+      "pdf": 233,
+      "id": "netterbp29",
+      "label": "Petrous part of temporal bone",
+      "key": "netter12-terms-8"
+    },
+    {
+      "pdf": 233,
+      "id": "netterbp29",
+      "label": "Occipital condyle",
+      "key": "netter15-skull-dec12-9"
+    },
+    {
+      "pdf": 233,
+      "id": "netterbp29",
+      "label": "Mandibular fossa",
+      "key": "netter17-skull-dec12-7"
+    },
+    {
+      "pdf": 233,
+      "id": "netterbp29",
+      "label": "Stylomastoid foramen",
+      "key": "netter17-skull-dec12-11"
+    }
+  ],
+  "added": [
+    {
+      "pdf": 134,
+      "label": "Masseteric artery",
+      "key": "netter83-dec13e-0"
+    },
+    {
+      "pdf": 134,
+      "label": "Descending palatine artery",
+      "key": "netter83-dec13e-1"
+    },
+    {
+      "pdf": 134,
+      "label": "Ascending palatine artery",
+      "key": "netter83-dec13e-2"
+    },
+    {
+      "pdf": 134,
+      "label": "Superior labial artery",
+      "key": "netter83-dec13e-3"
+    },
+    {
+      "pdf": 134,
+      "label": "Inferior labial artery",
+      "key": "netter83-dec13e-4"
+    },
+    {
+      "pdf": 135,
+      "label": "Superior labial vein",
+      "key": "netter84-dec13e-0"
+    },
+    {
+      "pdf": 135,
+      "label": "Inferior labial vein",
+      "key": "netter84-dec13e-1"
+    },
+    {
+      "pdf": 135,
+      "label": "Superior thyroid vein",
+      "key": "netter84-dec13e-2"
+    },
+    {
+      "pdf": 135,
+      "label": "Middle thyroid vein",
+      "key": "netter84-dec13e-3"
+    },
+    {
+      "pdf": 139,
+      "label": "Inferior thyroid vein",
+      "key": "netter88-dec13e-0"
+    },
+    {
+      "pdf": 141,
+      "label": "Vocal ligament",
+      "key": "netter90-dec13e-0"
+    },
+    {
+      "pdf": 141,
+      "label": "Median cricothyroid ligament",
+      "key": "netter90-dec13e-1"
+    }
+  ],
+  "skipped": [],
+  "updatedPlates": 21,
+  "termRows": 1694,
+  "linkedRows": 7910,
+  "dangling": 0,
+  "labelDangling": 0,
+  "method": "Exact single-cell multiword match, unique existing row and region constraint, real plate footer; 12 candidate draft translations checked against source labels, Hindi omitted if not verified. Clinical/muscle tables read for classification only. No full visual audit."
+}
