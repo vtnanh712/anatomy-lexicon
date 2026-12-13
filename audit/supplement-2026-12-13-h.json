@@ -1,0 +1,57 @@
+{
+  "revision": "2026-12-13-netter7e-supplement-h",
+  "source": "Netter Atlas of Human Anatomy 7e (2019), 787 PDF pages",
+  "technical_scan_pages": 787,
+  "technical_read_errors": 0,
+  "confirmed_blank_pages": [
+    10,
+    56,
+    572
+  ],
+  "plate_bearing_pages": 653,
+  "primary_plate_source_pages": 652,
+  "continuation_page": 424,
+  "reference_pages_excluded_from_plate_scan": [
+    742,
+    743,
+    744
+  ],
+  "other_pages": 134,
+  "reviewed_label_text_pages": [
+    136,
+    137,
+    138,
+    139,
+    140,
+    141,
+    142,
+    143,
+    144,
+    424
+  ],
+  "image_checked_pages": [
+    424
+  ],
+  "updated_plate_numbers": [
+    85,
+    86,
+    87,
+    89,
+    90,
+    91,
+    92,
+    93,
+    306
+  ],
+  "new_term_rows": 14,
+  "new_links": 22,
+  "total_term_rows": 1744,
+  "specialized_rows": 27,
+  "all_rows": 1771,
+  "total_links": 8132,
+  "broken_row_links": 0,
+  "broken_label_map_links": 0,
+  "translation_status": "draft, not independently validated",
+  "coverage_complete": false,
+  "next_stage": "Audit incomplete label coverage plate by plate; validate multilingual translations."
+}
