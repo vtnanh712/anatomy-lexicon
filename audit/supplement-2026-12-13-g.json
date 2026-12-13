@@ -1,0 +1,799 @@
+{
+  "date": "2026-12-13",
+  "range": [
+    492,
+    787
+  ],
+  "textPagesRead": 295,
+  "blankPagePreviouslyVerified": 572,
+  "plateFooterVerified": [
+    492,
+    493,
+    494,
+    495,
+    496,
+    497,
+    498,
+    499,
+    500,
+    501,
+    502,
+    503,
+    504,
+    505,
+    506,
+    507,
+    508,
+    509,
+    510,
+    511,
+    512,
+    513,
+    514,
+    515,
+    516,
+    517,
+    518,
+    519,
+    520,
+    521,
+    522,
+    523,
+    524,
+    525,
+    526,
+    527,
+    528,
+    529,
+    530,
+    531,
+    532,
+    533,
+    534,
+    535,
+    536,
+    537,
+    538,
+    539,
+    540,
+    541,
+    542,
+    543,
+    544,
+    545,
+    546,
+    547,
+    548,
+    549,
+    550,
+    551,
+    552,
+    553,
+    554,
+    559,
+    560,
+    561,
+    562,
+    563,
+    564,
+    565,
+    566,
+    567,
+    568,
+    569,
+    573,
+    574,
+    575,
+    576,
+    577,
+    578,
+    579,
+    580,
+    581,
+    582,
+    583,
+    584,
+    585,
+    586,
+    587,
+    588,
+    589,
+    590,
+    591,
+    592,
+    593,
+    594,
+    595,
+    596,
+    597,
+    598,
+    599,
+    600,
+    601,
+    602,
+    603,
+    604,
+    605,
+    606,
+    607,
+    608,
+    609,
+    610,
+    611,
+    612,
+    613,
+    614,
+    615,
+    616,
+    617,
+    618,
+    619,
+    620,
+    621,
+    622,
+    623,
+    624,
+    625,
+    626,
+    627,
+    628,
+    629,
+    630,
+    631,
+    632,
+    633,
+    634,
+    635,
+    636,
+    637,
+    638,
+    639,
+    640,
+    641,
+    648,
+    649,
+    650,
+    651,
+    652,
+    653,
+    654,
+    655,
+    659,
+    660,
+    661,
+    662,
+    663,
+    664,
+    665,
+    666,
+    667,
+    668,
+    669,
+    670,
+    671,
+    672,
+    673,
+    674,
+    675,
+    676,
+    677,
+    678,
+    679,
+    680,
+    681,
+    682,
+    683,
+    684,
+    685,
+    686,
+    687,
+    688,
+    689,
+    690,
+    691,
+    692,
+    693,
+    694,
+    695,
+    696,
+    697,
+    698,
+    699,
+    700,
+    701,
+    702,
+    703,
+    704,
+    705,
+    706,
+    707,
+    708,
+    709,
+    710,
+    711,
+    712,
+    713,
+    714,
+    715,
+    716,
+    717,
+    718,
+    719,
+    720,
+    721,
+    722,
+    723,
+    730,
+    731,
+    732,
+    733,
+    734,
+    735,
+    736,
+    737,
+    738,
+    739,
+    740
+  ],
+  "nonPlate": [
+    {
+      "pdf": 555,
+      "type": "reference_table"
+    },
+    {
+      "pdf": 556,
+      "type": "reference_table"
+    },
+    {
+      "pdf": 557,
+      "type": "reference_table"
+    },
+    {
+      "pdf": 558,
+      "type": "reference_table"
+    },
+    {
+      "pdf": 570,
+      "type": "intentional_blank"
+    },
+    {
+      "pdf": 571,
+      "type": "chapter_navigation"
+    },
+    {
+      "pdf": 642,
+      "type": "reference_table"
+    },
+    {
+      "pdf": 643,
+      "type": "reference_table"
+    },
+    {
+      "pdf": 644,
+      "type": "reference_table"
+    },
+    {
+      "pdf": 645,
+      "type": "reference_table"
+    },
+    {
+      "pdf": 646,
+      "type": "reference_table"
+    },
+    {
+      "pdf": 647,
+      "type": "reference_table"
+    },
+    {
+      "pdf": 656,
+      "type": "intentional_blank"
+    },
+    {
+      "pdf": 657,
+      "type": "chapter_navigation"
+    },
+    {
+      "pdf": 658,
+      "type": "chapter_navigation"
+    },
+    {
+      "pdf": 724,
+      "type": "reference_table"
+    },
+    {
+      "pdf": 725,
+      "type": "reference_table"
+    },
+    {
+      "pdf": 726,
+      "type": "reference_table"
+    },
+    {
+      "pdf": 727,
+      "type": "reference_table"
+    },
+    {
+      "pdf": 728,
+      "type": "reference_table"
+    },
+    {
+      "pdf": 729,
+      "type": "reference_table"
+    }
+  ],
+  "backMatter": {
+    "pages": [
+      741,
+      787
+    ],
+    "type": "references, intentional blanks, index",
+    "retried": [
+      757,
+      770,
+      771,
+      784,
+      785
+    ]
+  },
+  "suspect": [],
+  "missingPlateRange": [
+    572
+  ],
+  "ambiguousMatchesNotAdded": 17,
+  "newTerms": 20,
+  "newLinks": 52,
+  "added": [
+    {
+      "pdf": 539,
+      "id": "netter386",
+      "label": "Deep transverse perineal muscle",
+      "key": "netter386-dec13g-0"
+    },
+    {
+      "pdf": 531,
+      "id": "netter378",
+      "label": "Superficial transverse perineal muscle",
+      "key": "netter378-dec13g-0"
+    },
+    {
+      "pdf": 534,
+      "id": "netter381",
+      "label": "Obturator vein",
+      "key": "netter381-dec13g-0"
+    },
+    {
+      "pdf": 538,
+      "id": "netter385",
+      "label": "Internal pudendal vein",
+      "key": "netter385-dec13g-0"
+    },
+    {
+      "pdf": 569,
+      "id": "netterbp98",
+      "label": "Superior vesical artery",
+      "key": "netterbp98-dec13g-0"
+    },
+    {
+      "pdf": 569,
+      "id": "netterbp98",
+      "label": "Iliolumbar artery",
+      "key": "netterbp98-dec13g-1"
+    },
+    {
+      "pdf": 569,
+      "id": "netterbp98",
+      "label": "Lateral sacral artery",
+      "key": "netterbp98-dec13g-2"
+    },
+    {
+      "pdf": 585,
+      "id": "netter414",
+      "label": "Superior transverse scapular ligament",
+      "key": "netter414-dec13g-0"
+    },
+    {
+      "pdf": 650,
+      "id": "netterbp101",
+      "label": "Radial recurrent artery",
+      "key": "netterbp101-dec13g-0"
+    },
+    {
+      "pdf": 649,
+      "id": "netterbp100",
+      "label": "Superior ulnar collateral artery",
+      "key": "netterbp100-dec13g-0"
+    },
+    {
+      "pdf": 649,
+      "id": "netterbp100",
+      "label": "Inferior ulnar collateral artery",
+      "key": "netterbp100-dec13g-1"
+    },
+    {
+      "pdf": 650,
+      "id": "netterbp101",
+      "label": "Anterior interosseous artery",
+      "key": "netterbp101-dec13g-1"
+    },
+    {
+      "pdf": 606,
+      "id": "netter435",
+      "label": "Posterior interosseous artery",
+      "key": "netter435-dec13g-0"
+    },
+    {
+      "pdf": 637,
+      "id": "netter466",
+      "label": "Anterior interosseous nerve",
+      "key": "netter466-dec13g-0"
+    },
+    {
+      "pdf": 606,
+      "id": "netter435",
+      "label": "Posterior interosseous nerve",
+      "key": "netter435-dec13g-1"
+    },
+    {
+      "pdf": 688,
+      "id": "netter500",
+      "label": "Anterior cruciate ligament",
+      "key": "netter500-dec13g-0"
+    },
+    {
+      "pdf": 688,
+      "id": "netter500",
+      "label": "Posterior cruciate ligament",
+      "key": "netter500-dec13g-1"
+    },
+    {
+      "pdf": 681,
+      "id": "netter493",
+      "label": "Superior gluteal nerve",
+      "key": "netter493-dec13g-0"
+    },
+    {
+      "pdf": 681,
+      "id": "netter493",
+      "label": "Inferior gluteal nerve",
+      "key": "netter493-dec13g-1"
+    },
+    {
+      "pdf": 683,
+      "id": "netter495",
+      "label": "Lateral circumflex femoral artery",
+      "key": "netter495-dec13g-0"
+    }
+  ],
+  "delta": [
+    {
+      "pdf": 579,
+      "id": "netter408",
+      "label": "Conoid ligament",
+      "key": "netter415-review1213-1"
+    },
+    {
+      "pdf": 594,
+      "id": "netter423",
+      "label": "Bicipital aponeurosis",
+      "key": "netter421-review1213-0"
+    },
+    {
+      "pdf": 601,
+      "id": "netter430",
+      "label": "Pronator quadratus muscle",
+      "key": "netter453-review1213b-0"
+    },
+    {
+      "pdf": 607,
+      "id": "netter436",
+      "label": "Bicipital aponeurosis",
+      "key": "netter421-review1213-0"
+    },
+    {
+      "pdf": 607,
+      "id": "netter436",
+      "label": "Palmar branch of median nerve",
+      "key": "netter449-review1213b-2"
+    },
+    {
+      "pdf": 608,
+      "id": "netter437",
+      "label": "Deep palmar branch of ulnar artery",
+      "key": "netter455-review1213b-0"
+    },
+    {
+      "pdf": 609,
+      "id": "netter438",
+      "label": "Pronator quadratus muscle",
+      "key": "netter453-review1213b-0"
+    },
+    {
+      "pdf": 609,
+      "id": "netter438",
+      "label": "Deep palmar branch of ulnar artery",
+      "key": "netter455-review1213b-0"
+    },
+    {
+      "pdf": 610,
+      "id": "netter439",
+      "label": "Pronator quadratus muscle",
+      "key": "netter453-review1213b-0"
+    },
+    {
+      "pdf": 615,
+      "id": "netter444",
+      "label": "Deep palmar branch of ulnar artery",
+      "key": "netter455-review1213b-0"
+    },
+    {
+      "pdf": 626,
+      "id": "netter455",
+      "label": "Pronator quadratus muscle",
+      "key": "netter453-review1213b-0"
+    },
+    {
+      "pdf": 627,
+      "id": "netter456",
+      "label": "Deep palmar branch of ulnar artery",
+      "key": "netter455-review1213b-0"
+    },
+    {
+      "pdf": 637,
+      "id": "netter466",
+      "label": "Pronator quadratus muscle",
+      "key": "netter453-review1213b-0"
+    },
+    {
+      "pdf": 637,
+      "id": "netter466",
+      "label": "Palmar branch of median nerve",
+      "key": "netter449-review1213b-2"
+    },
+    {
+      "pdf": 638,
+      "id": "netter467",
+      "label": "Flexor pollicis brevis muscle",
+      "key": "netter456-review1213b-0"
+    },
+    {
+      "pdf": 654,
+      "id": "netterbp105",
+      "label": "Extensor expansion",
+      "key": "netter454-dec13b-draft-0"
+    },
+    {
+      "pdf": 673,
+      "id": "hip",
+      "label": "Gastrocnemius muscle",
+      "key": "netter481-terms-0"
+    },
+    {
+      "pdf": 708,
+      "id": "netter520",
+      "label": "Superior extensor retinaculum",
+      "key": "netter521-review1213-0"
+    },
+    {
+      "pdf": 709,
+      "id": "netter521",
+      "label": "Arcuate artery",
+      "key": "netter522-review1213-0"
+    },
+    {
+      "pdf": 715,
+      "id": "netter527",
+      "label": "Arcuate artery",
+      "key": "netter522-review1213-0"
+    },
+    {
+      "pdf": 733,
+      "id": "netterbp110",
+      "label": "Arcuate artery",
+      "key": "netter522-review1213-0"
+    },
+    {
+      "pdf": 738,
+      "id": "netterbp115",
+      "label": "Superior extensor retinaculum",
+      "key": "netter521-review1213-0"
+    },
+    {
+      "pdf": 498,
+      "id": "netter345",
+      "label": "Deep transverse perineal muscle",
+      "key": "netter386-dec13g-0"
+    },
+    {
+      "pdf": 518,
+      "id": "netter365",
+      "label": "Deep transverse perineal muscle",
+      "key": "netter386-dec13g-0"
+    },
+    {
+      "pdf": 526,
+      "id": "netter373",
+      "label": "Deep transverse perineal muscle",
+      "key": "netter386-dec13g-0"
+    },
+    {
+      "pdf": 512,
+      "id": "netter359",
+      "label": "Superficial transverse perineal muscle",
+      "key": "netter378-dec13g-0"
+    },
+    {
+      "pdf": 516,
+      "id": "netter363",
+      "label": "Superficial transverse perineal muscle",
+      "key": "netter378-dec13g-0"
+    },
+    {
+      "pdf": 517,
+      "id": "netter364",
+      "label": "Superficial transverse perineal muscle",
+      "key": "netter378-dec13g-0"
+    },
+    {
+      "pdf": 518,
+      "id": "netter365",
+      "label": "Superficial transverse perineal muscle",
+      "key": "netter378-dec13g-0"
+    },
+    {
+      "pdf": 534,
+      "id": "netter381",
+      "label": "Internal pudendal vein",
+      "key": "netter385-dec13g-0"
+    },
+    {
+      "pdf": 533,
+      "id": "netter380",
+      "label": "Superior vesical artery",
+      "key": "netterbp98-dec13g-0"
+    },
+    {
+      "pdf": 538,
+      "id": "netter385",
+      "label": "Superior vesical artery",
+      "key": "netterbp98-dec13g-0"
+    },
+    {
+      "pdf": 538,
+      "id": "netter385",
+      "label": "Iliolumbar artery",
+      "key": "netterbp98-dec13g-1"
+    },
+    {
+      "pdf": 594,
+      "id": "netter423",
+      "label": "Radial recurrent artery",
+      "key": "netterbp101-dec13g-0"
+    },
+    {
+      "pdf": 595,
+      "id": "netter424",
+      "label": "Radial recurrent artery",
+      "key": "netterbp101-dec13g-0"
+    },
+    {
+      "pdf": 608,
+      "id": "netter437",
+      "label": "Radial recurrent artery",
+      "key": "netterbp101-dec13g-0"
+    },
+    {
+      "pdf": 609,
+      "id": "netter438",
+      "label": "Radial recurrent artery",
+      "key": "netterbp101-dec13g-0"
+    },
+    {
+      "pdf": 649,
+      "id": "netterbp100",
+      "label": "Radial recurrent artery",
+      "key": "netterbp101-dec13g-0"
+    },
+    {
+      "pdf": 594,
+      "id": "netter423",
+      "label": "Superior ulnar collateral artery",
+      "key": "netterbp100-dec13g-0"
+    },
+    {
+      "pdf": 595,
+      "id": "netter424",
+      "label": "Superior ulnar collateral artery",
+      "key": "netterbp100-dec13g-0"
+    },
+    {
+      "pdf": 596,
+      "id": "netter425",
+      "label": "Superior ulnar collateral artery",
+      "key": "netterbp100-dec13g-0"
+    },
+    {
+      "pdf": 605,
+      "id": "netter434",
+      "label": "Superior ulnar collateral artery",
+      "key": "netterbp100-dec13g-0"
+    },
+    {
+      "pdf": 594,
+      "id": "netter423",
+      "label": "Inferior ulnar collateral artery",
+      "key": "netterbp100-dec13g-1"
+    },
+    {
+      "pdf": 595,
+      "id": "netter424",
+      "label": "Inferior ulnar collateral artery",
+      "key": "netterbp100-dec13g-1"
+    },
+    {
+      "pdf": 595,
+      "id": "netter424",
+      "label": "Anterior interosseous artery",
+      "key": "netterbp101-dec13g-1"
+    },
+    {
+      "pdf": 608,
+      "id": "netter437",
+      "label": "Anterior interosseous artery",
+      "key": "netterbp101-dec13g-1"
+    },
+    {
+      "pdf": 649,
+      "id": "netterbp100",
+      "label": "Anterior interosseous artery",
+      "key": "netterbp101-dec13g-1"
+    },
+    {
+      "pdf": 687,
+      "id": "netter499",
+      "label": "Anterior cruciate ligament",
+      "key": "netter500-dec13g-0"
+    },
+    {
+      "pdf": 687,
+      "id": "netter499",
+      "label": "Posterior cruciate ligament",
+      "key": "netter500-dec13g-1"
+    },
+    {
+      "pdf": 677,
+      "id": "netter489",
+      "label": "Superior gluteal nerve",
+      "key": "netter493-dec13g-0"
+    },
+    {
+      "pdf": 677,
+      "id": "netter489",
+      "label": "Inferior gluteal nerve",
+      "key": "netter493-dec13g-1"
+    },
+    {
+      "pdf": 679,
+      "id": "netter491",
+      "label": "Lateral circumflex femoral artery",
+      "key": "netter495-dec13g-0"
+    }
+  ],
+  "skipped": [
+    {
+      "pdf": 682,
+      "label": "Superior gemellus muscle",
+      "reason": "existing or shortened label"
+    },
+    {
+      "pdf": 682,
+      "label": "Inferior gemellus muscle",
+      "reason": "existing or shortened label"
+    }
+  ],
+  "updatedPlates": 44,
+  "termRows": 1730,
+  "linkedRows": 8110,
+  "dangling": 0,
+  "labelDangling": 0,
+  "method": "Exact text cell and real plate footer; unique existing row and region; selected draft translations, Hindi omitted. Index and reference pages classified but not imported as plates. No full visual audit."
+}
