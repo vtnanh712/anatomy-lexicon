@@ -18,14 +18,18 @@
 
 .flash-filter-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;align-items:end}.flash-filter-field{display:flex;flex-direction:column;gap:5px;min-width:0;font-size:13px;font-weight:600}.flash-filter-field select{width:100%;min-width:0;border:1px solid var(--line);border-radius:8px;background:var(--surface);padding:8px;font-weight:400}.flash-reset{align-self:end;justify-self:start}.flashcard .flash-front,.flashcard .flash-back{overflow-wrap:anywhere}@media(max-width:760px){.flash-filter-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:440px){.flash-filter-grid{grid-template-columns:1fr}}
 
-/* Compact language selections: size the table to visible text, not hidden columns. */
-.tablebox.tablebox-compact{width:fit-content;max-width:100%;min-width:0}
-table.multi.multi-compact{table-layout:auto;width:max-content;max-width:100%;min-width:0}
-.multi.multi-compact th,.multi.multi-compact td{width:auto;min-width:0;max-width:28rem;overflow-wrap:break-word;word-break:normal}
-.multi.multi-compact td.en{width:auto;min-width:0;max-width:28rem}
-.multi.multi-compact td.jp,.multi.multi-compact td.kana,.multi.multi-compact td.romaji{min-width:0;max-width:26rem}
-.multi.multi-compact td.en,.multi.multi-compact th:first-child{position:static;box-shadow:none}
-.multi.multi-compact td.star,.multi.multi-compact th.star{width:42px;min-width:42px;max-width:42px;white-space:nowrap}
-.multi.multi-compact .dictionary-sort{white-space:normal;max-width:100%}
-@media(max-width:680px){.multi.multi-compact th,.multi.multi-compact td{max-width:18rem}.multi.multi-compact td.en,.multi.multi-compact td.jp,.multi.multi-compact td.kana,.multi.multi-compact td.romaji{max-width:18rem}.multi.multi-compact td.star,.multi.multi-compact th.star{max-width:42px}}
-@media print{.tablebox.tablebox-compact{width:100%;max-width:none}.multi.multi-compact{width:100%;max-width:none}.multi.multi-compact th,.multi.multi-compact td{max-width:none}}
+/* Responsive full-width tables. Use all available page width, adapting to visible columns. */
+@media screen{
+ .wrap{width:100%;max-width:none;padding-left:clamp(12px,1.6vw,28px);padding-right:clamp(12px,1.6vw,28px)}
+ .main,.section,.tablebox,.tablebox.tablebox-compact{min-width:0;max-width:100%}
+ .tablebox,.tablebox.tablebox-compact{width:100%;overflow-x:auto}
+ .tablebox table,.tablebox table.multi,.tablebox table.multi.multi-compact{width:100%;min-width:0;max-width:none;table-layout:auto}
+ .tablebox table th,.tablebox table td{width:auto;min-width:0;max-width:none;padding:10px 9px;overflow-wrap:anywhere;word-break:normal}
+ .tablebox .multi td.en,.tablebox .multi td.jp,.tablebox .multi td.kana,.tablebox .multi td.romaji{width:auto;min-width:0;max-width:none}
+ .tablebox .multi td.en,.tablebox .multi th:first-child{position:static;box-shadow:none}
+ .tablebox table td.star,.tablebox table th.star{width:42px;min-width:42px;max-width:42px;padding:7px 5px;white-space:nowrap}
+ .tablebox .dictionary-sort{max-width:100%;white-space:normal;overflow-wrap:anywhere}
+ @media(max-width:1000px){.tablebox table.multi:not(.multi-compact){min-width:1050px}.tablebox table th,.tablebox table td{padding:8px}}
+ @media(max-width:680px){.tablebox table.multi.multi-compact td,.tablebox table.multi.multi-compact th{padding:8px 6px}.tablebox table td.star,.tablebox table th.star{padding:7px 5px}}
+}
+@media print{.tablebox.tablebox-compact{width:100%;max-width:none}.multi.multi-compact{width:100%;min-width:0;max-width:none}.multi.multi-compact th,.multi.multi-compact td{max-width:none}}
