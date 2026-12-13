@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "revision": "2026-12-10-netter7e-supplement-14",
+  "revision": "2026-12-13-netter7e-supplement-d",
   "status": "learning_draft_unreviewed",
-  "term_rows": 1470,
+  "term_rows": 1682,
   "specialized_rows": 27,
-  "phrase_rows": 118,
+  "phrase_rows": 124,
   "note_policy": "anatomy-only-v1",
   "taxonomy_version": 1,
   "navigation": "system-region-nested-plates",
@@ -59,6 +59,15 @@
       593,
       673
     ],
-    "ledger": "audit/netter7e-progress.json"
+    "ledger": "audit/netter7e-progress.json",
+    "ledger_status": "legacy_incremental_ledger_not_current_coverage",
+    "latest_audit": "audit/supplement-2026-12-13-d.json",
+    "technical_scan_pages": 787,
+    "technical_read_errors": 0,
+    "source_pages_with_records": 652,
+    "latest_text_audit_pages": 76,
+    "verified_blank_page_572": true,
+    "linked_rows": 7881,
+    "coverage_complete": false
   }
 }
