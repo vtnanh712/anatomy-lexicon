@@ -255,9 +255,9 @@ function renderPhrases(){
 }
 
 function renderDictionary(){
- header({title:'Từ điển giải phẫu đa ngôn ngữ',desc:'Mặc định English A → Z. Bấm tiêu đề cột để đổi thứ tự tăng hoặc giảm.'});
+ header({title:'Từ điển giải phẫu đa ngôn ngữ'});
  const rows=data.flatMap(t=>t.groups.filter(g=>g.multilingual).flatMap(g=>entries(t,g).map(x=>({key:x.key,r:primaryColumns.map(h=>x.r[g.headers.indexOf(h)]||'')}))));
- main.append(el('div','resultline',rows.length+' mục'+(q.value.trim()?' phù hợp với tìm kiếm':'')+(mode.value!=='none'?' · Nhấn “Hiện” để kiểm tra đáp án.':'')),el('p','mobilehint','Vuốt ngang bảng để xem đủ các cột.'));
+ main.append(el('div','resultline',rows.length+' mục'+(q.value.trim()?' phù hợp với tìm kiếm':'')+(mode.value!=='none'?' · Nhấn “Hiện” để kiểm tra đáp án.':'')));
  if(!rows.length){main.append(el('div','empty','Không tìm thấy kết quả. Thử từ ngắn hơn.'));return;}
  table(null,{id:'dictionary-alphabetical',title:'',headers:primaryColumns,multilingual:true},rows);
 }
