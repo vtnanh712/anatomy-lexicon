@@ -1,0 +1,219 @@
+{
+  "revision": "2026-12-13-netter7e-supplement-j",
+  "method": "Exact unique canonical term matching against isolated lines/columns in PDF text layer, plus manually compared breast lymphatic labels. No claim of exhaustive visual label or translation verification.",
+  "reviewed_pdf_pages": [
+    282,
+    283,
+    284,
+    285,
+    286,
+    287,
+    288,
+    289,
+    290,
+    291,
+    292,
+    293,
+    294,
+    295,
+    296,
+    297,
+    298,
+    299,
+    300,
+    301,
+    302,
+    303,
+    304,
+    305,
+    306,
+    307,
+    308,
+    309,
+    310,
+    311,
+    314,
+    315,
+    316,
+    317,
+    318,
+    319,
+    320,
+    321,
+    322,
+    323,
+    324,
+    325,
+    326,
+    327,
+    330,
+    331,
+    332,
+    333,
+    334,
+    335,
+    336,
+    337,
+    338,
+    339,
+    340,
+    341,
+    342,
+    343,
+    366,
+    367,
+    368,
+    369,
+    370,
+    371,
+    372,
+    373,
+    374,
+    375,
+    376,
+    377,
+    378,
+    379,
+    380
+  ],
+  "updated_pdf_pages": [
+    285,
+    286,
+    327,
+    336,
+    337,
+    367,
+    371,
+    373,
+    376
+  ],
+  "skipped_pdf_pages": [],
+  "source_warnings": [],
+  "new_term_rows": 8,
+  "new_links": 15,
+  "term_rows": 1778,
+  "specialized_rows": 27,
+  "linked_rows": 8170,
+  "broken_links": 0,
+  "blank_hindi_rows": 283,
+  "coverage_complete": false,
+  "new_terms": [
+    {
+      "page": 286,
+      "term": "Interpectoral nodes",
+      "label": "Interpectoral (Rotter’s) nodes"
+    },
+    {
+      "page": 286,
+      "term": "Parasternal nodes",
+      "label": "Parasternal nodes"
+    },
+    {
+      "page": 286,
+      "term": "Central axillary nodes",
+      "label": "Central axillary nodes"
+    },
+    {
+      "page": 286,
+      "term": "Apical axillary nodes",
+      "label": "Apical axillary (subclavian) nodes"
+    },
+    {
+      "page": 286,
+      "term": "Anterior axillary nodes",
+      "label": "Anterior axillary (pectoral) nodes"
+    },
+    {
+      "page": 286,
+      "term": "Posterior axillary nodes",
+      "label": "Posterior axillary (subscapular) nodes"
+    },
+    {
+      "page": 286,
+      "term": "Lateral axillary nodes",
+      "label": "Lateral axillary (humeral) nodes"
+    },
+    {
+      "page": 286,
+      "term": "Inframammary nodes",
+      "label": "Inframammary nodes"
+    }
+  ],
+  "linked_labels": [
+    {
+      "page": 327,
+      "term": "Internal carotid nerve",
+      "label": "Internal carotid nerve"
+    },
+    {
+      "page": 336,
+      "term": "Inferior thyroid vein",
+      "label": "Inferior thyroid vein"
+    },
+    {
+      "page": 336,
+      "term": "Right gastric vein",
+      "label": "Right gastric vein"
+    },
+    {
+      "page": 337,
+      "term": "Celiac nodes",
+      "label": "Celiac nodes"
+    },
+    {
+      "page": 367,
+      "term": "Iliac tuberosity",
+      "label": "Iliac tuberosity"
+    },
+    {
+      "page": 371,
+      "term": "Femoral sheath",
+      "label": "Femoral sheath"
+    },
+    {
+      "page": 373,
+      "term": "Femoral sheath",
+      "label": "Femoral sheath"
+    },
+    {
+      "page": 373,
+      "term": "Superior vesical artery",
+      "label": "Superior vesical artery"
+    },
+    {
+      "page": 376,
+      "term": "Superficial epigastric vein",
+      "label": "Superficial epigastric vein"
+    },
+    {
+      "page": 285,
+      "term": "Interpectoral nodes",
+      "label": "Interpectoral (Rotter’s) nodes"
+    },
+    {
+      "page": 285,
+      "term": "Parasternal nodes",
+      "label": "Parasternal nodes"
+    },
+    {
+      "page": 285,
+      "term": "Central axillary nodes",
+      "label": "Central axillary nodes"
+    },
+    {
+      "page": 285,
+      "term": "Anterior axillary nodes",
+      "label": "Anterior axillary (pectoral) nodes"
+    },
+    {
+      "page": 285,
+      "term": "Posterior axillary nodes",
+      "label": "Posterior axillary (subscapular) nodes"
+    },
+    {
+      "page": 285,
+      "term": "Lateral axillary nodes",
+      "label": "Lateral axillary (humeral) nodes"
+    }
+  ]
+}
