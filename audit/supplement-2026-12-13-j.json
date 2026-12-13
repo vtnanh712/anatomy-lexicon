@@ -93,6 +93,7 @@
     392,
     393,
     394,
+    395,
     396,
     397,
     398,
@@ -292,10 +293,5 @@
       "label": "Rectal plexus"
     }
   ],
-  "pending_read_continuations": [
-    {
-      "start_page": 395,
-      "end_page": 395
-    }
-  ]
+  "pending_read_continuations": []
 }
