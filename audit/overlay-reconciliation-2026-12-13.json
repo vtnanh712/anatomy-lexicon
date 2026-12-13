@@ -1,0 +1,832 @@
+{
+  "date": "2026-12-13",
+  "source": "docs/data/verified-links-20261211.json",
+  "method": "Consolidation of existing live website overlay; key and topic validation only, not new source label verification",
+  "merged": 137,
+  "total": 8047,
+  "dangling": 0,
+  "records": [
+    {
+      "id": "axilla",
+      "pdf": 590,
+      "label": "Subclavian artery and vein",
+      "key": "netter39-dec10e-2-0"
+    },
+    {
+      "id": "netter43",
+      "pdf": 94,
+      "label": "Opening of sphenoidal sinus",
+      "key": "netter15-skull-dec12-11"
+    },
+    {
+      "id": "netter45",
+      "pdf": 96,
+      "label": "Frontal crest",
+      "key": "netter16-skull-dec12-3"
+    },
+    {
+      "id": "netter45",
+      "pdf": 96,
+      "label": "Choanae",
+      "key": "netter17-skull-dec12-6"
+    },
+    {
+      "id": "netter45",
+      "pdf": 96,
+      "label": "Vomer",
+      "key": "netter11-terms-15"
+    },
+    {
+      "id": "netter45",
+      "pdf": 96,
+      "label": "Pharyngeal tubercle",
+      "key": "netter17-skull-dec12-16"
+    },
+    {
+      "id": "netter59",
+      "pdf": 110,
+      "label": "Buccal nerve",
+      "key": "netter9-terms-7"
+    },
+    {
+      "id": "netter65",
+      "pdf": 116,
+      "label": "Oral Region",
+      "key": "netter2-h-4"
+    },
+    {
+      "id": "netter65",
+      "pdf": 116,
+      "label": "Philtrum",
+      "key": "netter8-terms-17"
+    },
+    {
+      "id": "netter66",
+      "pdf": 117,
+      "label": "Oral Region",
+      "key": "netter2-h-4"
+    },
+    {
+      "id": "netter66",
+      "pdf": 117,
+      "label": "Buccal nerve",
+      "key": "netter9-terms-7"
+    },
+    {
+      "id": "netter67",
+      "pdf": 118,
+      "label": "Oral Region",
+      "key": "netter2-h-4"
+    },
+    {
+      "id": "netter67",
+      "pdf": 118,
+      "label": "Choanae",
+      "key": "netter17-skull-dec12-6"
+    },
+    {
+      "id": "netter69",
+      "pdf": 120,
+      "label": "Oral Region",
+      "key": "netter2-h-4"
+    },
+    {
+      "id": "netter70",
+      "pdf": 121,
+      "label": "Oral Region",
+      "key": "netter2-h-4"
+    },
+    {
+      "id": "netter70",
+      "pdf": 121,
+      "label": "Tongue",
+      "key": "tongue68-10-0"
+    },
+    {
+      "id": "netter71",
+      "pdf": 122,
+      "label": "Oral Region",
+      "key": "netter2-h-4"
+    },
+    {
+      "id": "netter72",
+      "pdf": 123,
+      "label": "Oral Region",
+      "key": "netter2-h-4"
+    },
+    {
+      "id": "netter73",
+      "pdf": 124,
+      "label": "Oral Region",
+      "key": "netter2-h-4"
+    },
+    {
+      "id": "netter74",
+      "pdf": 125,
+      "label": "Oral Region",
+      "key": "netter2-h-4"
+    },
+    {
+      "id": "netter145",
+      "pdf": 196,
+      "label": "Anterior root",
+      "key": "netter175-dec11a-2-0"
+    },
+    {
+      "id": "netter145",
+      "pdf": 196,
+      "label": "Posterior root",
+      "key": "netter175-dec11a-1-0"
+    },
+    {
+      "id": "netter161",
+      "pdf": 239,
+      "label": "Triceps brachii",
+      "key": "axilla-0-6"
+    },
+    {
+      "id": "netter161",
+      "pdf": 239,
+      "label": "External occipital protuberance",
+      "key": "netter17-skull-dec12-20"
+    },
+    {
+      "id": "netter180",
+      "pdf": 258,
+      "label": "Teres major",
+      "key": "axilla-0-10"
+    },
+    {
+      "id": "netter197",
+      "pdf": 292,
+      "label": "Anterior root",
+      "key": "netter175-dec11a-2-0"
+    },
+    {
+      "id": "netter197",
+      "pdf": 292,
+      "label": "Posterior root",
+      "key": "netter175-dec11a-1-0"
+    },
+    {
+      "id": "netter246",
+      "pdf": 341,
+      "label": "triceps brachii",
+      "key": "axilla-0-6"
+    },
+    {
+      "id": "netter247",
+      "pdf": 342,
+      "label": "triceps brachii",
+      "key": "axilla-0-6"
+    },
+    {
+      "id": "netter261",
+      "pdf": 378,
+      "label": "Anterior root",
+      "key": "netter175-dec11a-2-0"
+    },
+    {
+      "id": "netter261",
+      "pdf": 378,
+      "label": "Posterior root",
+      "key": "netter175-dec11a-1-0"
+    },
+    {
+      "id": "netter277",
+      "pdf": 394,
+      "label": "Outer longitudinal muscle layer",
+      "key": "netterbp61-dec11b-9-0"
+    },
+    {
+      "id": "netter305",
+      "pdf": 422,
+      "label": "Left renal artery",
+      "key": "netter266-supplement-7-1"
+    },
+    {
+      "id": "netter307",
+      "pdf": 425,
+      "label": "Anterior root",
+      "key": "netter175-dec11a-2-0"
+    },
+    {
+      "id": "netter307",
+      "pdf": 425,
+      "label": "Posterior root",
+      "key": "netter175-dec11a-1-0"
+    },
+    {
+      "id": "netter311",
+      "pdf": 429,
+      "label": "Left renal artery",
+      "key": "netter266-supplement-7-1"
+    },
+    {
+      "id": "netter323",
+      "pdf": 441,
+      "label": "Left renal artery",
+      "key": "netter266-supplement-7-1"
+    },
+    {
+      "id": "netter331",
+      "pdf": 449,
+      "label": "Right renal vein",
+      "key": "netter241-supplement-7-0"
+    },
+    {
+      "id": "netter392",
+      "pdf": 545,
+      "label": "Left renal artery",
+      "key": "netter266-supplement-7-1"
+    },
+    {
+      "id": "netter399",
+      "pdf": 552,
+      "label": "Anterior root",
+      "key": "netter175-dec11a-2-0"
+    },
+    {
+      "id": "netter399",
+      "pdf": 552,
+      "label": "Posterior root",
+      "key": "netter175-dec11a-1-0"
+    },
+    {
+      "id": "netter402",
+      "pdf": 573,
+      "label": "Triceps brachii",
+      "key": "axilla-0-6"
+    },
+    {
+      "id": "netter409",
+      "pdf": 580,
+      "label": "Greater tubercle",
+      "key": "netter411-dec11b-6-0"
+    },
+    {
+      "id": "netter409",
+      "pdf": 580,
+      "label": "Lesser tubercle",
+      "key": "netter411-dec11b-5-0"
+    },
+    {
+      "id": "netter409",
+      "pdf": 580,
+      "label": "Head of humerus",
+      "key": "netter411-dec11b-4-0"
+    },
+    {
+      "id": "netter410",
+      "pdf": 581,
+      "label": "Greater tubercle",
+      "key": "netter411-dec11b-6-0"
+    },
+    {
+      "id": "netter410",
+      "pdf": 581,
+      "label": "Head of humerus",
+      "key": "netter411-dec11b-4-0"
+    },
+    {
+      "id": "netter410",
+      "pdf": 581,
+      "label": "Teres major",
+      "key": "axilla-0-10"
+    },
+    {
+      "id": "netter412",
+      "pdf": 583,
+      "label": "Greater tubercle",
+      "key": "netter411-dec11b-6-0"
+    },
+    {
+      "id": "netter412",
+      "pdf": 583,
+      "label": "Deltoid muscle",
+      "key": "arm-0-4"
+    },
+    {
+      "id": "netter414",
+      "pdf": 585,
+      "label": "Triceps brachii",
+      "key": "axilla-0-6"
+    },
+    {
+      "id": "netter414",
+      "pdf": 585,
+      "label": "Sternocleidomastoid muscle",
+      "key": "tongue68-3-8"
+    },
+    {
+      "id": "netter471",
+      "pdf": 659,
+      "label": "Short head",
+      "key": "hip-1-2"
+    },
+    {
+      "id": "netter471",
+      "pdf": 659,
+      "label": "Quadriceps femoris tendon",
+      "key": "netter482-supp-dec10-9-0"
+    },
+    {
+      "id": "netter477",
+      "pdf": 665,
+      "label": "Hip Joint",
+      "key": "vocab-1-8"
+    },
+    {
+      "id": "netter484",
+      "pdf": 672,
+      "label": "Short head",
+      "key": "hip-1-2"
+    },
+    {
+      "id": "netter492",
+      "pdf": 680,
+      "label": "Short head",
+      "key": "hip-1-2"
+    },
+    {
+      "id": "netter496",
+      "pdf": 684,
+      "label": "Short head",
+      "key": "hip-1-2"
+    },
+    {
+      "id": "netter497",
+      "pdf": 685,
+      "label": "Short head",
+      "key": "hip-1-2"
+    },
+    {
+      "id": "netter510",
+      "pdf": 698,
+      "label": "Short head",
+      "key": "hip-1-2"
+    },
+    {
+      "id": "netterbp44",
+      "pdf": 347,
+      "label": "Nasal vestibule",
+      "key": "netter49-supplement-11-0"
+    },
+    {
+      "id": "netter373",
+      "pdf": 526,
+      "label": "Rectum",
+      "key": "netter165-terms-1"
+    },
+    {
+      "id": "netter374",
+      "pdf": 527,
+      "label": "Rectum",
+      "key": "netter165-terms-1"
+    },
+    {
+      "id": "netter374",
+      "pdf": 527,
+      "label": "External iliac vessels",
+      "key": "netter256-dec10e-4-0"
+    },
+    {
+      "id": "netter375",
+      "pdf": 528,
+      "label": "Rectum",
+      "key": "netter165-terms-1"
+    },
+    {
+      "id": "netter376",
+      "pdf": 529,
+      "label": "Rectum",
+      "key": "netter165-terms-1"
+    },
+    {
+      "id": "netter377",
+      "pdf": 530,
+      "label": "Rectum",
+      "key": "netter165-terms-1"
+    },
+    {
+      "id": "netter378",
+      "pdf": 531,
+      "label": "Rectum",
+      "key": "netter165-terms-1"
+    },
+    {
+      "id": "netterbp93",
+      "pdf": 564,
+      "label": "Testes",
+      "key": "netterbp10-0-16"
+    },
+    {
+      "id": "netterbp93",
+      "pdf": 564,
+      "label": "Membranous urethra",
+      "key": "netterbp89-dec11b-2-0"
+    },
+    {
+      "id": "netter13",
+      "pdf": 64,
+      "label": "Supraorbital notch",
+      "key": "netter8-terms-3"
+    },
+    {
+      "id": "netter13",
+      "pdf": 64,
+      "label": "Glabella",
+      "key": "netter8-terms-8"
+    },
+    {
+      "id": "netter13",
+      "pdf": 64,
+      "label": "Orbital plate of ethmoid bone",
+      "key": "netter11-terms-23"
+    },
+    {
+      "id": "netter13",
+      "pdf": 64,
+      "label": "Fossa for lacrimal sac",
+      "key": "netter11-terms-24"
+    },
+    {
+      "id": "netter13",
+      "pdf": 64,
+      "label": "Infraorbital foramen",
+      "key": "netter11-terms-16"
+    },
+    {
+      "id": "netter13",
+      "pdf": 64,
+      "label": "Anterior nasal spine",
+      "key": "netter11-terms-18"
+    },
+    {
+      "id": "netter13",
+      "pdf": 64,
+      "label": "Zygomaticofacial foramen",
+      "key": "netter11-terms-14"
+    },
+    {
+      "id": "netter20",
+      "pdf": 71,
+      "label": "Optic canal",
+      "key": "netter15-skull-dec12-1"
+    },
+    {
+      "id": "netter32",
+      "pdf": 83,
+      "label": "Jugular notch",
+      "key": "netter8-terms-21"
+    },
+    {
+      "id": "netter42",
+      "pdf": 93,
+      "label": "Intermaxillary suture",
+      "key": "netter17-skull-dec12-1"
+    },
+    {
+      "id": "netter60",
+      "pdf": 111,
+      "label": "Buccal nerve",
+      "key": "netter9-terms-7"
+    },
+    {
+      "id": "netter60",
+      "pdf": 111,
+      "label": "Coronoid process",
+      "key": "netter426-dec11a-6-0"
+    },
+    {
+      "id": "netter133",
+      "pdf": 184,
+      "label": "Buccal nerve",
+      "key": "netter9-terms-7"
+    },
+    {
+      "id": "netter192",
+      "pdf": 287,
+      "label": "Jugular notch",
+      "key": "netter8-terms-21"
+    },
+    {
+      "id": "netter202",
+      "pdf": 297,
+      "label": "Jugular notch",
+      "key": "netter8-terms-21"
+    },
+    {
+      "id": "netter14",
+      "pdf": 65,
+      "label": "Mandibular condyle",
+      "key": "netter12-terms-13"
+    },
+    {
+      "id": "netter18",
+      "pdf": 69,
+      "label": "Sella turcica",
+      "key": "netter15-skull-dec12-2"
+    },
+    {
+      "id": "netter18",
+      "pdf": 69,
+      "label": "Frontal crest",
+      "key": "netter16-skull-dec12-3"
+    },
+    {
+      "id": "netter19",
+      "pdf": 70,
+      "label": "Jugular fossa",
+      "key": "netter17-skull-dec12-14"
+    },
+    {
+      "id": "netter22",
+      "pdf": 73,
+      "label": "External acoustic meatus",
+      "key": "netter17-skull-dec12-9"
+    },
+    {
+      "id": "netter29",
+      "pdf": 80,
+      "label": "Transverse process",
+      "key": "netter27-terms-0"
+    },
+    {
+      "id": "netter29",
+      "pdf": 80,
+      "label": "Spinous process of C7 vertebra",
+      "key": "netter161-supplement-9-2"
+    },
+    {
+      "id": "netter51",
+      "pdf": 102,
+      "label": "Opening of sphenoidal sinus",
+      "key": "netter15-skull-dec12-11"
+    },
+    {
+      "id": "netter61",
+      "pdf": 112,
+      "label": "Palpebral branch of lacrimal nerve",
+      "key": "netter9-terms-3"
+    },
+    {
+      "id": "netter61",
+      "pdf": 112,
+      "label": "External nasal branch of anterior ethmoidal nerve",
+      "key": "netter9-terms-4"
+    },
+    {
+      "id": "netter105",
+      "pdf": 156,
+      "label": "Internal acoustic meatus",
+      "key": "netter15-skull-dec12-0"
+    },
+    {
+      "id": "netter105",
+      "pdf": 156,
+      "label": "External acoustic meatus",
+      "key": "netter17-skull-dec12-9"
+    },
+    {
+      "id": "netter106",
+      "pdf": 157,
+      "label": "Helix",
+      "key": "netter8-terms-9"
+    },
+    {
+      "id": "netter106",
+      "pdf": 157,
+      "label": "Antihelix",
+      "key": "netter8-terms-11"
+    },
+    {
+      "id": "netter106",
+      "pdf": 157,
+      "label": "Tragus",
+      "key": "netter8-terms-10"
+    },
+    {
+      "id": "netter106",
+      "pdf": 157,
+      "label": "Antitragus",
+      "key": "netter8-terms-12"
+    },
+    {
+      "id": "netter110",
+      "pdf": 161,
+      "label": "Petrous part of temporal bone",
+      "key": "netter12-terms-8"
+    },
+    {
+      "id": "netter143",
+      "pdf": 194,
+      "label": "Lateral geniculate body",
+      "key": "netter121-labels-6-0"
+    },
+    {
+      "id": "netter160",
+      "pdf": 211,
+      "label": "Crista galli",
+      "key": "netter15-skull-dec12-10"
+    },
+    {
+      "id": "netter343",
+      "pdf": 496,
+      "label": "Ischiopubic ramus",
+      "key": "netter337-labels-8-0"
+    },
+    {
+      "id": "netter347",
+      "pdf": 500,
+      "label": "External iliac vessels",
+      "key": "netter256-dec10e-4-0"
+    },
+    {
+      "id": "netter347",
+      "pdf": 500,
+      "label": "Inferior epigastric artery",
+      "key": "netter258-netter1212-0"
+    },
+    {
+      "id": "netter349",
+      "pdf": 502,
+      "label": "Superior pubic ramus",
+      "key": "netter250-supplement-8-1"
+    },
+    {
+      "id": "netter349",
+      "pdf": 502,
+      "label": "Ischiopubic ramus",
+      "key": "netter337-labels-8-0"
+    },
+    {
+      "id": "netter356",
+      "pdf": 509,
+      "label": "External iliac vessels",
+      "key": "netter256-dec10e-4-0"
+    },
+    {
+      "id": "netter364",
+      "pdf": 517,
+      "label": "Ischiopubic ramus",
+      "key": "netter337-labels-8-0"
+    },
+    {
+      "id": "netter367",
+      "pdf": 520,
+      "label": "Membranous urethra",
+      "key": "netterbp89-dec11b-2-0"
+    },
+    {
+      "id": "netter413",
+      "pdf": 584,
+      "label": "Sternocleidomastoid muscle",
+      "key": "tongue68-3-8"
+    },
+    {
+      "id": "netter416",
+      "pdf": 587,
+      "label": "Deltoid muscle",
+      "key": "arm-0-4"
+    },
+    {
+      "id": "netter502",
+      "pdf": 690,
+      "label": "Quadriceps femoris tendon",
+      "key": "netter482-supp-dec10-9-0"
+    },
+    {
+      "id": "netter532",
+      "pdf": 720,
+      "label": "Gastrocnemius muscle",
+      "key": "netter481-terms-0"
+    },
+    {
+      "id": "netterbp17",
+      "pdf": 221,
+      "label": "Nasion",
+      "key": "netter11-terms-13"
+    },
+    {
+      "id": "netterbp17",
+      "pdf": 221,
+      "label": "Anterior nasal spine",
+      "key": "netter11-terms-18"
+    },
+    {
+      "id": "netterbp17",
+      "pdf": 221,
+      "label": "Zygomaticofrontal suture",
+      "key": "netter12-terms-12"
+    },
+    {
+      "id": "netterbp17",
+      "pdf": 221,
+      "label": "Infraorbital foramen",
+      "key": "netter11-terms-16"
+    },
+    {
+      "id": "netterbp17",
+      "pdf": 221,
+      "label": "Supraorbital margin",
+      "key": "netter12-terms-11"
+    },
+    {
+      "id": "netterbp17",
+      "pdf": 221,
+      "label": "Superior orbital fissure",
+      "key": "netter11-terms-19"
+    },
+    {
+      "id": "netterbp17",
+      "pdf": 221,
+      "label": "Inferior orbital fissure",
+      "key": "netter11-terms-20"
+    },
+    {
+      "id": "netterbp22",
+      "pdf": 226,
+      "label": "Middle nasal meatus",
+      "key": "netter50-supplement-11-0"
+    },
+    {
+      "id": "netterbp22",
+      "pdf": 226,
+      "label": "Inferior nasal meatus",
+      "key": "netter50-supplement-11-1"
+    },
+    {
+      "id": "netterbp24",
+      "pdf": 228,
+      "label": "External acoustic meatus",
+      "key": "netter17-skull-dec12-9"
+    },
+    {
+      "id": "netterbp27",
+      "pdf": 231,
+      "label": "Jugular fossa",
+      "key": "netter17-skull-dec12-14"
+    },
+    {
+      "id": "netterbp28",
+      "pdf": 232,
+      "label": "External acoustic meatus",
+      "key": "netter17-skull-dec12-9"
+    },
+    {
+      "id": "netterbp98",
+      "pdf": 569,
+      "label": "External iliac vessels",
+      "key": "netter256-dec10e-4-0"
+    },
+    {
+      "id": "netter26",
+      "pdf": 77,
+      "label": "Transverse process",
+      "key": "netter27-terms-0"
+    },
+    {
+      "id": "netter46",
+      "pdf": 97,
+      "label": "External nasal branch of anterior ethmoidal nerve (CN V1)",
+      "key": "netter9-terms-4"
+    },
+    {
+      "id": "netter49",
+      "pdf": 100,
+      "label": "Styloid process",
+      "key": "netter13-labels-0-0"
+    },
+    {
+      "id": "netter75",
+      "pdf": 126,
+      "label": "Styloid process",
+      "key": "netter13-labels-0-0"
+    },
+    {
+      "id": "netter82",
+      "pdf": 133,
+      "label": "Buccal nerve (CN V3)",
+      "key": "netter9-terms-7"
+    },
+    {
+      "id": "netter309",
+      "pdf": 427,
+      "label": "Right greater thoracic splanchnic nerve",
+      "key": "netter243-netter1212-0"
+    },
+    {
+      "id": "netter317",
+      "pdf": 435,
+      "label": "Inferior vesical artery",
+      "key": "netter316-netter1212-0"
+    },
+    {
+      "id": "netter338",
+      "pdf": 491,
+      "label": "Supraspinous ligament",
+      "key": "netter29-netter1212-0"
+    }
+  ]
+}
